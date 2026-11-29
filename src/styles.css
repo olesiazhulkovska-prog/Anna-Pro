@@ -3716,3 +3716,6 @@
  clip-path:polygon(0 38%,50% 0,100% 38%,100% 100%,0 100%);transform:rotate(-2deg)}
 .request-section .contact-form{background:#fffaf0;padding:32px;border-radius:14px;box-shadow:0 14px 34px color-mix(in oklab,#2D120D 14%,transparent);border:1px dashed color-mix(in oklab,var(--primary) 45%,transparent);outline:6px solid #fffaf0;outline-offset:-1px}
 .request-section .request-copy p:not(.eyebrow){margin-bottom:0}
+
+/* ZM: no pinstripes in states section */
+:root:root .editorial-home .states-section{background:oklab(0.979738 -0.00200575 0.0194706)}
