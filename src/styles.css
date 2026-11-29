@@ -3737,3 +3737,7 @@
 /* ZM: thicker explore band */
 :root:root:root:root .editorial-home .explore-band{padding-block:72px;margin-top:72px;row-gap:22px}
 :root:root:root:root .editorial-home .explore-band .state-card-name{font-size:clamp(30px,2.6vw,40px)}
+
+/* ZM: remove bottom strips on folder cards */
+:root:root:root .editorial-home .state-card::after{display:none}
+:root:root:root .editorial-home .state-card-front{background-image:linear-gradient(oklab(1 0 0 / 0.28),rgba(0,0,0,0) 38%)}
