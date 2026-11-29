@@ -3477,3 +3477,28 @@
     linear-gradient(var(--zm-line), var(--zm-line)) 66px 3px / 76px 2px no-repeat,
     radial-gradient(circle, var(--zm-line) 4px, transparent 4.6px) 144px 0 / 8px 8px no-repeat;
 }
+
+/* ZMIST hero eyebrow: solid dots pulled into a line that ends with a larger dot (brand guide) */
+@property --hm4 { syntax: "<percentage>"; inherits: false; initial-value: 100%; }
+.editorial-home .hero-copy .eyebrow::after {
+  --ink: var(--editorial-yellow);
+  width: 160px;
+  flex: 0 0 160px;
+  height: 14px;
+  background:
+    radial-gradient(circle, color-mix(in oklab, var(--ink) var(--hm1), transparent) 0 3.4px, transparent 3.9px) 0 center / 8px 8px no-repeat,
+    radial-gradient(circle, color-mix(in oklab, var(--ink) var(--hm2), transparent) 0 3.4px, transparent 3.9px) 16px center / 8px 8px no-repeat,
+    radial-gradient(circle, color-mix(in oklab, var(--ink) var(--hm3), transparent) 0 3.4px, transparent 3.9px) 32px center / 8px 8px no-repeat,
+    radial-gradient(circle, color-mix(in oklab, var(--ink) var(--hm4), transparent) 0 3.4px, transparent 3.9px) 48px center / 8px 8px no-repeat,
+    linear-gradient(color-mix(in oklab, var(--ink) 75%, transparent), color-mix(in oklab, var(--ink) 75%, transparent)) 66px center / var(--hl) 2px no-repeat,
+    radial-gradient(circle, color-mix(in oklab, var(--ink) var(--hm4), transparent) 0 5px, transparent 5.5px) calc(66px + var(--hl) - 6px) center / 12px 12px no-repeat;
+  animation: hero-decor-zm 2.4s cubic-bezier(.4,0,.2,1) .3s both;
+}
+@keyframes hero-decor-zm {
+  0%   { --hm1: 0%; --hm2: 0%; --hm3: 0%; --hm4: 0%; --hl: 0px; }
+  12%  { --hm1: 100%; --hm2: 0%; --hm3: 0%; --hm4: 0%; --hl: 0px; }
+  24%  { --hm1: 100%; --hm2: 100%; --hm3: 0%; --hm4: 0%; --hl: 0px; }
+  36%  { --hm1: 100%; --hm2: 100%; --hm3: 100%; --hm4: 0%; --hl: 0px; }
+  48%  { --hm1: 100%; --hm2: 100%; --hm3: 100%; --hm4: 100%; --hl: 0px; }
+  100% { --hm1: 100%; --hm2: 100%; --hm3: 100%; --hm4: 100%; --hl: 76px; }
+}
