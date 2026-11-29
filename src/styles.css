@@ -3733,3 +3733,7 @@
 :root:root:root .editorial-home .state-card::before{right:0;width:100%}
 :root:root:root .editorial-home .explore-band{background:var(--primary);box-shadow:0 0 0 100vmax var(--primary);clip-path:inset(0 -100vmax);border-color:transparent;padding-block:28px;color:var(--editorial-yellow)}
 :root:root:root .editorial-home .explore-band .state-card-name,:root:root:root .editorial-home .explore-band .explore-band-quote,:root:root:root .editorial-home .explore-band .explore-band-text,:root:root:root .editorial-home .explore-band .state-card-price,:root:root:root .editorial-home .explore-band .state-card-link{color:var(--editorial-yellow)}
+
+/* ZM: thicker explore band */
+:root:root:root:root .editorial-home .explore-band{padding-block:72px;margin-top:72px;row-gap:22px}
+:root:root:root:root .editorial-home .explore-band .state-card-name{font-size:clamp(30px,2.6vw,40px)}
