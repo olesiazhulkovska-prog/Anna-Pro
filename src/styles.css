@@ -3697,3 +3697,22 @@
   }
   .editorial-home .clients-section::before { top: 12px; transform: rotate(3deg); }
 }
+
+/* ZM envelope request block */
+.request-section{--zm-band:color-mix(in oklab,#96A6C5 48%,#fff);background:var(--zm-band)!important;position:relative}
+.request-section .request-copy{position:relative;padding-bottom:230px}
+.request-section .request-copy::before{content:"";position:absolute;left:40px;bottom:78px;width:220px;height:150px;background:
+ radial-gradient(circle at 78% 80%,var(--primary) 0 9px,transparent 10px),
+ repeating-linear-gradient(180deg,transparent 0 17px,color-mix(in oklab,var(--primary) 35%,transparent) 17px 18px) 22px 30px/150px 90px no-repeat,
+ var(--editorial-yellow);
+ transform:rotate(-5deg);border-radius:4px;box-shadow:0 6px 14px color-mix(in oklab,#2D120D 18%,transparent);outline:2px dotted color-mix(in oklab,var(--primary) 45%,transparent);outline-offset:-7px;
+}
+.request-section .request-copy::after{content:"";position:absolute;left:0;bottom:0;width:290px;height:150px;border-radius:6px;
+ background:
+ linear-gradient(to bottom right,transparent 49.4%,color-mix(in oklab,#2D120D 22%,transparent) 49.6% 50.4%,transparent 50.6%) 0 0/50% 100% no-repeat,
+ linear-gradient(to bottom left,transparent 49.4%,color-mix(in oklab,#2D120D 22%,transparent) 49.6% 50.4%,transparent 50.6%) 100% 0/50% 100% no-repeat,
+ linear-gradient(#fbf3d6,#f1e4bb);
+ box-shadow:0 10px 22px color-mix(in oklab,#2D120D 22%,transparent);
+ clip-path:polygon(0 38%,50% 0,100% 38%,100% 100%,0 100%);transform:rotate(-2deg)}
+.request-section .contact-form{background:#fffaf0;padding:32px;border-radius:14px;box-shadow:0 14px 34px color-mix(in oklab,#2D120D 14%,transparent);border:1px dashed color-mix(in oklab,var(--primary) 45%,transparent);outline:6px solid #fffaf0;outline-offset:-1px}
+.request-section .request-copy p:not(.eyebrow){margin-bottom:0}
