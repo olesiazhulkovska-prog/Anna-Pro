@@ -47,36 +47,36 @@
   --site-content-inset: max(2rem, calc((100vw - var(--site-content-width)) / 2));
   --radius-sm: calc(var(--radius) - 4px);
   --background: oklch(98.8% 0.009 73);
-  --foreground: oklch(23% 0.02 43);
+  --foreground: #2D120D;
   --card: oklch(100% 0 0);
-  --card-foreground: oklch(23% 0.02 43);
+  --card-foreground: #2D120D;
   --popover: oklch(100% 0 0);
-  --popover-foreground: oklch(23% 0.02 43);
-  --primary: oklch(35% 0.135 23);
+  --popover-foreground: #2D120D;
+  --primary: #6F060D;
   --primary-foreground: oklch(98.5% 0.008 73);
-  --secondary: oklch(95% 0.025 66);
-  --secondary-foreground: oklch(32% 0.08 28);
-  --methodology-marker: oklch(72% 0.05 265);
-  --muted: oklch(95.5% 0.014 68);
+  --secondary: #EBDFD5;
+  --secondary-foreground: #6F060D;
+  --methodology-marker: #96A6C5;
+  --muted: color-mix(in oklab, #EBDFD5 45%, #fff);
   --card-hover: oklch(97% 0.014 68);
-  --muted-foreground: oklch(48% 0.025 44);
-  --accent: oklch(59% 0.16 32);
+  --muted-foreground: color-mix(in oklab, #2D120D 72%, #fff);
+  --accent: #6F060D;
   --accent-foreground: oklch(98.5% 0.008 73);
   --destructive: oklch(57.7% 0.245 27.325);
   --destructive-foreground: oklch(98.4% 0.003 247.858);
-  --border: oklch(86% 0.025 60);
+  --border: color-mix(in oklab, #EBDFD5 85%, #2D120D);
   --input: oklch(90% 0.02 60);
   --ring: oklch(48% 0.13 26);
-  --explore: oklch(46% 0.08 48);
-  --explore-soft: oklch(92% 0.04 67);
-  --change: oklch(50% 0.1 34);
-  --change-soft: oklch(93% 0.04 40);
-  --decide: oklch(41% 0.13 22);
-  --decide-soft: oklch(91% 0.035 24);
-  --create: oklch(52% 0.13 38);
-  --create-soft: oklch(92% 0.05 50);
+  --explore: #2D120D;
+  --explore-soft: #EBDFD5;
+  --change: color-mix(in oklab, #6F060D 72%, #2D120D);
+  --change-soft: color-mix(in oklab, #F7EDC4 55%, #EBDFD5);
+  --decide: #6F060D;
+  --decide-soft: #F7EDC4;
+  --create: color-mix(in oklab, #96A6C5 40%, #2D120D);
+  --create-soft: color-mix(in oklab, #96A6C5 45%, #fff);
   --unavailable: oklch(93% 0.009 68);
-  --unavailable-foreground: oklch(48% 0.025 44);
+  --unavailable-foreground: color-mix(in oklab, #2D120D 72%, #fff);
 }
 
 @layer base {
@@ -2822,10 +2822,10 @@
 /* Reference-led editorial treatment, limited to the first three home sections. */
 :root {
   --editorial-white: oklch(99.8% 0.002 73);
-  --editorial-paper: oklch(96% 0.021 73);
-  --editorial-blue: oklch(93% 0.023 255);
-  --editorial-yellow: oklch(88% 0.12 85);
-  --editorial-photo-ink: oklch(20% 0.013 43);
+  --editorial-paper: color-mix(in oklab, #EBDFD5 55%, #fff);
+  --editorial-blue: color-mix(in oklab, #96A6C5 32%, #fff);
+  --editorial-yellow: #F7EDC4;
+  --editorial-photo-ink: #2D120D;
   --editorial-clip: oklch(73% 0.006 60);
   --editorial-shadow: 0 8px 16px -8px color-mix(in oklab, var(--foreground) 23%, transparent);
   --editorial-shadow-raised: 0 16px 26px -12px color-mix(in oklab, var(--foreground) 26%, transparent);
@@ -3444,4 +3444,36 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .editorial-home .hero-copy .eyebrow::after { animation: none; }
+}
+
+/* ===== ZMIST brand guide: palette tokens above; fonts and signature pattern below ===== */
+:root {
+  --font-heading: "Prata", Georgia, serif;
+}
+/* Prata for large page and section headings; Montserrat stays for small headings, text, buttons */
+:root:root:root :is(.hero-copy h1, .direction-hero h1, .simple-page h1, .section-intro h2, .methodology-title h2, .about-copy h2, .final-cta h2, .request-copy h2, .clients-section h2, .journey-copy h2, .personal-story h2, .product-heading h2, .extra-section h2) {
+  font-family: var(--font-heading);
+  font-weight: 400;
+  letter-spacing: 0;
+}
+:root:root:root .editorial-home .hero-paper-phrase {
+  font-family: var(--font-heading);
+  font-style: normal;
+  font-weight: 400;
+}
+/* Signature pattern: dots pulled into a line, under section headings */
+:is(.section-intro, .methodology-title, .about-copy, .final-cta, .request-copy, .clients-section, .journey-copy) h2::after {
+  --zm-line: var(--primary);
+  content: "";
+  display: block;
+  width: 152px;
+  height: 8px;
+  margin-top: 22px;
+  background:
+    radial-gradient(circle, var(--zm-line) 2.6px, transparent 3.2px) 0 0 / 8px 8px no-repeat,
+    radial-gradient(circle, var(--zm-line) 2.6px, transparent 3.2px) 16px 0 / 8px 8px no-repeat,
+    radial-gradient(circle, var(--zm-line) 2.6px, transparent 3.2px) 32px 0 / 8px 8px no-repeat,
+    radial-gradient(circle, var(--zm-line) 2.6px, transparent 3.2px) 48px 0 / 8px 8px no-repeat,
+    linear-gradient(var(--zm-line), var(--zm-line)) 66px 3px / 76px 2px no-repeat,
+    radial-gradient(circle, var(--zm-line) 4px, transparent 4.6px) 144px 0 / 8px 8px no-repeat;
 }
