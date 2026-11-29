@@ -1,0 +1,59 @@
+# Roadmap
+- [x] Part 26: redesign only the first three home sections from the uploaded editorial reference; every text/link and section order compared unchanged; verified at 390/810/1125/1280/1920px, navigation and product links working
+- [x] Part 1 edits
+- [x] Part 2: «Почни сама» on «Шукаю роботу», Job Search Hub note on home card, «Упаковка» session blocks, specialists page two courses, form format option
+- [x] Part 3: bundle as third card in the grid, assessment session named JobEQ + link to open-the-code, both specialist courses «у розробці» (no price, no start)
+- [x] Home «Авторська методологія» rebuilt as readable cards (brandbook colors, Prata/Montserrat)
+- [x] Part 4: stats 16 років / 700+ годин + рядок про статті; «Кабмін» → «Міністерство економіки» (керівна роль у Будинку уряду); сертификати — картки з підписами, перемикач у заголовку
+- [x] Part 5: cream inserts shifted from yellow to warm champagne tone (#F5E7DB), hover #EDDCCF
+- [x] Part 6: methodology back on a line — 5 blue dots on a connector, readable cream text; vertical line on phone
+- [x] Part 7: original Unbounded headings throughout and original light palette restored from reference site
+- [x] Part 8: author roles as their own block under the stats — «Авторка статей…» + «Менторка та тренерка кар'єрних ініціатив»
+- [ ] Course/bundle links: waiting for owner (after November)
+- [ ] Specialist courses: price and start date when the owner sets them
+- [x] Part 9: «Про мене» rewritten from the owner’s own text — name + ICF role line + lead + quote with colon; «Я знаю цей стан зсередини» 5 paragraphs (пастка престижу, стажування США/Швеція, research line: Стенфорд/Gallup/Ібарра/Бріджес/JobEQ/Hogan); new «З ким я працюю» block with employer list; closing line «Вірю, що немає нічого неможливого…»
+- [x] Part 10: methodology block rewritten from the owner’s text — 2 intro paragraphs, step wording for З and С, new «На чому стоїть ЗМІСТ» block (Наука / Мій шлях / Історії клієнтів); Т step unchanged
+- [x] Animate metodolohiia-basis.png into a short MP4 next to it (owner ask, Nov 16 2026)
+- [x] Part 11: owner confirmed — 700+ годин everywhere (Історії клієнтів pillar changed from 500+), «Фінал: рішення, план на 90 днів…» line stays
+- [x] Part 12: moderate scroll-triggered reveals on key site blocks and staggered ЗМІСТ steps; verified desktop, mobile and reduced motion
+- [x] Part 13: breathing room in about/story, larger italic role quote, «Кар’єрні зміни», two-line format link, fourth stats column with three professional roles; verified desktop/tablet/mobile
+- [x] Checked footer navigation: light text links to states and specialists; no about/methodology links or burgundy navigation buttons; answered owner
+- [x] Part 14: more space below «Що з тобою зараз?», remove final periods across site copy (preserve abbreviations/URLs/internal punctuation), update Зупинка wording
+- [x] Part 15: renamed specialists to «Для експертів» (old address preserved), replaced footer bio, spaced request/final headings, belief quote as two burgundy italic lines; verified all content pages and mobile
+- [x] Part 16: individual scroll reveals for each experience statistic and professional role; updated corporate training/facilitation wording; verified mobile, desktop and reduced motion
+- [x] Part 17: hero caption role line — «Кар’єрна консультантка, коуч з питань професійної реалізації» + «сертифікована асесорка JobEQ в Україні»
+- [x] Part 18: removed the «Міні-курс із 3 лекцій» card from «Досліджую себе» (not ready); data kept parked for later
+- [x] Part 19: concise explore product cards with expandable details; verified opening/closing on desktop and mobile; lecture no longer marked coming soon
+- [ ] Lecture purchase button: waiting for owner's purchase URL; lecture marked already on sale
+- [x] Part 20: create-page intro line break, project outcome wording, booster session with packaging as an example; verified desktop and mobile
+- [x] Part 21: booster-session request form with task description and private storage; real UI submission read back, desktop/mobile verified; owner emails await a verified domain
+- [x] Part 22: remove «крок за кроком, без поспіху» and its icon under «Як проходить» on direction pages
+- [x] Part 23: five ЗМІСТ steps kept in the original paragraph layout; one meeting per step and hypothesis checks through real-life actions from the start and between all meetings (owner clarification)
+- [x] Part 24: visual five-meeting journey on both individual program pages, with continuous real-life hypothesis checks and original paragraphs preserved; desktop/tablet/mobile verified
+- [x] Part 25: wider content zone on large screens and clearer text-size hierarchy for hero, headings and card descriptions; structure and copy unchanged; home and «Досліджую себе» verified at 1920px
+- [ ] Publishing to the live address: waiting for the owner's go-ahead (publish card declined, follow-up question skipped)
+- [x] Part 27: «ЗМІСТ» printed on the methodology notebook cover, aligned to the photo tilt and centered on the cover; desktop and phone verified
+- [x] Part 28: owner's notebook-and-coffee photo placed inside the reference-style white frame with blue backing and paperclip; separate cover-text overlay removed; verified at 1280, 727 and 390px with no overflow or console errors
+- [x] Part 29: owner's café photo set as the first-screen picture; blurred background extended upward so the menu clears her head; crop tuned for 1280/1920/2560/810/390px; copy, links and block order unchanged
+- [x] Part 30: reference's two outlined white dots and one yellow dot added after the hero eyebrow rule; café photo starts below the header strip; verified at 1280, 727 and 390px, build OK
+- [x] Part 31: café portrait raised so the woman's head aligns with the hero eyebrow and dots at the owner's 1381px viewport; header remains clear, tablet/mobile and build verified
+- [x] Part 32: hero crop now anchors the woman's head at a fixed distance under the menu on every screen width (was drifting off-frame on wide monitors); phone/tablet crop unchanged; verified 1248–3840px with no empty bands, build OK
+- [x] Part 33: removed the empty strip above the hero photo while retaining the desktop portrait position; checked desktop and phone
+- [x] Part 34: refine only the states section into full-width heading and two/three-column folder groups; all current copy and links compared unchanged; verified desktop and mobile and product navigation
+- [x] Part 35: hero paper phrase and every state/explore quote now set in a true serif italic (Cormorant Garamond 500) at slightly larger sizes; wording, prices and links byte-identical; verified desktop and phone, build OK
+- [x] Part 36: real-folder card look (soft tab curve, second sheet behind, paper grain) and the states-section spacing/hierarchy pass — price left, «Детальніше» right, marker rule; copy, prices and links unchanged
+- [x] Part 37: group markers given more air above the folders; folder left corners made square with a reinforced spine so the left edge reads clearly; verified desktop and phone
+- [x] Part 38: simplify state folders to single pastel paper shapes, small tabs and delicate shadows; requested Montserrat/Prata hierarchy applied, copy and links compared unchanged, all five cards verified at 1378/810/390px and product navigation checked
+- [x] Part 39: five exact approved folder background/ink/tab pairings verified at 1378/727/390px; fonts, copy and links compared unchanged, product navigation checked, 24 tests passed
+- [x] Part 40: state-folder colors reverted to the pre-Part-39 look on request; the approved palette stays recorded in memory but is not applied until asked
+- [x] Part 41: the five folder quotes are back in true serif italic (Cormorant Garamond 500, 21px desktop / 19px phone); names, descriptions, prices and links unchanged; verified on all five cards at 1591 and 390px
+- [x] Part 43: «старт з безкоштовної діагностики» сірим, як примітка на першій картці
+- [x] Part 42: двошарові папки в палітрі сайту
+- [x] Part 45: жовта папка — колір зі скріну
+- [x] Part 44: плавні заокруглені вкладки
+- [x] Part 46: папки у формі як на прикладі (м'яка вкладка, світлий передній аркуш)
+- [x] Part 47: анімація декору біля «Кар'єрні зміни»
+- [x] Part 48: hero decor now pops four dots in one by one, then the line draws across them, then the two rings and the yellow dot; verified frame by frame
+- [x] Part 49: stabilize folder sheet ordering during loading, scroll reveals and hover without changing copy or styling
+- [x] Part 50: widen the site content zone and align editorial home sections with the shared desktop width, preserving mobile layout and copy
+- [x] Part 51: markers pulled close above their folders — visible gap cut from 116px to 64px desktop and 60px phone; copy, prices, links and folder shape unchanged; verified at 1335 and 390px, 27 tests passed
