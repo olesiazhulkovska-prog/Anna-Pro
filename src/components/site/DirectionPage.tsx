@@ -1,0 +1,147 @@
+import type { ReactNode } from "react";
+import { Link } from "@tanstack/react-router";
+import { ArrowRight, Check, Compass, Footprints, X } from "lucide-react";
+import type { Product, Step } from "@/lib/site-data";
+import { ProductCard } from "./ProductCard";
+import { Eyebrow, NotFitText, RequestSection, StepsList, type NotFitItem } from "./blocks";
+
+export type DirectionPageProps = {
+  tone: "explore" | "decide" | "create";
+  number: string;
+  label?: string;
+  title: string;
+  quote?: string;
+  subtitle: string;
+  heroFacts?: string[];
+  fitFor: string[];
+  notFit: NotFitItem[];
+  products: Product[];
+  outcome?: string;
+  steps?: Step[];
+  afterFit?: ReactNode;
+  afterSteps?: ReactNode;
+  extra?: ReactNode;
+  formInterest: string;
+};
+
+export function DirectionPage({
+  tone,
+  number,
+  label,
+  title,
+  quote,
+  subtitle,
+  heroFacts,
+  fitFor,
+  notFit,
+  products,
+  outcome,
+  steps,
+  afterFit,
+  afterSteps,
+  extra,
+  formInterest,
+}: DirectionPageProps) {
+  return (
+    <main id="main-content" className={`direction-page tone-${tone}`}>
+      <section className="direction-hero">
+        <div className="direction-hero-inner">
+          <Eyebrow>{label ?? `Стан ${number}`}</Eyebrow>
+          <h1>{title}</h1>
+          {quote ? <p className="direction-quote">{quote}</p> : null}
+          <svg className="hand-underline" viewBox="0 0 220 14" aria-hidden="true">
+            <path d="M2 9 C 40 2, 80 13, 120 6 S 190 3, 218 8" />
+          </svg>
+          <p className="direction-lead">
+            {subtitle.split("\n").map((line, index) => (
+              <span key={line}>
+                {index > 0 ? <br /> : null}
+                {line}
+              </span>
+            ))}
+          </p>
+          {heroFacts ? (
+            <ul className="hero-facts">
+              {heroFacts.map((f) => (
+                <li key={f}>{f}</li>
+              ))}
+            </ul>
+          ) : null}
+        </div>
+      </section>
+
+      <section className="fit-section">
+        <div className="fit-card">
+          <span className="card-icon" aria-hidden="true">
+            <Compass size={20} />
+          </span>
+          <h2>Це про тебе, якщо</h2>
+          <ul className="icon-list">
+            {fitFor.map((f) => (
+              <li key={f}>
+                <Check size={16} aria-hidden="true" />
+                {f}
+              </li>
+            ))}
+          </ul>
+        </div>
+        <div className="fit-card fit-not">
+          <span className="card-icon" aria-hidden="true">
+            <Footprints size={20} />
+          </span>
+          <h2>Це не твій формат, якщо</h2>
+          <ul className="icon-list">
+            {notFit.map((item) => (
+              <li key={item.text}>
+                <X size={16} aria-hidden="true" />
+                <span>
+                  <NotFitText item={item} />
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      {afterFit}
+
+      <section className="products-section" id="programs">
+        <div className="products-grid">
+          {products.map((p) => (
+            <ProductCard product={p} key={p.title} />
+          ))}
+        </div>
+        {outcome ? (
+          <p className="section-outcome">
+            <strong>З чим виходиш:</strong> {outcome}
+          </p>
+        ) : null}
+      </section>
+
+      {steps ? (
+        <section className="steps-section">
+          <div className="section-intro">
+            <Eyebrow>Процес</Eyebrow>
+            <h2>Як проходить</h2>
+          </div>
+          <StepsList steps={steps} />
+        </section>
+      ) : null}
+
+      {afterSteps}
+
+      {extra}
+
+      <section className="bridge-row">
+        <p>
+          Не твій стан?{" "}
+          <Link to="/" hash="states" className="inline-link">
+            Подивись інші <ArrowRight size={15} aria-hidden="true" />
+          </Link>
+        </p>
+      </section>
+
+      <RequestSection interest={formInterest} />
+    </main>
+  );
+}
