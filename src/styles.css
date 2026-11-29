@@ -3570,3 +3570,23 @@
   .editorial-home .methodology-section::after { margin-top: 40px; }
   .editorial-home .about-image { transform: rotate(-1deg); }
 }
+
+/* Folder v7: desktop-folder look from the references — two-tone, rounded front sheet, back sheet peeking out, soft bottom lip */
+.editorial-home .state-card:nth-child(even) {
+  --folder-bg: color-mix(in oklab, #96A6C5 52%, #fff);
+  --folder-back: color-mix(in oklab, var(--primary) 80%, var(--foreground));
+}
+.editorial-home .state-card { --r: 22px; }
+.editorial-home .state-group:nth-child(n) .state-card:nth-child(n) { border-radius: 24px; }
+.editorial-home .state-card:nth-child(n)::before,
+.editorial-home .state-group:nth-child(n) .state-card:nth-child(n)::before {
+  width: calc(100% + 8px);
+  border-radius: 0 var(--r) 0 0;
+}
+.editorial-home .state-card-front {
+  border-radius: 24px;
+  background-image:
+    linear-gradient(180deg, color-mix(in oklab, #fff 28%, transparent), transparent 38%),
+    linear-gradient(0deg, color-mix(in oklab, var(--folder-back) 14%, transparent) 0 14px, transparent 14px);
+  box-shadow: inset 0 1px 0 color-mix(in oklab, #fff 55%, transparent);
+}
