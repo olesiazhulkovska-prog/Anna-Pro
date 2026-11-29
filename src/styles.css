@@ -3741,3 +3741,19 @@
 /* ZM: remove bottom strips on folder cards */
 :root:root:root .editorial-home .state-card::after{display:none}
 :root:root:root .editorial-home .state-card-front{background-image:linear-gradient(oklab(1 0 0 / 0.28),rgba(0,0,0,0) 38%)}
+
+/* ZM methodology: desk sheets + folders */
+:root:root:root .editorial-home .methodology-timeline{gap:30px;padding-top:26px;align-items:start}
+:root:root:root .editorial-home .methodology-step{position:relative;padding:34px 24px 30px;border-radius:6px;box-shadow:0 12px 26px color-mix(in oklab,#2D120D 16%,transparent),0 1px 0 #fff inset;
+ background:repeating-linear-gradient(180deg,transparent 0 25px,color-mix(in oklab,var(--primary) 13%,transparent) 25px 26px) 0 96px/100% calc(100% - 96px) no-repeat,#fffaf0;transform:rotate(-1.4deg)}
+:root:root:root .editorial-home .methodology-step:nth-child(even){transform:rotate(1.1deg) translateY(10px)}
+:root:root:root .editorial-home .methodology-step:nth-child(3){transform:rotate(-.5deg)}
+:root:root:root .editorial-home .methodology-step::after{content:"";position:absolute;top:-16px;right:20px;left:auto;bottom:auto;width:14px;height:46px;background:none;border:3px solid #9b9ba8;border-radius:10px;transform:rotate(7deg);box-shadow:1px 2px 2px rgba(0,0,0,.12);z-index:2}
+:root:root:root .editorial-home .methodology-step .methodology-letter{width:auto;height:auto;background:none;border:0;border-radius:0;font-family:var(--font-heading);font-size:58px;line-height:1;color:var(--primary);justify-content:flex-start;margin-bottom:10px;box-shadow:none}
+:root:root:root .editorial-home .methodology-step .methodology-letter::after,:root:root:root .editorial-home .methodology-step .methodology-letter::before{display:none}
+:root:root:root .editorial-home .methodology-basis-grid{gap:56px 36px;padding-top:36px}
+:root:root:root .editorial-home .methodology-basis-item{--fb:#f6ece4;--bk:#c9b8b0;position:relative;isolation:isolate;border:0;border-top:0;padding:32px 28px 30px;background:none;box-shadow:none;border-radius:0}
+:root:root:root .editorial-home .methodology-basis-item:nth-child(2){--fb:#fbf3d6;--bk:var(--primary)}
+:root:root:root .editorial-home .methodology-basis-item:nth-child(3){--fb:#efe6f0;--bk:#c9ba90}
+:root:root:root .editorial-home .methodology-basis-item::before{content:"";position:absolute;z-index:-2;left:0;right:0;top:-28px;height:90px;background:var(--bk);border-radius:22px 22px 0 0;clip-path:polygon(0 0,38% 0,calc(38% + 22px) 28px,100% 28px,100% 100%,0 100%)}
+:root:root:root .editorial-home .methodology-basis-item::after{content:"";position:absolute;z-index:-1;inset:0;border-radius:24px;background:linear-gradient(oklab(1 0 0/.3),transparent 38%),var(--fb);box-shadow:0 10px 24px color-mix(in oklab,#2D120D 12%,transparent)}
