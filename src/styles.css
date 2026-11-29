@@ -3502,3 +3502,71 @@
   48%  { --hm1: 100%; --hm2: 100%; --hm3: 100%; --hm4: 100%; --hl: 0px; }
   100% { --hm1: 100%; --hm2: 100%; --hm3: 100%; --hm4: 100%; --hl: 76px; }
 }
+
+/* ===== ZMIST carousel language: bracket tags, wavy dotted dividers, taped polaroid ===== */
+/* Section tags as cream plaques in square brackets (text unchanged, brackets are CSS) */
+.editorial-home .state-group-head h3,
+.editorial-home .explore-band-label {
+  display: inline-flex;
+  align-items: center;
+  align-self: center;
+  justify-self: start;
+  width: fit-content;
+  padding: 7px 14px 8px;
+  background: var(--editorial-yellow);
+  color: var(--primary);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0;
+  text-transform: lowercase;
+}
+.editorial-home .state-group-head h3::before,
+.editorial-home .explore-band-label::before { content: "["; margin-right: 0.2em; }
+.editorial-home .state-group-head h3::after,
+.editorial-home .explore-band-label::after { content: "]"; margin-left: 0.2em; }
+
+/* Wavy dotted line with a cherry dot, between big sections */
+.editorial-home .states-section::after,
+.editorial-home .methodology-section::after {
+  content: "";
+  display: block;
+  grid-column: 1 / -1;
+  height: 60px;
+  margin-top: 64px;
+  background-image:
+    radial-gradient(circle, var(--primary) 7px, transparent 7.6px),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='1200' height='60' viewBox='0 0 1200 60'%3E%3Cpath d='M0 30 C 150 4 450 56 600 30 S 1050 4 1200 30' fill='none' stroke='%236F060D' stroke-width='3.2' stroke-linecap='round' stroke-dasharray='0.1 14'/%3E%3C/svg%3E");
+  background-repeat: no-repeat, repeat-x;
+  background-position: center, center;
+  background-size: 16px 16px, 1200px 60px;
+  pointer-events: none;
+}
+
+/* About photo as a polaroid with a strip of tape */
+.editorial-home .about-image {
+  position: relative;
+  align-self: start;
+  padding: 12px;
+  background: var(--editorial-white);
+  box-shadow: var(--editorial-shadow);
+  transform: rotate(-1.6deg);
+}
+.editorial-home .about-image::before {
+  content: "";
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  z-index: 2;
+  width: 112px;
+  height: 30px;
+  transform: translateX(-50%) rotate(-3deg);
+  background: color-mix(in oklab, var(--editorial-yellow) 82%, transparent);
+  box-shadow: 0 1px 3px color-mix(in oklab, var(--foreground) 18%, transparent);
+}
+@media (max-width: 720px) {
+  .editorial-home .states-section::after,
+  .editorial-home .methodology-section::after { margin-top: 40px; }
+  .editorial-home .about-image { transform: rotate(-1deg); }
+}
