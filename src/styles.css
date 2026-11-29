@@ -3728,3 +3728,8 @@
 
 /* ZM: pill phrase in Cormorant italic like quotes */
 :root:root:root:root .editorial-home .hero-paper-phrase{font-family:var(--font-script);font-style:italic;font-weight:500;font-size:54px;line-height:1.05;letter-spacing:0;white-space:nowrap}
+
+/* ZM: aligned folder back, full-width wine explore band */
+:root:root:root .editorial-home .state-card::before{right:0;width:100%}
+:root:root:root .editorial-home .explore-band{background:var(--primary);box-shadow:0 0 0 100vmax var(--primary);clip-path:inset(0 -100vmax);border-color:transparent;padding-block:28px;color:var(--editorial-yellow)}
+:root:root:root .editorial-home .explore-band .state-card-name,:root:root:root .editorial-home .explore-band .explore-band-quote,:root:root:root .editorial-home .explore-band .explore-band-text,:root:root:root .editorial-home .explore-band .state-card-price,:root:root:root .editorial-home .explore-band .state-card-link{color:var(--editorial-yellow)}
