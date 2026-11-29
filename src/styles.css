@@ -3590,3 +3590,110 @@
     linear-gradient(0deg, color-mix(in oklab, var(--folder-back) 14%, transparent) 0 14px, transparent 14px);
   box-shadow: inset 0 1px 0 color-mix(in oklab, #fff 55%, transparent);
 }
+
+/* ===== Editorial landing look: striped band, blue band, dark photo band, tickets, stamp note, taped stock polaroids ===== */
+/* Pinstripe band behind the states section */
+.editorial-home .states-section {
+  --zm-stripe-base: color-mix(in oklab, #F7EDC4 36%, #fff);
+  background: repeating-linear-gradient(90deg, var(--zm-stripe-base) 0 7px, color-mix(in oklab, var(--primary) 16%, var(--zm-stripe-base)) 7px 9px);
+}
+/* Dusty-blue band for the methodology */
+.editorial-home .methodology-section {
+  --zm-band: color-mix(in oklab, #96A6C5 48%, #fff);
+  background: var(--zm-band);
+}
+.editorial-home .methodology-letter {
+  background: var(--editorial-yellow);
+  color: var(--primary);
+  box-shadow: 0 0 0 8px var(--zm-band);
+}
+.editorial-home .methodology-editorial-photo::before { background: var(--editorial-yellow); }
+/* Dark photo band for the final call to action (stock photo, replace with your own later) */
+.editorial-home .final-cta {
+  background:
+    linear-gradient(180deg, color-mix(in oklab, var(--foreground) 80%, transparent), color-mix(in oklab, var(--foreground) 88%, transparent)),
+    url("https://images.unsplash.com/photo-1752225494606-ae09aca08bea?auto=format&fit=crop&w=1800&q=70") center / cover no-repeat;
+  color: var(--editorial-yellow);
+}
+.editorial-home .final-cta h2 { color: var(--editorial-yellow); }
+.editorial-home .final-cta h2::after { --zm-line: var(--editorial-yellow); margin-inline: auto; }
+.editorial-home .final-cta .eyebrow { color: color-mix(in oklab, var(--editorial-yellow) 80%, transparent); }
+.editorial-home .final-cta > p { color: color-mix(in oklab, var(--editorial-yellow) 88%, transparent); }
+.editorial-home .final-cta .button-primary { background: var(--editorial-yellow); color: var(--primary); border-color: var(--editorial-yellow); }
+.editorial-home .final-cta .button-secondary { background: transparent; color: var(--editorial-yellow); border-color: var(--editorial-yellow); }
+.editorial-home .final-cta .button-secondary:hover { background: var(--editorial-yellow); color: var(--primary); }
+/* Quote as a stamped paper note */
+.editorial-home .about-copy blockquote {
+  position: relative;
+  margin-top: 8px;
+  padding: 26px 32px;
+  border: 0;
+  background: color-mix(in oklab, #F7EDC4 55%, #fff);
+  outline: 1.5px dashed color-mix(in oklab, var(--primary) 55%, transparent);
+  outline-offset: -10px;
+  transform: rotate(-0.8deg);
+  box-shadow: 0 10px 24px color-mix(in oklab, var(--foreground) 9%, transparent);
+}
+/* Numbers as notched tickets */
+.editorial-home .stats-row { gap: 20px; border-top: 0; }
+.editorial-home .stats-row > div:not(.stats-roles) {
+  border: 0;
+  padding: 28px 30px 26px;
+  border-radius: 10px;
+  background: var(--primary);
+  color: var(--editorial-yellow);
+  -webkit-mask:
+    radial-gradient(circle 9px at 0 50%, #0000 97%, #000) left / 51% 100% no-repeat,
+    radial-gradient(circle 9px at 100% 50%, #0000 97%, #000) right / 51% 100% no-repeat;
+  mask:
+    radial-gradient(circle 9px at 0 50%, #0000 97%, #000) left / 51% 100% no-repeat,
+    radial-gradient(circle 9px at 100% 50%, #0000 97%, #000) right / 51% 100% no-repeat;
+}
+.editorial-home .stats-row > div:not(.stats-roles) strong { color: var(--editorial-yellow); }
+.editorial-home .stats-row > div:not(.stats-roles) span { color: color-mix(in oklab, var(--editorial-yellow) 82%, transparent); font-size: 0.85rem; }
+.editorial-home .stats-row > div:nth-child(2) { background: color-mix(in oklab, #96A6C5 70%, #fff); color: var(--foreground); }
+.editorial-home .stats-row > div:nth-child(2) strong { color: var(--primary); }
+.editorial-home .stats-row > div:nth-child(2) span { color: color-mix(in oklab, var(--foreground) 78%, transparent); }
+.editorial-home .stats-row .stats-roles { border: 0; }
+/* Taped stock polaroids where the page has empty space (wide screens only) */
+@media (min-width: 1320px) {
+  .editorial-home .journey-section,
+  .editorial-home .clients-section { position: relative; }
+  .editorial-home .journey-section::after,
+  .editorial-home .clients-section::after {
+    content: "";
+    position: absolute;
+    right: 70px;
+    top: 36px;
+    width: 300px;
+    height: 360px;
+    box-sizing: content-box;
+    border: 12px solid var(--editorial-white);
+    border-bottom-width: 50px;
+    background: url("https://images.unsplash.com/photo-1682669328101-3a0f8a12d06d?auto=format&fit=crop&w=700&q=70") center / cover no-repeat;
+    box-shadow: var(--editorial-shadow);
+    transform: rotate(3deg);
+    pointer-events: none;
+  }
+  .editorial-home .clients-section::after {
+    top: 24px;
+    height: 230px;
+    background-image: url("https://images.unsplash.com/photo-1758518730136-1bf4fa26ccbf?auto=format&fit=crop&w=800&q=70");
+    transform: rotate(-3deg);
+  }
+  .editorial-home .journey-section::before,
+  .editorial-home .clients-section::before {
+    content: "";
+    position: absolute;
+    z-index: 2;
+    right: 166px;
+    top: 24px;
+    width: 112px;
+    height: 28px;
+    background: color-mix(in oklab, var(--editorial-yellow) 82%, transparent);
+    box-shadow: 0 1px 3px color-mix(in oklab, var(--foreground) 18%, transparent);
+    transform: rotate(-4deg);
+    pointer-events: none;
+  }
+  .editorial-home .clients-section::before { top: 12px; transform: rotate(3deg); }
+}
