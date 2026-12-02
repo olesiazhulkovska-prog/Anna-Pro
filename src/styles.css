@@ -4084,3 +4084,7 @@
 :root:root:root:root:root:root .editorial-home .states-section:before{left:16.2% !important;height:74.5% !important}
 :root:root:root:root:root:root .editorial-home .states-section h2{font-size:52px !important;line-height:57px !important}
 }
+
+
+/* Thin underline on the "Не впізнала себе?" link */
+:root:root:root:root:root .editorial-home .states-fallback .inline-link{text-decoration-thickness:1px !important;text-underline-offset:6px !important}
