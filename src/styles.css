@@ -11,8 +11,6 @@
  */
 
 @theme inline {
-  :root:root:root .editorial-home .methodology-section .methodology-timeline .methodology-step:last-child{border-bottom:0 !important}
-  
   --font-sans: "Montserrat", sans-serif;
   --font-display: "Montserrat", sans-serif;
   --font-script: "Cormorant Garamond", serif;
