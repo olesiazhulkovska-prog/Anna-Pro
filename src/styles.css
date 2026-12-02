@@ -4077,3 +4077,10 @@
 :root:root:root:root:root:root:root .editorial-home .states-section .explore-band .explore-band-label{left:34px !important;top:-50px !important;height:34px !important;padding:6.8px 13.6px !important;border:.68px solid #5b000c !important;border-radius:68px !important;font-size:13.6px !important;line-height:20.4px !important;letter-spacing:-.2px !important}
 :root:root:root:root:root:root:root .editorial-home .states-section .explore-band .explore-band-label::before{content:"3" !important;left:-35px !important;top:-.68px !important;width:34px !important;height:34px !important;border:.68px solid #5b000c !important;border-radius:68px !important;font:400 13.6px/20.4px Montserrat,sans-serif !important;letter-spacing:-.272px !important}
 }
+
+
+/* Decor scales with the section; scenarios heading 52px (desktop) */
+@media (min-width:900px){
+:root:root:root:root:root:root .editorial-home .states-section:before{left:16.2% !important;height:74.5% !important}
+:root:root:root:root:root:root .editorial-home .states-section h2{font-size:52px !important;line-height:57px !important}
+}
