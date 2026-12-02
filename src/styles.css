@@ -3856,3 +3856,24 @@
 :root:root:root .editorial-home .explore-band .state-card-link{background:#fff;color:#5b000c}
 :root:root:root .editorial-home .states-section>p:last-child{margin-top:12px;text-align:center;font:italic 500 28px/1.15 "Cormorant Garamond",serif;color:#5b000c}
 }@media (max-width:899px){:root:root:root .editorial-home .state-group-index{padding:7px 0;min-height:36px;box-sizing:border-box}}
+
+/* Figma port: card details */
+
+:root:root:root .editorial-home .state-card-link svg{border:0;background:none;border-radius:0;padding:0;width:18px;height:18px;box-shadow:none;transform:none;margin:0}
+:root:root:root .editorial-home .state-card-link::before,:root:root:root .editorial-home .state-card-link::after,:root:root:root .editorial-home .state-link-label::before,:root:root:root .editorial-home .state-link-label::after{display:none;content:none}
+:root:root:root .editorial-home .state-card-link{flex-direction:row-reverse}
+:root:root:root .editorial-home .state-group-head h3::before,:root:root:root .editorial-home .state-group-head h3::after,:root:root:root .editorial-home .explore-band-label::before,:root:root:root .editorial-home .explore-band-label::after{content:none;display:none}
+:root:root:root .editorial-home .state-card-price{display:flex;align-items:center;gap:30px}
+:root:root:root .editorial-home .state-card-price-note{display:flex;align-items:center;gap:30px;max-width:295px;font:400 16px/1.1 Montserrat,sans-serif;letter-spacing:-.32px;color:#868585}
+:root:root:root .editorial-home .state-card-price-note::before{content:"/";font:600 32px/1 "Inter Tight",Montserrat,sans-serif;letter-spacing:-.64px;color:#6f060d}
+:root:root:root .editorial-home .state-group-cards .state-card:nth-child(2) .state-card-price-note::before,:root:root:root .editorial-home .state-group:nth-child(2) .state-card:nth-child(3) .state-card-price-note::before{color:#2e120e}
+:root:root:root .editorial-home .state-group:nth-child(2) .state-card:nth-child(2) .state-card-price-note::before{color:#6f060d}
+@media (min-width:900px){
+:root:root:root .editorial-home .state-card,:root:root:root .editorial-home .explore-band{height:400px;min-height:0;box-sizing:border-box}
+:root:root:root .editorial-home .state-card-footer{gap:clamp(40px,6.5vw,125px)}
+}
+@media (max-width:899px){
+:root:root:root .editorial-home .state-card-price{flex-direction:column;align-items:flex-start;gap:6px}
+:root:root:root .editorial-home .state-card-price-note{font-size:13px;letter-spacing:-.26px;max-width:none;color:inherit;gap:0}
+:root:root:root .editorial-home .state-card-price-note::before{content:none}
+}
