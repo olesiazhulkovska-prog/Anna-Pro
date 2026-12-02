@@ -3757,3 +3757,102 @@
 :root:root:root .editorial-home .methodology-basis-item:nth-child(3){--fb:#efe6f0;--bk:#c9ba90}
 :root:root:root .editorial-home .methodology-basis-item::before{content:"";position:absolute;z-index:-2;left:0;right:0;top:-28px;height:90px;background:var(--bk);border-radius:22px 22px 0 0;clip-path:polygon(0 0,38% 0,calc(38% + 22px) 28px,100% 28px,100% 100%,0 100%)}
 :root:root:root .editorial-home .methodology-basis-item::after{content:"";position:absolute;z-index:-1;inset:0;border-radius:24px;background:linear-gradient(oklab(1 0 0/.3),transparent 38%),var(--fb);box-shadow:0 10px 24px color-mix(in oklab,#2D120D 12%,transparent)}
+
+/* Figma port: scenarios section */
+
+@media (min-width:900px){
+:root:root:root .editorial-home .states-section{background:#fbf7e5}
+:root:root:root .editorial-home .state-group-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;align-items:stretch}
+:root:root:root .editorial-home .state-card{display:grid;grid-template-columns:340px minmax(0,1fr);grid-template-rows:1fr auto;column-gap:24px;row-gap:24px;min-height:400px;padding:40px;border-radius:20px;border:0;background:#ebded5;color:#6f060d;box-shadow:0 3px 40px rgba(0,0,0,.1);transform:none;clip-path:none;overflow:visible}
+:root:root:root .editorial-home .state-card::before,:root:root:root .editorial-home .state-card::after,:root:root:root .editorial-home .state-card-front{display:none}
+:root:root:root .editorial-home .state-card-title{grid-column:1;grid-row:1;display:flex;flex-direction:column;gap:24px}
+:root:root:root .editorial-home .state-card-name{font:700 48px/1 var(--font-sans,Montserrat),sans-serif;letter-spacing:-.96px;color:inherit}
+:root:root:root .editorial-home .state-card-note{font:600 16px/1 Montserrat,sans-serif;letter-spacing:-.32px;color:inherit}
+:root:root:root .editorial-home .state-card-quote,:root:root:root .editorial-home .state-card-description{grid-column:2;color:inherit}
+:root:root:root .editorial-home .state-card-quote{grid-row:1;align-self:start;font:italic 700 30px/1 var(--font-script),serif;letter-spacing:-.6px;margin:0 0 16px}
+:root:root:root .editorial-home .state-card-description{grid-row:1;align-self:end;font:400 20px/1.39 Montserrat,sans-serif;letter-spacing:-.4px;margin:0}
+:root:root:root .editorial-home .state-card-footer{grid-column:1 / -1;grid-row:2;display:flex;flex-direction:row-reverse;justify-content:flex-end;align-items:center;gap:60px;border:0;padding:0;background:none}
+:root:root:root .editorial-home .state-card-link{display:inline-flex;align-items:center;gap:16px;background:#6f060d;color:#fff;border-radius:100px;padding:20px 40px;width:240px;justify-content:center;font:400 20px/1 Montserrat,sans-serif;letter-spacing:-.4px;text-transform:lowercase}
+:root:root:root .editorial-home .state-card-price{font:700 28px/1.1 Montserrat,sans-serif;letter-spacing:-.56px;color:inherit}
+}
+@media (min-width:900px){
+:root:root:root .editorial-home .state-card{grid-template-rows:auto 1fr auto}
+:root:root:root .editorial-home .state-card-title{grid-row:1 / 3}
+:root:root:root .editorial-home .state-card-quote{grid-row:1;font-family:"Cormorant Garamond",var(--font-script),serif;font-style:italic;font-weight:700}
+:root:root:root .editorial-home .state-card-description{grid-row:2;align-self:start}
+:root:root:root .editorial-home .states-section .section-intro h2{font:800 60px/1.1 Montserrat,sans-serif;letter-spacing:-1.8px;text-transform:uppercase;color:#2e120e}
+:root:root:root .editorial-home .states-section .section-intro h2::after,:root:root:root .editorial-home .states-section .section-intro::after{display:none}
+:root:root:root .editorial-home .states-section .section-intro p{font:400 24px/1.1 Montserrat,sans-serif;letter-spacing:-.96px;color:#2e120e}
+:root:root:root .editorial-home .state-group-head{display:flex;align-items:stretch;gap:0;margin-bottom:40px;border:0;background:none}
+:root:root:root .editorial-home .state-group-index{display:flex;align-items:center;justify-content:center;width:50px;padding:10px 0;border:1px solid #2e120e;border-radius:100px;background:none;color:#5b000c;font:400 20px/30px Montserrat,sans-serif}
+:root:root:root .editorial-home .state-group-head h3{margin:0;padding:10px 20px;border:1px solid #2e120e;border-radius:100px;background:#bbc5da;color:#2e120e;font:600 14px/30px Montserrat,sans-serif;letter-spacing:0;text-transform:uppercase}
+:root:root:root .editorial-home .state-group:nth-child(2) .state-group-head h3{background:#f6edc4;border-color:#5b000c;color:#5b000c}
+:root:root:root .editorial-home .state-group-cards .state-card:nth-child(2){background:#bbc5da;color:#2e120e}
+:root:root:root .editorial-home .state-group-cards .state-card:nth-child(2) .state-card-link{background:#2e120e}
+:root:root:root .editorial-home .state-group:nth-child(2) .state-card:nth-child(1){background:#f6edc4}
+:root:root:root .editorial-home .state-group:nth-child(2) .state-card:nth-child(2){background:#ebded5;color:#6f060d}
+:root:root:root .editorial-home .state-group:nth-child(2) .state-card:nth-child(2) .state-card-link{background:#6f060d}
+:root:root:root .editorial-home .state-group:nth-child(2) .state-card:nth-child(3){background:#bbc5da;color:#2e120e}
+:root:root:root .editorial-home .state-group:nth-child(2) .state-card:nth-child(3) .state-card-link{background:#2e120e}
+}
+@media (min-width:900px){
+:root:root:root .editorial-home .states-section{max-width:none;width:100%;padding-inline:40px}
+:root:root:root .editorial-home .states-section>*{max-width:none;width:100%;margin-inline:0}
+:root:root:root .editorial-home .state-card{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);row-gap:0}
+:root:root:root .editorial-home .state-card-name{font-size:clamp(34px,2.5vw,48px)}
+:root:root:root .editorial-home .state-card-footer{margin-top:24px}
+:root:root:root .editorial-home .state-card-quote{font-size:clamp(24px,1.6vw,30px)}
+:root:root:root .editorial-home .state-card-description{font-size:clamp(16px,1.05vw,20px)}
+:root:root:root .editorial-home .state-group{margin-bottom:0}
+:root:root:root .editorial-home .state-groups{display:flex;flex-direction:column;gap:80px}
+}@media (min-width:900px){:root:root:root .editorial-home .state-card-footer{grid-row:3}:root:root:root .editorial-home .state-card{align-content:stretch}}
+@media (min-width:900px){
+:root:root:root .editorial-home .explore-band{position:relative;display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);grid-template-rows:auto 1fr auto;column-gap:24px;row-gap:0;width:calc(50% - 2px);min-height:400px;margin:80px 0 0 auto;padding:40px;border:0;border-radius:20px;background:#6f060d;box-shadow:0 3px 40px rgba(0,0,0,.1);clip-path:none;color:#fff}
+:root:root:root .editorial-home .explore-band-label{position:absolute;left:calc(-100% - 4px);top:0;padding:10px 20px;border:1px solid #5b000c;border-radius:100px;background:#6f060d;color:#fff;font:600 14px/30px Montserrat,sans-serif;text-transform:uppercase}
+:root:root:root .editorial-home .explore-band-main{display:contents}
+:root:root:root .editorial-home .explore-band .state-card-name{grid-column:1;grid-row:1 / 3;font:700 clamp(34px,2.5vw,48px)/1 Montserrat,sans-serif;letter-spacing:-.96px;color:#fff}
+:root:root:root .editorial-home .explore-band-quote{grid-column:2;grid-row:1;font:italic 700 clamp(24px,1.6vw,30px)/1 "Cormorant Garamond",serif;color:#fff;margin:0 0 16px}
+:root:root:root .editorial-home .explore-band-text{grid-column:2;grid-row:2;font:400 clamp(16px,1.05vw,20px)/1.39 Montserrat,sans-serif;color:#fff;margin:0}
+:root:root:root .editorial-home .explore-band .state-card-footer{grid-column:1 / -1;grid-row:3;margin-top:24px}
+:root:root:root .editorial-home .explore-band .state-card-link{background:#fff;color:#5b000c}
+:root:root:root .editorial-home .explore-band .state-card-price{color:#fff}
+}
+@media (min-width:900px){
+:root:root:root .editorial-home .explore-band-label{margin:0;transform:none;right:auto}
+:root:root:root .editorial-home .explore-band .state-card-name{align-self:start}
+:root:root:root .editorial-home .states-closing,:root:root:root .editorial-home .states-section>p:last-child{margin-top:80px;text-align:center;font:italic 500 50px/1 "Cormorant Garamond",serif;letter-spacing:-1px;color:#5b000c}
+:root:root:root .editorial-home .states-section>p:last-child a{font:inherit;text-decoration:underline}
+}
+@media (max-width:899px){
+:root:root:root .editorial-home .states-section{background:#fbf7e5;padding:56px 20px 48px}
+:root:root:root .editorial-home .states-section .section-intro h2{font:800 30px/1.1 Montserrat,sans-serif;letter-spacing:-.9px;text-transform:uppercase;color:#2e120e}
+:root:root:root .editorial-home .states-section .section-intro p{font:400 15px/1.45 Montserrat,sans-serif;letter-spacing:-.6px;color:#2e120e}
+:root:root:root .editorial-home .state-groups{display:flex;flex-direction:column;gap:32px}
+:root:root:root .editorial-home .state-group-head{display:flex;margin-bottom:16px}
+:root:root:root .editorial-home .state-group-index{display:flex;align-items:center;justify-content:center;width:34px;border:1px solid #2e120e;border-radius:100px;background:none;color:#5b000c;font:400 13.6px/20px Montserrat,sans-serif}
+:root:root:root .editorial-home .state-group-head h3{margin:0;padding:7px 14px;border:1px solid #2e120e;border-radius:100px;background:#bbc5da;color:#2e120e;font:600 12px/20px Montserrat,sans-serif;text-transform:uppercase}
+:root:root:root .editorial-home .state-group:nth-child(2) .state-group-head h3{background:#f6edc4;border-color:#5b000c;color:#5b000c}
+:root:root:root .editorial-home .state-group-cards{display:flex;flex-direction:column;gap:16px}
+:root:root:root .editorial-home .state-card,:root:root:root .editorial-home .explore-band{display:flex;flex-direction:column;gap:20px;min-height:0;width:100%;margin:0;padding:24px;border:0;border-radius:16px;background:#ebded5;color:#6f060d;box-shadow:0 8px 10px rgba(0,0,0,.08);clip-path:none;transform:none}
+:root:root:root .editorial-home .state-card::before,:root:root:root .editorial-home .state-card::after,:root:root:root .editorial-home .state-card-front{display:none}
+:root:root:root .editorial-home .state-card-title{display:flex;flex-direction:column;gap:8px}
+:root:root:root .editorial-home .state-card-name,:root:root:root .editorial-home .explore-band .state-card-name{font:700 28px/1.1 Montserrat,sans-serif;letter-spacing:-.56px;color:inherit}
+:root:root:root .editorial-home .state-card-note{font:600 13px/1.4 Montserrat,sans-serif;color:inherit}
+:root:root:root .editorial-home .state-card-quote,:root:root:root .editorial-home .explore-band-quote{font:italic 700 23px/1.1 "Cormorant Garamond",serif;letter-spacing:-.46px;margin:0;color:inherit}
+:root:root:root .editorial-home .state-card-description,:root:root:root .editorial-home .explore-band-text{font:400 15px/1.45 Montserrat,sans-serif;letter-spacing:-.3px;margin:0;color:inherit}
+:root:root:root .editorial-home .explore-band-main{display:flex;flex-direction:column;gap:12px}
+:root:root:root .editorial-home .explore-band-label{position:static;order:-1;align-self:flex-start;padding:7px 14px;border-radius:100px;background:#fff;color:#5b000c;font:600 12px/20px Montserrat,sans-serif;text-transform:uppercase}
+:root:root:root .editorial-home .state-card-footer{display:flex;flex-direction:column;align-items:stretch;gap:16px;border:0;padding:0;background:none;margin:0}
+:root:root:root .editorial-home .state-card-price{font:700 18px/1.4 Montserrat,sans-serif;letter-spacing:-.36px;color:inherit}
+:root:root:root .editorial-home .state-card-link{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;padding:14px;border-radius:100px;background:#6f060d;color:#fff;font:400 14px/1.4 Montserrat,sans-serif;text-transform:lowercase}
+:root:root:root .editorial-home .state-group-cards .state-card:nth-child(2){background:#bbc5da;color:#2e120e}
+:root:root:root .editorial-home .state-group-cards .state-card:nth-child(2) .state-card-link{background:#2e120e}
+:root:root:root .editorial-home .state-group:nth-child(2) .state-card:nth-child(1){background:#f6edc4}
+:root:root:root .editorial-home .state-group:nth-child(2) .state-card:nth-child(2){background:#ebded5;color:#6f060d}
+:root:root:root .editorial-home .state-group:nth-child(2) .state-card:nth-child(2) .state-card-link{background:#6f060d}
+:root:root:root .editorial-home .state-group:nth-child(2) .state-card:nth-child(3){background:#bbc5da;color:#2e120e}
+:root:root:root .editorial-home .state-group:nth-child(2) .state-card:nth-child(3) .state-card-link{background:#2e120e}
+:root:root:root .editorial-home .explore-band{background:#6f060d;color:#fff;margin-top:32px}
+:root:root:root .editorial-home .explore-band .state-card-link{background:#fff;color:#5b000c}
+:root:root:root .editorial-home .states-section>p:last-child{margin-top:12px;text-align:center;font:italic 500 28px/1.15 "Cormorant Garamond",serif;color:#5b000c}
+}@media (max-width:899px){:root:root:root .editorial-home .state-group-index{padding:7px 0;min-height:36px;box-sizing:border-box}}
