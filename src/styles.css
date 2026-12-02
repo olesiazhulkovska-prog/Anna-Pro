@@ -3982,3 +3982,24 @@
 @media (max-width:1023.98px){
 :root:root:root:root:root .editorial-home .home-hero{background:linear-gradient(180deg, rgba(41,25,17,0) 330px, rgba(41,25,17,0) 395px, #291911 560px), url(/hero-portrait.webp) 50% 96px/auto 520px no-repeat, #291911 !important}
 }
+
+/* Cards at 900-1700px: prices no longer wrap, explore button left, auto height */
+
+@media (min-width:900px){
+:root:root:root:root .editorial-home .states-section .state-group-cards{grid-auto-rows:minmax(400px,auto) !important}
+:root:root:root:root .editorial-home .states-section .state-card{height:auto !important;min-height:400px}
+:root:root:root:root .editorial-home .states-section .explore-band{height:auto !important;min-height:400px}
+:root:root:root:root .editorial-home .states-section .state-card-link{margin:0 !important}
+}
+@media (min-width:900px) and (max-width:1699.98px){
+:root:root:root:root .editorial-home .states-section .state-card-footer{gap:40px !important}
+:root:root:root:root .editorial-home .states-section .state-card-price{flex-direction:column !important;align-items:flex-start !important;gap:4px !important}
+:root:root:root:root .editorial-home .states-section .state-card-price-note{max-width:220px}
+:root:root:root:root .editorial-home .states-section .state-card-price-note::before{content:none !important;display:none !important}
+}
+@media (min-width:900px) and (max-width:1299.98px){
+:root:root:root:root .editorial-home .states-section .state-card-footer{flex-direction:column !important;align-items:flex-start !important;gap:16px !important}
+:root:root:root:root .editorial-home .states-section .state-card-price-note{max-width:none !important}
+:root:root:root:root .editorial-home .states-section .state-group-cards>.state-card{grid-template-columns:minmax(0,1fr) minmax(0,1fr) !important;column-gap:24px}
+:root:root:root:root .editorial-home .states-section .state-card .state-card-name{font-size:28px !important;line-height:1.05 !important;overflow-wrap:anywhere}
+}
