@@ -4044,3 +4044,16 @@
 :root:root:root:root:root:root:root .editorial-home .states-section .explore-band .explore-band-label{position:absolute !important;left:50px !important;top:-68px !important;height:36px !important;margin:0 !important;padding:7px 14px !important;background:#6f060d !important;color:#fff !important;border:1px solid #5b000c !important;box-sizing:border-box !important;align-self:auto !important;white-space:nowrap}
 :root:root:root:root:root:root:root .editorial-home .states-section .explore-band .explore-band-label::before{content:"3" !important;display:flex !important;position:absolute !important;left:-51px !important;top:-1px !important;width:34px !important;height:36px !important;align-items:center;justify-content:center;border:1px solid #2e120e !important;border-radius:100px !important;background:none !important;color:#5b000c !important;font:400 13.6px/1 Montserrat,sans-serif !important;box-sizing:border-box}
 }
+
+/* Desktop cards: 16px gap, 34px titles */
+
+@media (min-width:900px){
+:root:root:root:root:root .editorial-home .states-section .state-group-cards{gap:16px !important}
+:root:root:root:root:root .editorial-home .states-section .explore-band{width:calc(50% - 8px) !important}
+}
+@media (min-width:1300px){
+:root:root:root:root:root .editorial-home .states-section .state-card .state-card-name{font-size:34px !important;line-height:1.05 !important}
+}
+@media (min-width:900px){
+:root:root:root:root:root:root:root .editorial-home .states-section .explore-band .explore-band-label{left:calc(-100% - 86px) !important}
+}
