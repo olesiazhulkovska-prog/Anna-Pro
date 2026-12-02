@@ -4003,3 +4003,20 @@
 :root:root:root:root .editorial-home .states-section .state-group-cards>.state-card{grid-template-columns:minmax(0,1fr) minmax(0,1fr) !important;column-gap:24px}
 :root:root:root:root .editorial-home .states-section .state-card .state-card-name{font-size:28px !important;line-height:1.05 !important;overflow-wrap:anywhere}
 }
+
+/* Mobile: equal card heights, burgundy card fix, hero spacing, no h2 dots */
+
+:root:root:root:root .editorial-home .states-section h2::after{display:none !important;content:none !important}
+@media (max-width:899.98px){
+:root:root:root:root .editorial-home .states-section .state-card,:root:root:root:root .editorial-home .states-section .explore-band{height:560px !important;min-height:0 !important;box-sizing:border-box !important}
+:root:root:root:root .editorial-home .states-section .state-card .state-card-footer,:root:root:root:root .editorial-home .states-section .explore-band .state-card-footer{margin-top:auto !important}
+:root:root:root:root .editorial-home .states-section .explore-band{padding:24px !important;align-items:flex-start !important;text-align:left !important;justify-content:flex-start !important}
+:root:root:root:root .editorial-home .states-section .explore-band .explore-band-main{align-items:flex-start !important;text-align:left !important}
+:root:root:root:root .editorial-home .states-section .explore-band .state-card-footer{align-self:stretch !important;align-items:stretch !important}
+:root:root:root:root:root:root .editorial-home .states-section .explore-band .explore-band-label{color:#6f060d !important;align-self:flex-start !important}
+}
+@media (max-width:379.98px){:root:root:root:root .editorial-home .states-section .state-card,:root:root:root:root .editorial-home .states-section .explore-band{height:600px !important}}
+@media (max-width:1023.98px){
+:root:root:root:root:root .editorial-home .home-hero h1{font-weight:700 !important}
+:root:root:root:root:root .editorial-home .home-hero .hero-paper-phrase{margin-top:16px !important}
+}
