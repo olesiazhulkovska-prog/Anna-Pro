@@ -4243,3 +4243,10 @@
 
 /* methodology: first step card open by default */
 @media (min-width:1280px){:root:root:root:root:root:root:root .editorial-home .methodology-section .methodology-timeline:not(:has(.methodology-step:hover,.methodology-step:focus-within)) .methodology-step:first-child p,:root:root:root:root:root:root:root .editorial-home .methodology-section .methodology-timeline:not(:has(.methodology-step:hover,.methodology-step:focus-within)) .methodology-step:first-child::before{opacity:1 !important;transform:none !important}}
+
+/* explore band (red card) mobile: compact + label inside grid */
+@media (max-width:767px){
+:root:root:root:root:root:root .editorial-home .explore-band{gap:16px !important;min-height:0 !important;height:auto !important;aspect-ratio:auto !important}
+:root:root:root:root:root:root .editorial-home .explore-band .state-card-footer{margin-top:16px !important}
+:root:root:root:root:root:root .editorial-home .explore-band .explore-band-label{white-space:nowrap !important;max-width:calc(100% - 34px) !important;box-sizing:border-box;font-size:min(14.5px,calc((100vw - 130px)/22.5)) !important}
+}
