@@ -4109,7 +4109,7 @@
 :root:root:root:root:root:root .editorial-home .methodology-section .methodology-step p{font-family:Montserrat,sans-serif !important;font-weight:400 !important;margin:0 !important}
 :root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis>.methodology-basis-title,:root:root:root:root:root:root .editorial-home .methodology-section .methodology-final,:root:root:root:root:root:root .editorial-home .methodology-section .methodology-final p,:root:root:root:root:root:root .editorial-home .methodology-section .methodology-final a,:root:root:root:root:root:root .editorial-home .methodology-section .methodology-final a *{color:#f6edc4 !important}
 :root:root:root:root:root:root .editorial-home .methodology-section .methodology-final a{border-color:#f6edc4 !important}
-@media (min-width:1024px){
+@media (min-width:1280px){
 :root:root:root:root:root:root .editorial-home .methodology-section{--mu:calc(min(100vw,1920px)/1920);display:grid !important;grid-template-columns:calc(747*var(--mu)) 1fr !important;column-gap:calc(208*var(--mu)) !important;align-items:start;padding:calc(200*var(--mu)) calc(40*var(--mu)) calc(110*var(--mu)) !important}
 :root:root:root:root:root:root .editorial-home .methodology-section::before{left:calc(-331*var(--mu));top:0;width:calc(1521*var(--mu));height:calc(885*var(--mu))}
 :root:root:root:root:root:root .editorial-home .methodology-section .methodology-title{grid-column:1;grid-row:1;display:block !important;padding:0 !important;margin:0 !important;max-width:none !important;width:calc(747*var(--mu))}
@@ -4117,7 +4117,6 @@
 :root:root:root:root:root:root .editorial-home .methodology-section .methodology-title h2{font-size:calc(90*var(--mu)) !important;line-height:calc(71*var(--mu)) !important;margin-bottom:calc(40*var(--mu)) !important}
 :root:root:root:root:root:root .editorial-home .methodology-section .methodology-title h2+p,:root:root:root:root:root:root .editorial-home .methodology-section .methodology-title p+p{font-size:calc(24*var(--mu)) !important;line-height:1.4 !important;letter-spacing:-.04em !important}
 :root:root:root:root:root:root .editorial-home .methodology-section .methodology-timeline{grid-column:2;grid-row:1;display:block !important;width:calc(561.6*var(--mu));margin-top:calc(40.14*var(--mu)) !important;height:auto !important}
-:root:root:root:root:root:root .editorial-home .methodology-section .methodology-timeline:hover .methodology-step:not(:hover){opacity:.45}
 :root:root:root:root:root:root .editorial-home .methodology-section .methodology-step{display:block !important;position:relative !important;width:calc(561.6*var(--mu)) !important;height:calc(110.76*var(--mu)) !important;padding:0 !important;background:none !important;border:0 !important;border-bottom:max(1px,calc(.78*var(--mu))) solid #71594a !important;opacity:1;transition:opacity .25s ease}
 :root:root:root:root:root:root .editorial-home .methodology-section .methodology-step .methodology-letter{position:absolute !important;left:calc(-4.2*var(--mu)) !important;top:calc(16.04*var(--mu)) !important;width:calc(80*var(--mu)) !important;height:calc(80*var(--mu)) !important;border-radius:calc(4*var(--mu)) !important;font-size:calc(71.76*var(--mu)) !important;line-height:1 !important}
 :root:root:root:root:root:root .editorial-home .methodology-section .methodology-step h3{position:absolute !important;left:calc(148.2*var(--mu)) !important;top:calc(24.96*var(--mu)) !important;width:calc(413.4*var(--mu));font-size:calc(56.16*var(--mu)) !important;line-height:calc(65.52*var(--mu)) !important}
@@ -4127,7 +4126,7 @@
 :root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis,:root:root:root:root:root:root .editorial-home .methodology-section .methodology-final{grid-column:1 / -1}
 :root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis{margin-top:calc(80*var(--mu)) !important}
 }
-@media (max-width:1023.98px){
+@media (max-width:1279.98px){
 :root:root:root:root:root:root .editorial-home .methodology-section{display:flex !important;flex-direction:column;gap:32px !important;padding:56px 20px 48px !important;background:linear-gradient(180deg,rgba(0,0,0,0) 0%,#291911 100%),#2d1b12 !important}
 :root:root:root:root:root:root .editorial-home .methodology-section::before{left:-58px;top:8px;width:495px;height:289px}
 :root:root:root:root:root:root .editorial-home .methodology-section .methodology-title{display:flex !important;flex-direction:column;gap:20px;padding:0 !important;margin:0 !important;max-width:none !important;width:100%}
@@ -4144,4 +4143,21 @@
 :root:root:root:root:root:root .editorial-home .methodology-section .methodology-step p{position:static !important;grid-column:1 / -1;grid-row:2;background:var(--tone) !important;color:#6f060d !important;border-radius:8px;padding:18px 20px 20px !important;font-size:15px !important;line-height:22px !important;opacity:1 !important;transform:none !important;width:auto !important;pointer-events:auto}
 :root:root:root:root:root:root .editorial-home .methodology-section .methodology-step p::before{content:"0" counter(mstep) " / 05";display:block;font-size:11px;line-height:16px;margin-bottom:12px}
 }
-@media (min-width:1024px){:root:root:root:root:root:root .editorial-home .methodology-section .methodology-title,:root:root:root:root:root:root .editorial-home .methodology-section .methodology-timeline{align-self:start !important}}@media (min-width:1024px){:root:root:root:root:root:root .editorial-home .methodology-section{align-content:start !important;min-height:0 !important;grid-template-rows:auto auto auto !important}}:root:root:root:root:root:root .editorial-home .methodology-section .methodology-title{top:0 !important}
+@media (min-width:1280px){:root:root:root:root:root:root .editorial-home .methodology-section .methodology-title,:root:root:root:root:root:root .editorial-home .methodology-section .methodology-timeline{align-self:start !important}}@media (min-width:1280px){:root:root:root:root:root:root .editorial-home .methodology-section{align-content:start !important;min-height:0 !important;grid-template-rows:auto auto auto !important}}:root:root:root:root:root:root .editorial-home .methodology-section .methodology-title{top:0 !important}
+@media (min-width:1280px){
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-step:nth-child(1){--k:0;--L:"З";--N:"ЗУПИНКА"}
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-step:nth-child(2){--k:1;--L:"М";--N:"МАПА"}
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-step:nth-child(3){--k:2;--L:"І";--N:"ІМПУЛЬСИ"}
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-step:nth-child(4){--k:3;--L:"С";--N:"СТРУКТУРА"}
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-step:nth-child(5){--k:4;--L:"Т";--N:"ТЕСТ"}
+
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-step{--ct:calc((46.86 - 110.76*var(--k))*var(--mu))}
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-step::before{content:"0" counter(mstep) " / 05" !important;display:block !important;position:absolute;left:calc(595*var(--mu));top:var(--ct);width:calc(290*var(--mu));height:calc(394*var(--mu));box-sizing:border-box;padding:calc(19.6*var(--mu)) calc(22*var(--mu));background:var(--tone);border-radius:calc(16*var(--mu));color:#6f060d;font:400 max(11px,calc(12*var(--mu)))/calc(16*var(--mu)) Montserrat,sans-serif;opacity:0;transform:translateX(calc(-8*var(--mu)));transition:opacity .25s ease,transform .25s ease;pointer-events:none;z-index:0}
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-step:hover::before,:root:root:root:root:root:root .editorial-home .methodology-section .methodology-step:focus-within::before{opacity:1;transform:none}
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-step p{left:calc(617*var(--mu)) !important;top:calc(var(--ct) + 241.5*var(--mu)) !important;width:calc(246*var(--mu)) !important;font-size:max(13px,calc(16*var(--mu))) !important;line-height:1.46 !important;color:#6f060d !important;z-index:1}
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-step p::before{content:var(--L) !important;display:block !important;position:absolute;left:0;top:calc(-184.5*var(--mu));font-size:calc(108*var(--mu));line-height:calc(108*var(--mu));font-weight:400;letter-spacing:0;color:#6f060d}
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-step p::after{content:var(--N) !important;display:block !important;position:absolute;left:0;top:calc(-56.5*var(--mu));width:100%;height:calc(39*var(--mu));box-sizing:border-box;border-bottom:1px solid rgba(111,6,13,.22);font-weight:500;font-size:max(14px,calc(22*var(--mu)));line-height:calc(28*var(--mu));color:#6f060d}
+}
+@media (max-width:1279.98px){
+:root:root:root:root:root:root .editorial-home .methodology-section{padding-left:max(20px,calc(50% - 360px)) !important;padding-right:max(20px,calc(50% - 360px)) !important}
+}
