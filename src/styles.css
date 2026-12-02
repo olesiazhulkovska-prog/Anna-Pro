@@ -3975,3 +3975,10 @@
 
 /* Figma port: remove old 44px card margin (marker→cards 40, groups 80) */
 @media (min-width:900px){:root:root:root:root .editorial-home .states-section .state-group-cards>.state-card{margin:0 !important}}
+
+/* Remove dotted dividers; mobile hero portrait keeps aspect ratio */
+
+:root:root:root:root:root .editorial-home .states-section::after,:root:root:root:root:root .editorial-home .methodology-section::after{content:none !important;display:none !important}
+@media (max-width:1023.98px){
+:root:root:root:root:root .editorial-home .home-hero{background:linear-gradient(180deg, rgba(41,25,17,0) 330px, rgba(41,25,17,0) 395px, #291911 560px), url(/hero-portrait.webp) 50% 96px/auto 520px no-repeat, #291911 !important}
+}
