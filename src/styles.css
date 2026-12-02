@@ -4161,3 +4161,40 @@
 @media (max-width:1279.98px){
 :root:root:root:root:root:root .editorial-home .methodology-section{padding-left:max(20px,calc(50% - 360px)) !important;padding-right:max(20px,calc(50% - 360px)) !important}
 }
+
+
+/* ===== ЗМІСТ basis block: text left, sticky photo right ===== */
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis{padding:0 !important;background:none !important;border:0 !important;box-shadow:none !important}
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis .methodology-basis-title{font-family:"Cormorant Garamond",serif !important;font-style:italic !important;font-weight:500 !important;color:#f6edc4 !important;margin:0 !important}
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis .methodology-basis-grid{display:flex !important;flex-direction:column;gap:0 !important;counter-reset:bitem;margin:0 !important;padding:0 !important}
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis .methodology-basis-item{counter-increment:bitem;position:relative;background:none !important;border:0 !important;border-top:1px solid #71594a !important;border-radius:0 !important;box-shadow:none !important;clip-path:none !important;transform:none !important;margin:0 !important;display:grid !important;grid-template-columns:auto 1fr;column-gap:24px;align-content:center;min-height:0}
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis .methodology-basis-item::after{content:none !important;display:none !important}
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis .methodology-basis-item::before{content:counter(bitem,decimal-leading-zero) !important;display:block !important;position:static !important;width:auto !important;height:auto !important;background:none !important;border:0 !important;font:400 40px/1 Montserrat,sans-serif;letter-spacing:-.04em;color:#bbc5da;grid-row:1 / span 2;clip-path:none !important;transform:none !important}
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis .methodology-basis-item h4{font-family:Montserrat,sans-serif !important;font-weight:500 !important;color:#f6edc4 !important;margin:0 !important}
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis .methodology-basis-item p{font-family:Montserrat,sans-serif !important;font-weight:400 !important;color:rgba(246,237,196,.85) !important;margin:0 !important;letter-spacing:-.02em;max-width:none !important}
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis::after{content:"";display:block;background:url(/basis-photo.jpg) center/cover no-repeat,#3a2a20;border-radius:12px}
+@media (min-width:1280px){
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis{display:grid !important;grid-template-columns:calc(747*var(--mu)) minmax(0,1fr);column-gap:0}
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis .methodology-basis-title{grid-column:1;grid-row:1;font-size:calc(64*var(--mu)) !important;line-height:1.05 !important;margin-bottom:calc(48*var(--mu)) !important}
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis .methodology-basis-grid{grid-column:1;grid-row:2}
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis::after{grid-column:2;grid-row:1 / span 2;justify-self:end;align-self:start;position:sticky;top:max(24px,calc(50vh - 300*var(--mu)));width:calc(600*var(--mu));aspect-ratio:4 / 5}
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis .methodology-basis-item{min-height:max(240px,calc(430*var(--mu)));padding:calc(40*var(--mu)) 0 !important;column-gap:calc(32*var(--mu))}
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis .methodology-basis-item::before{font-size:calc(64*var(--mu))}
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis .methodology-basis-item h4{font-size:calc(36*var(--mu)) !important;line-height:1.15 !important;margin-bottom:calc(16*var(--mu)) !important}
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis .methodology-basis-item p{font-size:max(15px,calc(21*var(--mu))) !important;line-height:1.5 !important}
+@supports (animation-timeline:view()){
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis .methodology-basis-item{animation:mbi linear both;animation-timeline:view();animation-range:cover 0% cover 100%}
+@keyframes mbi{0%{opacity:.25}35%{opacity:1}65%{opacity:1}100%{opacity:.25}}
+}
+}
+@media (max-width:1279.98px){
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis{display:flex !important;flex-direction:column;gap:24px}
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis .methodology-basis-title{font-size:34px !important;line-height:1.1 !important;order:0}
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis::after{order:1;width:100%;aspect-ratio:4 / 3}
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis .methodology-basis-grid{order:2}
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis .methodology-basis-item{padding:20px 0 !important;column-gap:16px}
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis .methodology-basis-item::before{font-size:28px}
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis .methodology-basis-item h4{font-size:20px !important;line-height:1.2 !important;margin-bottom:8px !important}
+:root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis .methodology-basis-item p{font-size:15px !important;line-height:22px !important}
+}
+
