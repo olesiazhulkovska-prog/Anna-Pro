@@ -4057,3 +4057,23 @@
 @media (min-width:900px){
 :root:root:root:root:root:root:root .editorial-home .states-section .explore-band .explore-band-label{left:calc(-100% - 86px) !important}
 }
+
+/* Figma markers: 1/2/3 numbers, adjacent badge + pill, mobile band marker */
+
+:root:root:root:root:root:root .editorial-home .states-section .state-group-index{font-size:0 !important}
+:root:root:root:root:root:root .editorial-home .states-section .state-group-index::before{font-size:13.6px;line-height:20.4px;letter-spacing:-.272px}
+:root:root:root:root:root:root .editorial-home .states-section .state-group:nth-child(1) .state-group-index::before{content:"1"}
+:root:root:root:root:root:root .editorial-home .states-section .state-group:nth-child(2) .state-group-index::before{content:"2"}
+:root:root:root:root:root:root .editorial-home .states-section .state-group:nth-child(3) .state-group-index::before{content:"3"}
+@media (max-width:899.98px){
+:root:root:root:root:root:root .editorial-home .states-section .state-group-head{gap:0 !important;padding-bottom:0 !important;margin-bottom:16px !important;height:auto !important;align-items:flex-start !important}
+:root:root:root:root:root:root .editorial-home .states-section .state-group-index{display:flex !important;align-items:center;justify-content:center;box-sizing:border-box !important;width:34px !important;height:34px !important;padding:0 !important;border:.68px solid #5b000c !important;border-radius:68px !important;color:#5b000c !important;flex:0 0 34px;min-height:34px !important;max-height:34px !important}
+:root:root:root:root:root:root .editorial-home .states-section .state-group:nth-child(1) .state-group-index{border-color:#2e120e !important}
+:root:root:root:root:root:root .editorial-home .states-section .state-group-head h3{box-sizing:border-box !important;min-height:34px !important;height:34px !important;margin:0 !important;padding:6.8px 13.6px !important;border:.68px solid #5b000c !important;border-radius:68px !important;font-size:13.6px !important;line-height:20.4px !important;letter-spacing:0 !important}
+:root:root:root:root:root:root .editorial-home .states-section .state-group:nth-child(1) .state-group-head h3{border-color:#2e120e !important;background:#bbc5da !important}
+:root:root:root:root:root:root .editorial-home .states-section .state-group:nth-child(2) .state-group-head h3{background:#f6edc4 !important}
+:root:root:root:root:root:root .editorial-home .states-section .state-groups{gap:32px !important}
+:root:root:root:root:root:root:root .editorial-home .states-section .explore-band{margin-top:82px !important}
+:root:root:root:root:root:root:root .editorial-home .states-section .explore-band .explore-band-label{left:34px !important;top:-50px !important;height:34px !important;padding:6.8px 13.6px !important;border:.68px solid #5b000c !important;border-radius:68px !important;font-size:13.6px !important;line-height:20.4px !important;letter-spacing:-.2px !important}
+:root:root:root:root:root:root:root .editorial-home .states-section .explore-band .explore-band-label::before{content:"3" !important;left:-35px !important;top:-.68px !important;width:34px !important;height:34px !important;border:.68px solid #5b000c !important;border-radius:68px !important;font:400 13.6px/20.4px Montserrat,sans-serif !important;letter-spacing:-.272px !important}
+}
