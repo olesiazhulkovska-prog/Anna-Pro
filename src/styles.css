@@ -4250,5 +4250,5 @@
 :root:root:root:root:root:root .editorial-home .explore-band .state-card-footer{margin-top:16px !important}
 :root:root:root:root:root:root .editorial-home .explore-band .explore-band-label{white-space:nowrap !important;max-width:calc(100% - 34px) !important;box-sizing:border-box;font-size:min(14.5px,calc((100vw - 130px)/22.5)) !important}
 }/* methodology: no line under the last row */
-:root:root:root .editorial-home .methodology-section .methodology-timeline .methodology-step:last-child{border-bottom:0 !important}
+:root:root:root:root:root:root:root .editorial-home .methodology-section .methodology-timeline .methodology-step:last-child{border-bottom:0 !important}
 
