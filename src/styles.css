@@ -3877,3 +3877,21 @@
 :root:root:root .editorial-home .state-card-price-note{font-size:13px;letter-spacing:-.26px;max-width:none;color:inherit;gap:0}
 :root:root:root .editorial-home .state-card-price-note::before{content:none}
 }
+
+/* Figma port: spacing, explore marker, white text */
+
+@media (min-width:900px){
+:root:root:root .editorial-home .states-section{padding-top:200px;padding-bottom:80px}
+:root:root:root .editorial-home .states-section .section-intro{margin:0 0 56px;padding:0;gap:40px;display:flex;flex-direction:column}
+:root:root:root .editorial-home .states-section .section-intro h2,:root:root:root .editorial-home .states-section .section-intro p{margin:0}
+:root:root:root .editorial-home .states-section .state-groups{margin:0;padding:0}
+:root:root:root .editorial-home .state-group-head{padding:0;margin:0 0 40px;height:52px;box-sizing:border-box}
+:root:root:root .editorial-home .state-group-index,:root:root:root .editorial-home .state-group-head h3{box-sizing:border-box;height:52px;display:flex;align-items:center;margin-top:0;margin-bottom:0}
+:root:root:root .editorial-home .explore-band{margin-top:80px !important}
+:root:root:root .editorial-home .explore-band-label{left:calc(-100% - 4px + 50px);top:0;height:52px;box-sizing:border-box;display:flex;align-items:center;padding:0 20px;border-color:#5b000c}
+:root:root:root .editorial-home .explore-band-label::before{content:"3" !important;display:flex !important;position:absolute;left:-50px;top:-1px;width:50px;height:52px;box-sizing:border-box;align-items:center;justify-content:center;border:1px solid #5b000c;border-radius:100px;background:none;color:#5b000c;font:400 20px/30px Montserrat,sans-serif;text-transform:none}
+}
+:root:root:root:root .editorial-home .explore-band,:root:root:root:root .editorial-home .explore-band *{color:#fff !important}
+:root:root:root:root .editorial-home .explore-band .state-card-link,:root:root:root:root .editorial-home .explore-band .state-card-link *{color:#5b000c !important}
+:root:root:root:root .editorial-home .explore-band .explore-band-label{color:#fff !important}
+:root:root:root:root .editorial-home .explore-band .explore-band-label::before{color:#5b000c !important}@media (min-width:900px){:root:root:root .editorial-home .explore-band{padding:40px !important}:root:root:root .editorial-home .explore-band-label{left:calc(-100% - 74px);top:-40px}}@media (min-width:900px){:root:root:root .editorial-home .explore-band-label{top:0}:root:root:root .editorial-home .states-section{padding-bottom:80px !important;margin-bottom:0}}
