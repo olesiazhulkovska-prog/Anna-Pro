@@ -3972,3 +3972,6 @@
 :root:root:root:root:root body .site-header-editorial .desktop-nav>a:nth-child(4){font-weight:700 !important}
 :root:root:root:root:root body .site-header-editorial .desktop-nav button svg{display:none !important}
 }
+
+/* Figma port: remove old 44px card margin (marker→cards 40, groups 80) */
+@media (min-width:900px){:root:root:root:root .editorial-home .states-section .state-group-cards>.state-card{margin:0 !important}}
