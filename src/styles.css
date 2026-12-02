@@ -4234,7 +4234,7 @@
 
 /* basis block: white panels */
 @media (min-width:1280px){
-:root:root:root:root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis .methodology-basis-item{background:#fffdf8 !important;box-shadow:0 1px 0 rgba(45,18,13,.04) !important}
+:root:root:root:root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis .methodology-basis-item{background:#ebdfd5 !important;box-shadow:0 1px 0 rgba(45,18,13,.04) !important}
 :root:root:root:root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis .methodology-basis-item::before{color:#96a6c5 !important}
 :root:root:root:root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis .methodology-basis-item h4{color:#2d120d !important}
 :root:root:root:root:root:root:root:root:root .editorial-home .methodology-section .methodology-basis .methodology-basis-item p{color:rgba(45,18,13,.86) !important}
