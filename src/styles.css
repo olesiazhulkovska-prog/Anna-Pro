@@ -4020,3 +4020,19 @@
 :root:root:root:root:root .editorial-home .home-hero h1{font-weight:700 !important}
 :root:root:root:root:root .editorial-home .home-hero .hero-paper-phrase{margin-top:16px !important}
 }
+
+/* Mobile cards: equal compact heights + sticky stacking */
+
+@media (max-width:899.98px){
+:root:root:root:root:root .editorial-home .states-section .state-card .state-card-price,:root:root:root:root:root .editorial-home .states-section .explore-band .state-card-price{flex:0 0 auto !important;min-height:58px !important;height:auto !important;justify-content:flex-start !important}
+:root:root:root:root:root .editorial-home .states-section .state-card,:root:root:root:root:root .editorial-home .states-section .explore-band{height:400px !important;min-height:0 !important}
+:root:root:root:root:root .editorial-home .states-section .state-group-cards>.state-card{position:sticky !important;top:20px}
+:root:root:root:root:root .editorial-home .states-section .state-group-cards>.state-card:nth-child(2){top:34px}
+:root:root:root:root:root .editorial-home .states-section .state-group-cards>.state-card:nth-child(3){top:48px}
+:root:root:root:root:root .editorial-home .states-section .state-group-cards>.state-card:nth-child(1){z-index:1}
+:root:root:root:root:root .editorial-home .states-section .state-group-cards>.state-card:nth-child(2){z-index:2}
+:root:root:root:root:root .editorial-home .states-section .state-group-cards>.state-card:nth-child(3){z-index:3}
+}
+@media (max-width:559.98px){:root:root:root:root:root .editorial-home .states-section .state-card,:root:root:root:root:root .editorial-home .states-section .explore-band{height:470px !important}}
+@media (max-width:379.98px){:root:root:root:root:root .editorial-home .states-section .state-card,:root:root:root:root:root .editorial-home .states-section .explore-band{height:500px !important}}
+@media (max-width:349.98px){:root:root:root:root:root .editorial-home .states-section .state-card,:root:root:root:root:root .editorial-home .states-section .explore-band{height:525px !important}}
