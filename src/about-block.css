@@ -32,3 +32,4 @@
 .editorial-home .methodology-section::after{content:none !important;display:none !important}
 .editorial-home .methodology-section .methodology-editorial-photo{grid-row:1 !important;grid-column:1 !important}
 .editorial-home .methodology-section{grid-template-rows:auto auto !important;grid-auto-rows:0 !important}
+.editorial-home .methodology-section .methodology-stands{margin-bottom:-60px !important}
