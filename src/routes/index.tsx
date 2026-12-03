@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowDown, ArrowRight, BadgeCheck, ChevronDown, ChevronLeft, ChevronRight } from "lucide-react";
 import {
@@ -126,6 +126,7 @@ function StatesSection() {
 function HomePage() {
   const trackRef = useRef<HTMLDivElement>(null);
   const [showAll, setShowAll] = useState(false);
+  useEffect(() => { const tl = document.querySelector<HTMLElement>(".methodology-timeline"); if (!tl) return undefined; let timer: number | undefined; let frozen = false; const onScroll = () => { if (!frozen) { frozen = true; const held = tl.querySelector<HTMLElement>(".methodology-step:hover") ?? tl.querySelector<HTMLElement>(".methodology-step"); held?.classList.add("is-held"); tl.classList.add("is-freezing"); } window.clearTimeout(timer); timer = window.setTimeout(() => { frozen = false; tl.classList.remove("is-freezing"); tl.querySelectorAll(".is-held").forEach((el) => el.classList.remove("is-held")); }, 160); }; window.addEventListener("scroll", onScroll, { passive: true }); return () => { window.removeEventListener("scroll", onScroll); window.clearTimeout(timer); }; }, []);
   const scroll = (dir: number) => {
     const track = trackRef.current;
     if (!track) return;
