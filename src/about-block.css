@@ -30,3 +30,4 @@
 .editorial-home .about-section .journey-section::before,.editorial-home .about-section .journey-section::after{content:none !important;display:none !important}
 .editorial-home .methodology-section{padding-bottom:0 !important}
 .editorial-home .methodology-section::after{content:none !important;display:none !important}
+.editorial-home .methodology-section .methodology-editorial-photo{grid-row:1 !important;grid-column:1 !important}
