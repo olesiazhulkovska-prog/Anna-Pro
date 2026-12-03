@@ -4308,3 +4308,5 @@
 @media (max-width:767px){:root:root:root:root:root:root:root:root:root:root:root:root:root .editorial-home .methodology-section .methodology-stands .methodology-basis-grid{grid-template-columns:minmax(0,1fr) !important;gap:16px !important;padding:28px 20px 0 !important}}
 @media (max-width:767px){:root:root:root:root:root:root:root:root:root:root:root:root:root .editorial-home .methodology-section .methodology-stands .methodology-basis-item:nth-child(n){margin-top:0 !important}}
 @media (max-width:767px){:root:root:root:root:root:root:root:root:root:root:root:root:root .editorial-home .methodology-section .methodology-stands .methodology-final{max-width:none !important;margin:28px 20px 0 !important}}
+@media (max-width:767px){:root:root:root:root:root:root:root:root:root:root:root:root:root .editorial-home .states-section .explore-band .explore-band-label{font-size:12.6px !important}}
+@media (max-width:1279px){:root:root:root:root:root:root:root:root:root:root:root:root:root .editorial-home .methodology-section .methodology-timeline::after{content:none !important;display:none !important}}
