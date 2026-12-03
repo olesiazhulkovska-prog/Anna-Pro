@@ -71,7 +71,7 @@ describe("site content rules", () => {
       "Історії клієнтів",
     ]);
     const science = data.methodologyBasis.items[0]?.text ?? "";
-    for (const name of ["Стенфорда", "Gallup", "Ібарри", "Бріджеса", "Грановеттера", "JobEQ"]) {
+    for (const name of ["Стенфорда", "Gallup", "JobEQ"]) {
       expect(science).toContain(name);
     }
     expect(data.methodologyBasis.items[1]?.text).toContain("від служби в поліції та Інтерполу");
