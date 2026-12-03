@@ -184,7 +184,8 @@ function HomePage() {
           ))}
         </ol>
 
-        <div className="methodology-basis">
+        <div className="methodology-stands">
+          <div className="methodology-basis">
           <h3 className="methodology-basis-title">{methodologyBasis.title}</h3>
           <div className="methodology-basis-grid">
             {methodologyBasis.items.map((item) => (
@@ -202,6 +203,7 @@ function HomePage() {
             Дізнатися більше <ArrowRight size={17} aria-hidden="true" />
           </a>
         </div>
+      </div>
       </section>
 
       <section className="about-section" id="about">
