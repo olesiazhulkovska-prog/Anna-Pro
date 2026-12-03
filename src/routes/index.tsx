@@ -19,7 +19,7 @@ import {
   statesIntro,
   story,
 } from "@/lib/site-data";
-import { certificates, heroPhotoUrl, portraitUrl } from "@/lib/site-images";
+import { certificates, heroPhotoUrl } from "@/lib/site-images";
 import { Eyebrow, RequestSection } from "@/components/site/blocks";
 import notebookAsset from "@/assets/site/methodology-notebook-desk.png.asset.json";
 
@@ -208,31 +208,47 @@ function HomePage() {
       </section>
 
       <section className="about-section" id="about">
-        <div className="about-image">
-          <img src={portraitUrl} alt="Портрет Анни Саєнко" />
-        </div>
-        <div className="about-copy">
-          <Eyebrow>Про мене</Eyebrow>
-          <h2>{about.name}</h2>
-          <p className="about-role">{about.role}</p>
-          <p className="about-lead">{about.lead}</p>
-          <blockquote>{about.quote}</blockquote>
-        </div>
-        <div className="journey-section">
-          <div className="journey-copy">
-            <h2>{story.title}</h2>
-            {story.paragraphs.map((p) => (
-              <p key={p}>{p}</p>
-            ))}
+        <div className="about-stage">
+          <div className="about-image">
+            <img src="/about-anna.jpg" alt="Портрет Анни Саєнко" />
           </div>
-          <ol className="journey-timeline">
-            {journey.map((j) => (
-              <li key={j.title}>
-                <h3>{j.title}</h3>
-                <p>{j.caption}</p>
-              </li>
-            ))}
-          </ol>
+          <div className="about-copy">
+            <Eyebrow>Про мене</Eyebrow>
+            <h2>{about.name}</h2>
+            <p className="about-role">{about.role}</p>
+            <p className="about-lead">{about.lead}</p>
+            <blockquote>{about.quote}</blockquote>
+          </div>
+          <div className="journey-section">
+            <div className="journey-copy">
+              <h2>{story.title}</h2>
+              <div className="journey-cards">
+                {[[0, 1], [2], [3]].map((indexes, n) => (
+                  <article className="journey-card" key={n}>
+                    <span className="journey-card-photo">
+                      <img src={`/about-story-${n + 1}.jpg`} alt="" loading="lazy" />
+                    </span>
+                    <div className="journey-card-text">
+                      {indexes.map((idx) => (
+                        <p key={idx}>{story.paragraphs[idx]}</p>
+                      ))}
+                    </div>
+                  </article>
+                ))}
+              </div>
+              {story.paragraphs.slice(4).map((p) => (
+                <p className="journey-note" key={p}>{p}</p>
+              ))}
+            </div>
+            <ol className="journey-timeline">
+              {journey.map((j) => (
+                <li key={j.title}>
+                  <h3>{j.title}</h3>
+                  <p>{j.caption}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
         </div>
 
         <section className="clients-section">
