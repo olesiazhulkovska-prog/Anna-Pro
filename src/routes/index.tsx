@@ -123,13 +123,47 @@ function StatesSection() {
   );
 }
 
+const revealedOnce = new Set<string>();
+
+/* Scroll reveal that survives re-renders: once a block has been shown it stays shown (no hide/replay flicker). */
+function reveal(selector: string, threshold: number): (() => void) | undefined {
+  if (typeof window === "undefined" || !("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return undefined;
+  let io: IntersectionObserver | undefined;
+  let watched: Element | null = null;
+  const apply = () => {
+    const el = document.querySelector<HTMLElement>(selector);
+    if (!el) return;
+    if (!el.classList.contains("anim-ready")) el.classList.add("anim-ready");
+    if (revealedOnce.has(selector)) {
+      if (!el.classList.contains("is-in")) el.classList.add("is-in");
+      return;
+    }
+    if (el === watched) return;
+    io?.disconnect();
+    watched = el;
+    io = new IntersectionObserver((entries) => {
+      if (entries.some((e) => e.isIntersecting)) {
+        revealedOnce.add(selector);
+        el.classList.add("is-in");
+        io?.disconnect();
+      }
+    }, { threshold });
+    io.observe(el);
+  };
+  apply();
+  const mo = new MutationObserver(apply);
+  mo.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ["class"] });
+  return () => { mo.disconnect(); io?.disconnect(); };
+}
+
 function HomePage() {
   const trackRef = useRef<HTMLDivElement>(null);
   const [showAll, setShowAll] = useState(false);
   useEffect(() => { const tl = document.querySelector<HTMLElement>(".methodology-timeline"); if (!tl) return undefined; let timer: number | undefined; let frozen = false; const onScroll = () => { if (!frozen) { frozen = true; const held = tl.querySelector<HTMLElement>(".methodology-step:hover") ?? tl.querySelector<HTMLElement>(".methodology-step"); held?.classList.add("is-held"); tl.classList.add("is-freezing"); } window.clearTimeout(timer); timer = window.setTimeout(() => { frozen = false; tl.classList.remove("is-freezing"); tl.querySelectorAll(".is-held").forEach((el) => el.classList.remove("is-held")); }, 160); }; window.addEventListener("scroll", onScroll, { passive: true }); return () => { window.removeEventListener("scroll", onScroll); window.clearTimeout(timer); }; }, []);
-  useEffect(() => { const el = document.querySelector<HTMLElement>(".methodology-stands"); if (!el || !("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return undefined; el.classList.add("anim-ready"); const io = new IntersectionObserver((entries) => { if (entries.some((e) => e.isIntersecting)) { el.classList.add("is-in"); io.disconnect(); } }, { threshold: 0.35 }); io.observe(el); return () => io.disconnect(); }, []);
-  useEffect(() => { const el = document.querySelector<HTMLElement>(".journey-timeline"); if (!el || !("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return undefined; el.classList.add("anim-ready"); const io = new IntersectionObserver((entries) => { if (entries.some((e) => e.isIntersecting)) { el.classList.add("is-in"); io.disconnect(); } }, { threshold: 0.3 }); io.observe(el); return () => io.disconnect(); }, []);
-  useEffect(() => { const el = document.querySelector<HTMLElement>(".journey-cards"); if (!el || !("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return undefined; el.classList.add("anim-ready"); const io = new IntersectionObserver((entries) => { if (entries.some((e) => e.isIntersecting)) { el.classList.add("is-in"); io.disconnect(); } }, { threshold: 0.2 }); io.observe(el); return () => io.disconnect(); }, []);
+  useEffect(() => {
+    const stops = [reveal(".methodology-stands", 0.35), reveal(".journey-timeline", 0.3), reveal(".journey-cards", 0.2)];
+    return () => stops.forEach((stop) => stop?.());
+  }, []);
   const scroll = (dir: number) => {
     const track = trackRef.current;
     if (!track) return;
