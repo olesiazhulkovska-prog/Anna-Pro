@@ -4,10 +4,9 @@ import { useRouterState } from "@tanstack/react-router";
 // Animate content, not section backgrounds or nested containers.
 const targets = [
   ".section-intro", ".state-group-head", ".state-card", ".explore-band",
-  ".methodology-title", ".methodology-step", ".methodology-basis-title",
-  ".methodology-basis-item", ".methodology-final", ".about-image",
+  ".methodology-title", ".methodology-basis-title", ".about-image",
   ".about-copy", ".stats-row > div:not(.stats-roles)", ".author-role", ".journey-copy",
-  ".journey-timeline > li", ".clients-section", ".final-cta", ".certificates-heading",
+  ".clients-section", ".final-cta", ".certificates-heading",
   ".certificates-row", ".request-copy", ".contact-form", ".fit-card",
   ".product-card", ".steps-list > li", ".extra-section > h2",
   ".extra-section > p", ".outcome-cards > div",
