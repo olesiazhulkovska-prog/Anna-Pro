@@ -20,6 +20,24 @@ export type Certificate = { src: string; alt: string; title: string; issuer: str
 
 export const certificates: Certificate[] = [
   {
+    src: "/cert-coachingup-professional-coach.webp",
+    alt: "Диплом International-Level Professional Coach, CoachingUp International University — акредитації ICF Level 2, EMCC EQA Senior Practitioner та AC",
+    title: "International-Level Professional Coach",
+    issuer: "CoachingUp International University",
+  },
+  {
+    src: "/cert-coachingup-icf-level-2.webp",
+    alt: "Диплом International-Level Professional Coach, CoachingUp International University — програма акредитована ICF Level 2, 137 годин",
+    title: "Professional Coach · ICF Level 2",
+    issuer: "CoachingUp International University",
+  },
+  {
+    src: "/cert-coachingup-emcc-ac.webp",
+    alt: "Диплом International-Level Professional Coach, CoachingUp International University — акредитації EMCC EQA Senior Practitioner (164 години) та AC AADCT (241 година)",
+    title: "Professional Coach · EMCC EQA та AC",
+    issuer: "CoachingUp International University",
+  },
+  {
     src: wci.url,
     alt: "Сертифікат Certified Professional Coach, World Coach Institute",
     title: "Certified Professional Coach",
