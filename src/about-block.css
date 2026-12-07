@@ -103,3 +103,7 @@
 :root:root:root:root:root:root:root:root .editorial-home .clients-section{display:flex !important;flex-direction:column !important;justify-content:center !important;padding-right:calc(var(--pw)*1.45 + var(--pr) + 24px) !important}
 :root:root:root:root:root:root:root:root .editorial-home .clients-section .clients-closing{width:calc(var(--pw)*1.45) !important}
 }
+
+/* clients: heading aligned left with the text */
+:root:root:root:root:root:root:root:root .editorial-home .clients-section h2,:root:root:root:root:root:root:root:root .editorial-home .clients-section .clients-text{align-self:flex-start !important;width:100% !important;max-width:820px !important;margin-left:0 !important;margin-right:0 !important;text-align:left !important}
+:root:root:root:root:root:root:root:root .editorial-home .clients-section h2{margin-bottom:clamp(20px,2vw,28px) !important}
