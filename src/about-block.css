@@ -124,3 +124,7 @@
 :root:root:root:root:root:root:root:root .editorial-home .about-section .journey-link .journey-link-destination svg{width:.6em !important;height:.6em !important;align-self:center}
 
 :root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row{margin-top:clamp(40px,4vw,64px) !important}
+
+/* journey link: no underline on the label, only on the link itself */
+:root:root:root:root:root:root:root:root .editorial-home .about-section .journey-link .inline-link{text-decoration:none !important}
+:root:root:root:root:root:root:root:root .editorial-home .about-section .journey-link .journey-link-destination{text-decoration:underline !important;text-decoration-thickness:1px !important;text-underline-offset:6px !important}
