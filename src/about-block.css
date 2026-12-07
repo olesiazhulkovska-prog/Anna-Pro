@@ -276,4 +276,11 @@
 :root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row,:root:root:root:root:root:root:root:root .editorial-home .about-section .certificates-row,:root:root:root:root:root:root:root:root .editorial-home .about-section .clients-section{margin-top:clamp(88px,10vw,144px) !important}
 :root:root:root:root:root:root:root:root .editorial-home .about-section .certificates-head{margin-bottom:40px !important;padding-bottom:0 !important}
 @media (max-width:767.98px){:root:root:root:root:root:root:root:root .editorial-home .about-section .certificates-head{margin-bottom:16px !important}}
-:root:root:root:root:root:root:root:root .editorial-home .certificates-featured .certificate-item:nth-child(-n+3) img{filter:hue-rotate(140deg) saturate(.85) brightness(.88)}
+:root:root:root:root:root:root:root:root .editorial-home .certificates-featured .certificate-item:nth-child(-n+3) img{filter:hue-rotate(105deg) saturate(.6) brightness(.78)}
+
+/* request block: fur envelope picture with the sentence on the white sheet */
+:root:root:root:root:root:root:root:root .request-section .request-copy{--ew:clamp(300px,30vw,460px);--eh:calc(var(--ew)*1.146);position:relative !important;padding-bottom:calc(var(--eh) + 24px) !important}
+:root:root:root:root:root:root:root:root .request-section .request-copy::after{content:none !important;display:none !important}
+:root:root:root:root:root:root:root:root .request-section .request-copy::before{content:"" !important;position:absolute !important;left:0 !important;bottom:0 !important;width:var(--ew) !important;height:var(--eh) !important;background:url(/envelope-fur.webp) center/contain no-repeat !important;transform:none !important;border:0 !important;border-radius:0 !important;outline:0 !important;box-shadow:none !important;filter:drop-shadow(0 18px 22px rgba(45,18,13,.22))}
+:root:root:root:root:root:root:root:root .request-section .request-copy p:not(.eyebrow){position:absolute !important;left:calc(var(--ew)*.215) !important;width:calc(var(--ew)*.57) !important;bottom:calc(var(--eh)*.52) !important;text-wrap:balance;margin:0 !important;text-align:center !important;font:500 clamp(12px,1.05vw,16px)/1.4 Montserrat,sans-serif !important;color:#2D120D !important;z-index:2}
+@media (max-width:767.98px){:root:root:root:root:root:root:root:root .request-section .request-copy{--ew:min(82vw,340px)}}
