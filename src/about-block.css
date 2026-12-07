@@ -73,3 +73,13 @@
  linear-gradient(rgba(247,237,196,.95),rgba(247,237,196,.95)) 50% 16px/112px 26px no-repeat,
  #bbc5da !important;box-shadow:0 18px 36px rgba(45,18,13,.18) !important;transform:rotate(3deg) !important;pointer-events:none !important}
 }
+
+/* clients: Montserrat heading, no right sheet, quote card in 2nd column */
+:root:root:root:root:root:root:root:root .editorial-home .clients-section h2{font-family:Montserrat,sans-serif !important;font-style:normal !important;font-weight:600 !important;letter-spacing:-.02em !important}
+@media (min-width:1100px){
+:root:root:root:root:root:root:root:root .editorial-home .clients-section{padding-right:clamp(30px,5.5vw,84px) !important;min-height:0 !important;display:grid !important;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) !important;column-gap:clamp(40px,5vw,90px) !important;align-items:center !important}
+:root:root:root:root:root:root:root:root .editorial-home .clients-section::after{display:none !important;content:none !important}
+:root:root:root:root:root:root:root:root .editorial-home .clients-section h2{grid-column:1 !important;grid-row:1 !important}
+:root:root:root:root:root:root:root:root .editorial-home .clients-section .clients-text{grid-column:1 !important;grid-row:2 !important}
+:root:root:root:root:root:root:root:root .editorial-home .clients-section .clients-closing{grid-column:2 !important;grid-row:1/3 !important;align-self:center !important;justify-self:center !important;margin:0 !important;padding:clamp(28px,3vw,52px) clamp(26px,3vw,48px) !important;font-size:clamp(26px,2.6vw,40px) !important;transform:rotate(2deg) !important;box-shadow:0 18px 36px rgba(45,18,13,.16) !important}
+}
