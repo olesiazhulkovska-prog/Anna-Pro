@@ -189,3 +189,18 @@
 :root:root:root:root:root:root:root:root .editorial-home .about-section .certificates-row{margin-top:clamp(72px,7vw,112px)}
 :root:root:root:root:root:root:root:root .editorial-home .about-section .clients-section{margin-top:clamp(72px,7vw,112px)}
 @media (max-width:767.98px){:root:root:root:root:root:root:root:root .editorial-home .about-section .certificates-label{padding:7px 14px;font-size:12px;line-height:20px}}
+
+/* puzzle: bigger pieces, bolder numbers, hover interaction */
+:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row>div:not(.stats-roles){min-height:clamp(200px,18vw,280px) !important;padding:clamp(28px,2.8vw,44px) clamp(26px,2.8vw,44px) !important;justify-content:center !important}
+:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row>div:not(.stats-roles) strong{font-size:clamp(56px,6.2vw,104px) !important;line-height:1 !important;font-weight:600 !important;letter-spacing:-.03em !important}
+:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row>div:not(.stats-roles) span{font-size:clamp(15px,1.2vw,19px) !important;margin-top:12px !important}
+:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row .author-role{min-height:clamp(160px,14vw,220px) !important;padding:clamp(26px,2.6vw,40px) clamp(26px,2.8vw,44px) !important;font-size:clamp(16px,1.3vw,21px) !important}
+@media (min-width:768px){
+:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row>div,:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row .author-role{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s ease !important;cursor:default;will-change:transform}
+:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row>div:hover,:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row .author-role:hover{transform:translateY(-10px) scale(1.035) rotate(-.6deg) !important;z-index:6 !important;box-shadow:0 22px 40px rgba(45,18,13,.22) !important}
+:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row .author-role:nth-child(even):hover,:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row>div:nth-child(2):hover{transform:translateY(-10px) scale(1.035) rotate(.6deg) !important}
+}
+@media (max-width:767.98px){
+:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row>div:not(.stats-roles){min-height:150px !important}
+:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row>div:active,:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row .author-role:active{transform:scale(.98)}
+}
