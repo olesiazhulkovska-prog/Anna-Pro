@@ -204,3 +204,7 @@
 :root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row>div:not(.stats-roles){min-height:150px !important}
 :root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row>div:active,:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row .author-role:active{transform:scale(.98)}
 }
+
+/* bigger section rhythm */
+:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row,:root:root:root:root:root:root:root:root .editorial-home .about-section .certificates-row,:root:root:root:root:root:root:root:root .editorial-home .about-section .clients-section{margin-top:clamp(104px,12vw,192px)}
+:root:root:root:root:root:root:root:root .editorial-home .about-section .certificates-head{margin-bottom:clamp(32px,3.4vw,56px)}
