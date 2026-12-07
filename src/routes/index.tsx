@@ -159,7 +159,7 @@ function reveal(selector: string, threshold: number): (() => void) | undefined {
 function HomePage() {
   const trackRef = useRef<HTMLDivElement>(null);
   const [showAll, setShowAll] = useState(false);
-  useEffect(() => { const tl = document.querySelector<HTMLElement>(".methodology-timeline"); if (!tl) return undefined; let timer: number | undefined; let frozen = false; const onScroll = () => { if (!frozen) { frozen = true; const held = tl.querySelector<HTMLElement>(".methodology-step:hover") ?? tl.querySelector<HTMLElement>(".methodology-step"); held?.classList.add("is-held"); tl.classList.add("is-freezing"); } window.clearTimeout(timer); timer = window.setTimeout(() => { frozen = false; tl.classList.remove("is-freezing"); tl.querySelectorAll(".is-held").forEach((el) => el.classList.remove("is-held")); }, 160); }; window.addEventListener("scroll", onScroll, { passive: true }); return () => { window.removeEventListener("scroll", onScroll); window.clearTimeout(timer); }; }, []);
+
   useEffect(() => {
     const stops = [reveal(".methodology-stands", 0.35), reveal(".journey-timeline", 0.3), reveal(".journey-cards", 0.2)];
     return () => stops.forEach((stop) => stop?.());
