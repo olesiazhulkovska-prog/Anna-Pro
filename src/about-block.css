@@ -97,3 +97,9 @@
 :root:root:root:root:root:root:root:root .editorial-home .clients-section::after{position:relative !important;order:3 !important;align-self:center !important;width:min(100%,340px) !important;aspect-ratio:4/5 !important;margin:28px 0 0 !important;transform:rotate(2deg) !important}
 :root:root:root:root:root:root:root:root .editorial-home .clients-section .clients-closing{order:2 !important;align-self:flex-start !important}
 }
+
+/* clients: text vertically centered, wider conclusion plate */
+@media (min-width:1100px){
+:root:root:root:root:root:root:root:root .editorial-home .clients-section{display:flex !important;flex-direction:column !important;justify-content:center !important;padding-right:calc(var(--pw)*1.45 + var(--pr) + 24px) !important}
+:root:root:root:root:root:root:root:root .editorial-home .clients-section .clients-closing{width:calc(var(--pw)*1.45) !important}
+}
