@@ -303,3 +303,13 @@
 :root:root:root:root:root:root:root:root .request-section .request-copy::before{left:calc(var(--ew)*.28) !important;bottom:calc(var(--ew)*.1) !important;transform:rotate(-45deg) !important;transform-origin:50% 50% !important}
 :root:root:root:root:root:root:root:root .request-section .request-copy p:not(.eyebrow){bottom:auto !important;top:calc(100% - var(--ew)*.1 - var(--eh)*.655) !important;left:calc(var(--ew)*.28 + var(--ew)*.215) !important;transform:rotate(-45deg) !important;transform-origin:calc(var(--ew)*.285) calc(var(--eh)*.155) !important}
 @media (max-width:767.98px){:root:root:root:root:root:root:root:root .request-section .request-copy{--ew:min(60vw,250px)}}
+
+/* envelope tilt 3.5°; compact form */
+:root:root:root:root:root:root:root:root .request-section .request-copy{padding-bottom:calc(var(--eh) + 24px) !important}
+:root:root:root:root:root:root:root:root .request-section .request-copy::before{left:0 !important;bottom:0 !important;transform:rotate(-3.5deg) !important}
+:root:root:root:root:root:root:root:root .request-section .request-copy p:not(.eyebrow){left:calc(var(--ew)*.215) !important;top:calc(100% - var(--eh)*.655) !important;transform:rotate(-3.5deg) !important;transform-origin:calc(var(--ew)*.285) calc(var(--eh)*.155) !important}
+:root:root:root:root:root:root:root:root .request-section .contact-form{padding:24px !important}
+:root:root:root:root:root:root:root:root .request-section .contact-form label{font-size:13px !important}
+:root:root:root:root:root:root:root:root .request-section .contact-form input:not([type=checkbox]),:root:root:root:root:root:root:root:root .request-section .contact-form select{padding:11px 18px !important;font-size:14px !important}
+:root:root:root:root:root:root:root:root .request-section .contact-form textarea{min-height:96px !important;padding:12px 18px !important;font-size:14px !important;border-radius:20px !important}
+:root:root:root:root:root:root:root:root .request-section .contact-form .button-primary{padding:12px 28px !important;font-size:15px !important}
