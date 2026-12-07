@@ -297,3 +297,9 @@
 :root:root:root:root:root:root:root:root .request-section .contact-form input:focus,:root:root:root:root:root:root:root:root .request-section .contact-form select:focus,:root:root:root:root:root:root:root:root .request-section .contact-form textarea:focus{outline:0 !important;border-color:#6F060D !important;box-shadow:0 0 0 4px rgba(111,6,13,.12) !important}
 :root:root:root:root:root:root:root:root .request-section .contact-form .button-primary{align-self:flex-start;border-radius:100px !important;background:#6F060D !important;color:#F7EDC4 !important;border:0 !important;padding:clamp(14px,1.3vw,20px) clamp(28px,2.6vw,44px) !important;font:600 clamp(15px,1.2vw,18px)/1.2 Montserrat,sans-serif !important;letter-spacing:0 !important;text-transform:none !important;box-shadow:0 10px 24px rgba(111,6,13,.22) !important;transition:background .2s,transform .2s}
 :root:root:root:root:root:root:root:root .request-section .contact-form .button-primary:hover{background:#5b000c !important;transform:translateY(-2px)}
+
+/* envelope: smaller and tilted 45° to the left (picture + text rotate together) */
+:root:root:root:root:root:root:root:root .request-section .request-copy{--ew:clamp(230px,22vw,330px);padding-bottom:calc(var(--eh) + var(--ew)*.4) !important}
+:root:root:root:root:root:root:root:root .request-section .request-copy::before{left:calc(var(--ew)*.28) !important;bottom:calc(var(--ew)*.1) !important;transform:rotate(-45deg) !important;transform-origin:50% 50% !important}
+:root:root:root:root:root:root:root:root .request-section .request-copy p:not(.eyebrow){bottom:auto !important;top:calc(100% - var(--ew)*.1 - var(--eh)*.655) !important;left:calc(var(--ew)*.28 + var(--ew)*.215) !important;transform:rotate(-45deg) !important;transform-origin:calc(var(--ew)*.285) calc(var(--eh)*.155) !important}
+@media (max-width:767.98px){:root:root:root:root:root:root:root:root .request-section .request-copy{--ew:min(60vw,250px)}}
