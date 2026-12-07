@@ -122,3 +122,5 @@
 :root:root:root:root:root:root:root:root .editorial-home .about-section .journey-link .inline-link{display:inline-flex !important;flex-direction:row !important;flex-wrap:wrap !important;justify-content:center !important;align-items:baseline !important;gap:.3em .4em !important;font-family:inherit !important;font-size:inherit !important;font-style:italic !important;font-weight:500 !important;line-height:inherit !important;color:#6F060D !important;text-decoration:underline !important;text-decoration-thickness:1px !important;text-underline-offset:6px !important}
 :root:root:root:root:root:root:root:root .editorial-home .about-section .journey-link .journey-link-destination{font-weight:500 !important;gap:.3em !important}
 :root:root:root:root:root:root:root:root .editorial-home .about-section .journey-link .journey-link-destination svg{width:.6em !important;height:.6em !important;align-self:center}
+
+:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row{margin-top:clamp(40px,4vw,64px) !important}
