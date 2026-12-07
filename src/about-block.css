@@ -276,4 +276,4 @@
 :root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row,:root:root:root:root:root:root:root:root .editorial-home .about-section .certificates-row,:root:root:root:root:root:root:root:root .editorial-home .about-section .clients-section{margin-top:clamp(88px,10vw,144px) !important}
 :root:root:root:root:root:root:root:root .editorial-home .about-section .certificates-head{margin-bottom:40px !important;padding-bottom:0 !important}
 @media (max-width:767.98px){:root:root:root:root:root:root:root:root .editorial-home .about-section .certificates-head{margin-bottom:16px !important}}
-:root:root:root:root:root:root:root:root .editorial-home .certificates-featured .certificate-item:nth-child(-n+3) img{filter:hue-rotate(125deg) saturate(.9) brightness(.95)}
+:root:root:root:root:root:root:root:root .editorial-home .certificates-featured .certificate-item:nth-child(-n+3) img{filter:hue-rotate(140deg) saturate(.85) brightness(.88)}
