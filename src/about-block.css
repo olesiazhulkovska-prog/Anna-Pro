@@ -83,3 +83,17 @@
 :root:root:root:root:root:root:root:root .editorial-home .clients-section .clients-text{grid-column:1 !important;grid-row:2 !important}
 :root:root:root:root:root:root:root:root .editorial-home .clients-section .clients-closing{grid-column:2 !important;grid-row:1/3 !important;align-self:center !important;justify-self:center !important;margin:0 !important;padding:clamp(28px,3vw,52px) clamp(26px,3vw,48px) !important;font-size:clamp(26px,2.6vw,40px) !important;transform:rotate(2deg) !important;box-shadow:0 18px 36px rgba(45,18,13,.16) !important}
 }
+
+/* clients: Anna's photo on the right with the conclusion plate over it */
+:root:root:root:root:root:root:root:root .editorial-home .clients-section{--pw:clamp(250px,23vw,360px);--pr:clamp(56px,5.4vw,96px)}
+:root:root:root:root:root:root:root:root .editorial-home .clients-section::after{display:block !important;content:"" !important;box-sizing:border-box !important;background:url(/anna-clients.webp) 50% 18%/cover no-repeat,#bbc5da !important;border:4px solid #bbc5da !important;border-radius:22px !important;box-shadow:0 18px 36px rgba(45,18,13,.18) !important;pointer-events:none !important;z-index:1 !important}
+@media (min-width:1100px){
+:root:root:root:root:root:root:root:root .editorial-home .clients-section{display:block !important;padding-right:calc(var(--pw) + var(--pr) + 56px) !important;min-height:calc(var(--pw)*1.35 + 120px) !important}
+:root:root:root:root:root:root:root:root .editorial-home .clients-section::after{position:absolute !important;right:var(--pr) !important;top:50% !important;width:var(--pw) !important;height:calc(var(--pw)*1.35) !important;margin-top:calc(var(--pw)*-.675) !important;transform:rotate(2.5deg) !important}
+:root:root:root:root:root:root:root:root .editorial-home .clients-section .clients-closing{position:absolute !important;z-index:3 !important;grid-column:auto !important;grid-row:auto !important;right:calc(var(--pr) - 6px) !important;top:calc(50% + var(--pw)*.675) !important;width:calc(var(--pw)*1.12) !important;margin:0 !important;padding:clamp(14px,1.4vw,22px) clamp(16px,1.6vw,26px) !important;font-size:clamp(19px,1.8vw,27px) !important;transform:translateY(-82%) rotate(-2deg) !important;box-shadow:0 14px 30px rgba(45,18,13,.22) !important}
+}
+@media (max-width:1099.98px){
+:root:root:root:root:root:root:root:root .editorial-home .clients-section{display:flex !important;flex-direction:column !important}
+:root:root:root:root:root:root:root:root .editorial-home .clients-section::after{position:relative !important;order:3 !important;align-self:center !important;width:min(100%,340px) !important;aspect-ratio:4/5 !important;margin:28px 0 0 !important;transform:rotate(2deg) !important}
+:root:root:root:root:root:root:root:root .editorial-home .clients-section .clients-closing{order:2 !important;align-self:flex-start !important}
+}
