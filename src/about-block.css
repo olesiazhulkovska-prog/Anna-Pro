@@ -248,3 +248,26 @@
 :root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row .author-role:nth-child(2){background-image:radial-gradient(circle at 0 50%,var(--pg) 0 27px,#0000 27.5px) !important}
 :root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row .author-role:nth-child(3){background-image:radial-gradient(circle at 0 50%,var(--pg) 0 27px,#0000 27.5px),radial-gradient(circle at 50% 0,var(--pg) 0 27px,#0000 27.5px) !important}
 }
+
+/* jigsaw v3: pieces interlock — knob of one piece sits inside the socket of its neighbour */
+@media (min-width:768px){
+:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row{--G:8px !important;--kr:26px;--sr:33px;gap:var(--G) !important}
+:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row>div::after,:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row>div::before,:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row .author-role::after,:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row .author-role::before{width:calc(var(--kr)*2) !important;height:calc(var(--kr)*2) !important;z-index:3 !important;filter:none !important;box-shadow:none !important}
+:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row .author-role::after,:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row>div::after{right:calc(var(--kr)*-1) !important;top:calc(50% - var(--kr)) !important}
+:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row>div::before{bottom:calc(var(--kr)*-1) !important;left:calc(50% - var(--kr)) !important}
+:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row .author-role::before{top:calc(var(--kr)*-1) !important;left:calc(50% - var(--kr)) !important}
+:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row>div:nth-child(2){background-image:radial-gradient(circle var(--sr) at calc(var(--G)*-1) 50%,var(--pg) 0 calc(var(--sr) - .5px),#0000 var(--sr)),radial-gradient(circle var(--sr) at 50% 100%,var(--pg) 0 calc(var(--sr) - .5px),#0000 var(--sr)) !important}
+:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row>div:nth-child(3){background-image:radial-gradient(circle var(--sr) at calc(var(--G)*-1) 50%,var(--pg) 0 calc(var(--sr) - .5px),#0000 var(--sr)) !important}
+:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row .author-role:nth-child(1){background-image:radial-gradient(circle var(--sr) at 50% calc(var(--G)*-1),var(--pg) 0 calc(var(--sr) - .5px),#0000 var(--sr)) !important}
+:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row .author-role:nth-child(2){background-image:radial-gradient(circle var(--sr) at calc(var(--G)*-1) 50%,var(--pg) 0 calc(var(--sr) - .5px),#0000 var(--sr)) !important}
+:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row .author-role:nth-child(3){background-image:radial-gradient(circle var(--sr) at calc(var(--G)*-1) 50%,var(--pg) 0 calc(var(--sr) - .5px),#0000 var(--sr)),radial-gradient(circle var(--sr) at 50% calc(var(--G)*-1),var(--pg) 0 calc(var(--sr) - .5px),#0000 var(--sr)) !important}
+}
+@media (min-width:768px){
+:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row>div:nth-child(1){z-index:6 !important}
+:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row .author-role:nth-child(1){z-index:5 !important}
+:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row .author-role:nth-child(2){z-index:4 !important}
+:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row>div:nth-child(2){z-index:3 !important}
+:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row>div:nth-child(3){z-index:2 !important}
+:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row .author-role:nth-child(3){z-index:1 !important}
+:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row>div:hover,:root:root:root:root:root:root:root:root .editorial-home .about-section .stats-row .author-role:hover{z-index:9 !important}
+}
