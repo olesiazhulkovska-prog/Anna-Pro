@@ -137,3 +137,11 @@
 :root:root:root:root:root:root:root:root .editorial-home .about-section .journey-link .inline-link:hover .journey-link-destination{background:#5b000c !important;transform:translateY(-2px) !important}
 :root:root:root:root:root:root:root:root .editorial-home .about-section .journey-link .journey-link-destination svg{width:1.1em !important;height:1.1em !important;align-self:center}
 @media (max-width:767.98px){:root:root:root:root:root:root:root:root .editorial-home .about-section .journey-link{flex-direction:column !important;align-items:flex-start !important}}
+
+/* mobile: conclusion plate lies over Anna's photo, like on desktop */
+@media (max-width:1099.98px){
+:root:root:root:root:root:root:root:root .editorial-home .clients-section::after{order:2 !important;width:min(100%,400px) !important}
+:root:root:root:root:root:root:root:root .editorial-home .clients-section .clients-closing{order:3 !important;align-self:center !important;position:relative !important;z-index:3 !important;width:min(92%,400px) !important;margin:-84px 0 0 !important;transform:rotate(-2deg) !important;box-shadow:0 14px 30px rgba(45,18,13,.22) !important}
+}
+/* "Мій формат" row sits on the cream band of the story block */
+:root:root:root:root:root:root:root:root .editorial-home .about-section .journey-link{margin-top:0 !important;padding-block:clamp(36px,4vw,64px) !important;background:#fbf7e5 !important;box-shadow:0 0 0 100vmax #fbf7e5 !important;clip-path:inset(0 -100vmax) !important}
