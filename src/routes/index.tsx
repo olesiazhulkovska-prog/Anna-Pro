@@ -287,14 +287,6 @@ function HomePage() {
           </div>
         </div>
 
-        <section className="clients-section">
-          <h2>{clients.title}</h2>
-          <p className="clients-text">{clients.text}</p>
-          <blockquote className="clients-closing">
-            {closingLine.split("\n").map((line) => <span key={line}>{line}</span>)}
-          </blockquote>
-        </section>
-
         <p className="journey-link">
           <Link to="/uperlasia-v-steliu" className="inline-link">
             <span>{about.formatLabel}</span>
@@ -386,6 +378,14 @@ function HomePage() {
             </div>
           ) : null}
         </div>
+
+        <section className="clients-section">
+          <h2>{clients.title}</h2>
+          <p className="clients-text">{clients.text}</p>
+          <blockquote className="clients-closing">
+            {closingLine.split("\n").map((line) => <span key={line}>{line}</span>)}
+          </blockquote>
+        </section>
       </section>
 
       <section className="final-cta">
