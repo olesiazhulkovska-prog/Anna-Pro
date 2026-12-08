@@ -335,3 +335,15 @@
 @media (min-width:1024px){:root:root:root:root:root:root:root:root .request-section .contact-form{align-self:stretch !important;align-content:stretch !important;grid-template-rows:auto auto minmax(0,1fr) auto auto !important}
 :root:root:root:root:root:root:root:root .request-section .contact-form label.form-wide{height:100% !important;min-height:0 !important}
 :root:root:root:root:root:root:root:root .request-section .contact-form label.form-wide textarea{flex:1 1 auto !important;height:auto !important;min-height:96px !important}}
+
+/* mobile pass: bolder quotes, full-width buttons, bigger centered stat numbers */
+:root:root:root:root:root:root:root:root .editorial-home .about-copy blockquote,:root:root:root:root:root:root:root:root .editorial-home .journey-note,:root:root:root:root:root:root:root:root .editorial-home .clients-closing,:root:root:root:root:root:root:root:root .editorial-home .clients-closing span{font-weight:600 !important;-webkit-text-stroke:.45px currentColor}
+@media (max-width:767px){
+:root:root:root:root:root:root:root:root .editorial-home .about-section .journey-link .journey-link-destination{align-self:stretch !important;width:100% !important;flex:0 0 auto !important;box-sizing:border-box !important;justify-content:center !important}
+:root:root:root:root:root:root:root:root .editorial-home .final-cta .cta-actions{flex-direction:column !important;align-items:stretch !important}
+:root:root:root:root:root:root:root:root .editorial-home .final-cta .cta-actions .button{width:100% !important;box-sizing:border-box !important;justify-content:center !important}
+:root:root:root:root:root:root:root:root .editorial-home .request-section .contact-form .button-primary{width:100% !important;justify-content:center !important}
+:root:root:root:root:root:root:root:root .editorial-home .stats-row.stats-four > div:not(.stats-roles){display:flex !important;flex-direction:column !important;justify-content:center !important}
+:root:root:root:root:root:root:root:root .editorial-home .stats-row.stats-four > div:not(.stats-roles) strong{font-size:clamp(54px,17vw,68px) !important;line-height:1 !important}
+}
+@media (min-width:768px){:root:root:root:root:root:root:root:root .editorial-home .final-cta .cta-actions .button{width:380px !important;max-width:100% !important;justify-content:center !important}}
