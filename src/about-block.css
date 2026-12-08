@@ -361,3 +361,52 @@
 /* cards 15px as elsewhere; envelope centered on phones */
 @media (max-width:1279px){:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root .editorial-home .methodology-section .methodology-stands .methodology-basis-item p{font-size:15px !important;line-height:1.45 !important}}
 @media (max-width:599px){:root:root:root:root:root:root:root:root .request-section .request-copy::before{left:7.03% !important;right:7.03% !important}:root:root:root:root:root:root:root:root .request-section .request-copy p:not(.eyebrow){margin-left:7.03% !important}}
+
+/* states arc: round CSS dots + animated dots along arc */
+@property --ax{syntax:"<percentage>";inherits:false;initial-value:74.4%}
+@property --ay{syntax:"<percentage>";inherits:false;initial-value:8.2%}
+@property --ao{syntax:"<number>";inherits:false;initial-value:0}
+@property --bx{syntax:"<percentage>";inherits:false;initial-value:11.7%}
+@property --by{syntax:"<percentage>";inherits:false;initial-value:54%}
+@property --bo{syntax:"<number>";inherits:false;initial-value:0}
+@keyframes arcDotA{0.00%{--ax:59.60%;--ay:8.15%;--ao:0.00}
+1.88%{--ax:58.70%;--ay:8.33%;--ao:0.94}
+3.75%{--ax:56.16%;--ay:8.85%;--ao:1.00}
+5.63%{--ax:52.23%;--ay:9.73%;--ao:1.00}
+7.50%{--ax:47.17%;--ay:11.02%;--ao:1.00}
+9.38%{--ax:41.27%;--ay:12.80%;--ao:1.00}
+11.25%{--ax:34.83%;--ay:15.16%;--ao:1.00}
+13.13%{--ax:28.20%;--ay:18.21%;--ao:1.00}
+15.00%{--ax:21.78%;--ay:22.02%;--ao:1.00}
+16.88%{--ax:15.99%;--ay:26.60%;--ao:1.00}
+18.75%{--ax:11.20%;--ay:31.78%;--ao:1.00}
+20.63%{--ax:7.89%;--ay:37.35%;--ao:1.00}
+22.50%{--ax:7.38%;--ay:42.96%;--ao:1.00}
+24.38%{--ax:9.12%;--ay:47.49%;--ao:1.00}
+26.25%{--ax:10.74%;--ay:50.89%;--ao:1.00}
+28.13%{--ax:11.54%;--ay:53.17%;--ao:1.00}
+30.00%{--ax:11.75%;--ay:53.99%;--ao:0.50}
+31%{--ao:0}100%{--ax:11.75%;--ay:53.99%;--ao:0}}
+@keyframes arcDotB{0%{--bx:11.75%;--by:53.99%;--bo:0}33%{--bx:11.75%;--by:53.99%;--bo:0}35%{--bx:11.75%;--by:53.99%;--bo:1}36.30%{--bx:11.86%;--by:54.57%;--bo:1}
+38.60%{--bx:12.06%;--by:56.25%;--bo:1}
+40.90%{--bx:12.05%;--by:58.92%;--bo:1}
+43.20%{--bx:11.60%;--by:62.42%;--bo:1}
+45.50%{--bx:10.77%;--by:66.62%;--bo:1}
+47.80%{--bx:9.93%;--by:71.43%;--bo:1}
+50.10%{--bx:9.63%;--by:76.78%;--bo:1}
+52.40%{--bx:10.45%;--by:82.45%;--bo:1}
+54.70%{--bx:13.57%;--by:87.59%;--bo:1}
+57.00%{--bx:19.41%;--by:90.38%;--bo:1}
+59.30%{--bx:25.92%;--by:91.56%;--bo:1}
+61.60%{--bx:32.40%;--by:92.11%;--bo:1}
+63.90%{--bx:38.64%;--by:92.43%;--bo:1}
+66.20%{--bx:44.48%;--by:92.69%;--bo:1}
+68.50%{--bx:49.78%;--by:92.93%;--bo:1}
+70.80%{--bx:54.42%;--by:93.17%;--bo:1}
+73.10%{--bx:58.26%;--by:93.41%;--bo:1}
+75.40%{--bx:61.16%;--by:93.60%;--bo:1}
+77.70%{--bx:63.00%;--by:93.74%;--bo:1}
+80.00%{--bx:63.64%;--by:93.79%;--bo:0.67}
+82%{--bo:0}100%{--bx:63.64%;--by:93.79%;--bo:0}}
+:root:root:root:root:root:root:root:root .editorial-home .states-section::before{background-image:radial-gradient(circle at var(--ax) var(--ay),rgb(125 144 187 / var(--ao)) 0 8.399999999999999px,transparent 9.2px),radial-gradient(circle at var(--bx) var(--by),rgb(125 144 187 / var(--bo)) 0 8.399999999999999px,transparent 9.2px),radial-gradient(circle at 59.60% 8.15%,#bbc5da 0 8.399999999999999px,transparent 9.2px),radial-gradient(circle at 11.75% 53.99%,#bbc5da 0 8.399999999999999px,transparent 9.2px),radial-gradient(circle at 65.94% 93.79%,#bbc5da 0 5px,transparent 5.8px),radial-gradient(circle at 69.05% 93.79%,#bbc5da 0 5px,transparent 5.8px),radial-gradient(circle at 72.16% 93.79%,#bbc5da 0 5px,transparent 5.8px),radial-gradient(circle at 83.59% 93.79%,#bbc5da 0 11.7px,transparent 12.5px),url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'311%200%201609%201754'%20preserveAspectRatio%3D'none'%3E%3Cpath%20d%3D'M1270%20143%20C1000%20200%20700%20300%20520%20520%20S470%20800%20500%20947%20S430%201250%20480%201450%20S800%201600%201335%201645'%20fill%3D'none'%20stroke%3D'%23bbc5da'%20stroke-width%3D'2'%20stroke-dasharray%3D'18%2014'%20stroke-linecap%3D'round'%20vector-effect%3D'non-scaling-stroke'%2F%3E%3Cpath%20d%3D'M1472%201645%20H1650'%20stroke%3D'%23bbc5da'%20stroke-width%3D'2'%20vector-effect%3D'non-scaling-stroke'%2F%3E%3C%2Fsvg%3E") !important;background-size:100% 100% !important;background-repeat:no-repeat !important;animation:arcDotA 11s linear infinite,arcDotB 11s linear infinite !important}
+@media (prefers-reduced-motion:reduce){:root:root:root:root:root:root:root:root .editorial-home .states-section::before{animation:none !important}}
