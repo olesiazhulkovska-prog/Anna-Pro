@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { ArrowDown, ArrowRight, BadgeCheck, ChevronDown, ChevronLeft, ChevronRight } from "lucide-react";
 import {
@@ -19,7 +19,7 @@ import {
   statesIntro,
   story,
 } from "@/lib/site-data";
-import { certificates, heroPhotoUrl, portraitUrl } from "@/lib/site-images";
+import { certificates, heroPhotoUrl } from "@/lib/site-images";
 import { Eyebrow, RequestSection } from "@/components/site/blocks";
 import notebookAsset from "@/assets/site/methodology-notebook-desk.png.asset.json";
 
@@ -123,9 +123,47 @@ function StatesSection() {
   );
 }
 
+const revealedOnce = new Set<string>();
+
+/* Scroll reveal that survives re-renders: once a block has been shown it stays shown (no hide/replay flicker). */
+function reveal(selector: string, threshold: number): (() => void) | undefined {
+  if (typeof window === "undefined" || !("IntersectionObserver" in window) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return undefined;
+  let io: IntersectionObserver | undefined;
+  let watched: Element | null = null;
+  const apply = () => {
+    const el = document.querySelector<HTMLElement>(selector);
+    if (!el) return;
+    if (!el.classList.contains("anim-ready")) el.classList.add("anim-ready");
+    if (revealedOnce.has(selector)) {
+      if (!el.classList.contains("is-in")) el.classList.add("is-in");
+      return;
+    }
+    if (el === watched) return;
+    io?.disconnect();
+    watched = el;
+    io = new IntersectionObserver((entries) => {
+      if (entries.some((e) => e.isIntersecting)) {
+        revealedOnce.add(selector);
+        el.classList.add("is-in");
+        io?.disconnect();
+      }
+    }, { threshold });
+    io.observe(el);
+  };
+  apply();
+  const mo = new MutationObserver(apply);
+  mo.observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ["class"] });
+  return () => { mo.disconnect(); io?.disconnect(); };
+}
+
 function HomePage() {
   const trackRef = useRef<HTMLDivElement>(null);
   const [showAll, setShowAll] = useState(false);
+
+  useEffect(() => {
+    const stops = [reveal(".methodology-stands", 0.35), reveal(".journey-timeline", 0.3), reveal(".journey-cards", 0.2)];
+    return () => stops.forEach((stop) => stop?.());
+  }, []);
   const scroll = (dir: number) => {
     const track = trackRef.current;
     if (!track) return;
@@ -183,7 +221,8 @@ function HomePage() {
           ))}
         </ol>
 
-        <div className="methodology-basis">
+        <div className="methodology-stands">
+          <div className="methodology-basis">
           <h3 className="methodology-basis-title">{methodologyBasis.title}</h3>
           <div className="methodology-basis-grid">
             {methodologyBasis.items.map((item) => (
@@ -201,43 +240,52 @@ function HomePage() {
             Дізнатися більше <ArrowRight size={17} aria-hidden="true" />
           </a>
         </div>
+      </div>
       </section>
 
       <section className="about-section" id="about">
-        <div className="about-image">
-          <img src={portraitUrl} alt="Портрет Анни Саєнко" />
-        </div>
-        <div className="about-copy">
-          <Eyebrow>Про мене</Eyebrow>
-          <h2>{about.name}</h2>
-          <p className="about-role">{about.role}</p>
-          <p className="about-lead">{about.lead}</p>
-          <blockquote>{about.quote}</blockquote>
-        </div>
-        <div className="journey-section">
-          <div className="journey-copy">
-            <h2>{story.title}</h2>
-            {story.paragraphs.map((p) => (
-              <p key={p}>{p}</p>
-            ))}
+        <div className="about-stage">
+          <div className="about-image">
+            <img src="/about-anna.jpg" alt="Портрет Анни Саєнко" />
           </div>
-          <ol className="journey-timeline">
-            {journey.map((j) => (
-              <li key={j.title}>
-                <h3>{j.title}</h3>
-                <p>{j.caption}</p>
-              </li>
-            ))}
-          </ol>
+          <div className="about-copy">
+            <Eyebrow>Про мене</Eyebrow>
+            <h2>{about.name}</h2>
+            <p className="about-role">{about.role}</p>
+            <p className="about-lead">{about.lead}</p>
+            <blockquote>{about.quote}</blockquote>
+          </div>
+          <div className="journey-section">
+            <div className="journey-copy">
+              <h2>{story.title}</h2>
+              <div className="journey-cards">
+                {[[0, 1], [2], [3]].map((indexes, n) => (
+                  <article className="journey-card" key={n}>
+                    <span className="journey-card-photo">
+                      <img src={`/about-story-${n + 1}.jpg`} alt="" loading="lazy" />
+                    </span>
+                    <div className="journey-card-text">
+                      {indexes.map((idx) => (
+                        <p key={idx}>{story.paragraphs[idx]}</p>
+                      ))}
+                    </div>
+                  </article>
+                ))}
+              </div>
+              {story.paragraphs.slice(4).map((p) => (
+                <p className="journey-note" key={p}>{p}</p>
+              ))}
+            </div>
+            <ol className="journey-timeline">
+              {journey.map((j) => (
+                <li key={j.title}>
+                  <h3>{j.title}</h3>
+                  <p>{j.caption}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
         </div>
-
-        <section className="clients-section">
-          <h2>{clients.title}</h2>
-          <p className="clients-text">{clients.text}</p>
-          <blockquote className="clients-closing">
-            {closingLine.split("\n").map((line) => <span key={line}>{line}</span>)}
-          </blockquote>
-        </section>
 
         <p className="journey-link">
           <Link to="/uperlasia-v-steliu" className="inline-link">
@@ -330,6 +378,14 @@ function HomePage() {
             </div>
           ) : null}
         </div>
+
+        <section className="clients-section">
+          <h2>{clients.title}</h2>
+          <p className="clients-text">{clients.text}</p>
+          <blockquote className="clients-closing">
+            {closingLine.split("\n").map((line) => <span key={line}>{line}</span>)}
+          </blockquote>
+        </section>
       </section>
 
       <section className="final-cta">
