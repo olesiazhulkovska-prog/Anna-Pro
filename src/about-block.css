@@ -347,3 +347,10 @@
 :root:root:root:root:root:root:root:root .editorial-home .stats-row.stats-four > div:not(.stats-roles) strong{font-size:clamp(54px,17vw,68px) !important;line-height:1 !important}
 }
 @media (min-width:768px){:root:root:root:root:root:root:root:root .editorial-home .final-cta .cta-actions .button{width:380px !important;max-width:100% !important;justify-content:center !important}}
+
+/* request eyebrow as burgundy pill */
+:root:root:root:root:root:root:root:root .request-section .request-copy .eyebrow{display:inline-flex !important;align-items:center !important;width:fit-content !important;box-sizing:border-box !important;min-height:44px !important;padding:0 24px !important;background:#6F060D !important;color:#fff !important;border:1px solid #5b000c !important;border-radius:100px !important;font-size:14px !important;font-weight:600 !important;line-height:1 !important;letter-spacing:0 !important;text-transform:uppercase !important;margin:0 0 20px !important}
+@media (min-width:1024px){:root:root:root:root:root:root:root:root .request-section .contact-form{margin-top:calc(63px + 2.1*clamp(2.2rem,5vw,4.8rem)) !important}}
+/* equal-width hero buttons without wrapping */
+@media (min-width:768px){:root:root:root:root:root:root:root:root .editorial-home .final-cta .cta-actions{display:grid !important;grid-auto-flow:column !important;grid-auto-columns:1fr !important;width:max-content !important;max-width:100% !important;margin-left:auto !important;margin-right:auto !important}
+:root:root:root:root:root:root:root:root .editorial-home .final-cta .cta-actions .button{width:auto !important;max-width:none !important;white-space:nowrap !important;justify-content:center !important}}
