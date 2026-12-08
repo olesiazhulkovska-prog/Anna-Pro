@@ -354,3 +354,6 @@
 /* equal-width hero buttons without wrapping */
 @media (min-width:768px){:root:root:root:root:root:root:root:root .editorial-home .final-cta .cta-actions{display:grid !important;grid-auto-flow:column !important;grid-auto-columns:1fr !important;width:max-content !important;max-width:100% !important;margin-left:auto !important;margin-right:auto !important}
 :root:root:root:root:root:root:root:root .editorial-home .final-cta .cta-actions .button{width:auto !important;max-width:none !important;white-space:nowrap !important;justify-content:center !important}}
+
+/* diplomas: burgundy not pink */
+:root:root:root:root:root:root:root:root .editorial-home .certificates-featured .certificate-item:nth-child(-n+3) img{filter:hue-rotate(126deg) saturate(.6) brightness(.72) !important}
