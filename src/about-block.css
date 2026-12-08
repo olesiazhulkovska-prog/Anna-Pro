@@ -357,3 +357,7 @@
 
 /* diplomas: burgundy not pink */
 :root:root:root:root:root:root:root:root .editorial-home .certificates-featured .certificate-item:nth-child(-n+3) img{filter:hue-rotate(126deg) saturate(.6) brightness(.72) !important}
+
+/* cards 15px as elsewhere; envelope centered on phones */
+@media (max-width:1279px){:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root .editorial-home .methodology-section .methodology-stands .methodology-basis-item p{font-size:15px !important;line-height:1.45 !important}}
+@media (max-width:599px){:root:root:root:root:root:root:root:root .request-section .request-copy::before{left:7.03% !important;right:7.03% !important}:root:root:root:root:root:root:root:root .request-section .request-copy p:not(.eyebrow){margin-left:7.03% !important}}
