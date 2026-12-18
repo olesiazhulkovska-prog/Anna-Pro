@@ -637,3 +637,8 @@
 :root:root:root:root:root:root:root:root .direction-page .offers-block .offer-art,:root:root:root:root:root:root:root:root .direction-page .offers-block .offer-card.offer-blue .offer-art{position:static;display:block;width:min(60%,260px);height:auto;margin:20px auto 0;order:2}
 :root:root:root:root:root:root:root:root .direction-page .offers-block .offer-foot{margin-top:22px}
 }
+
+/* inner pages: blue tint + coffee text on flower hero */
+:root:root:root:root:root:root:root:root .direction-page .direction-hero:has(.direction-hero-video[src*="43957b79"]):not(.zz1) .direction-hero-veil:not(.zz2){display:block !important;background:rgba(187,197,218,.55) !important}
+:root:root:root:root:root:root:root:root .direction-page .direction-hero:has(.direction-hero-video[src*="43957b79"]):not(.zz1) .direction-hero-inner h1:not(.zz2),:root:root:root:root:root:root:root:root .direction-page .direction-hero:has(.direction-hero-video[src*="43957b79"]):not(.zz1) .direction-hero-inner p:not(.zz2),:root:root:root:root:root:root:root:root .direction-page .direction-hero:has(.direction-hero-video[src*="43957b79"]):not(.zz1) .direction-hero-inner blockquote:not(.zz2),:root:root:root:root:root:root:root:root .direction-page .direction-hero:has(.direction-hero-video[src*="43957b79"]):not(.zz1) .direction-hero-inner .hero-quote:not(.zz2){color:#2E120E !important}
+:root:root:root:root:root:root:root:root .direction-page .direction-hero:has(.direction-hero-video[src*="43957b79"]):not(.zz1) .hero-facts span:not(.zz2),:root:root:root:root:root:root:root:root .direction-page .direction-hero:has(.direction-hero-video[src*="43957b79"]):not(.zz1) .hero-facts li:not(.zz2){background:#2D120D !important;color:#F7EDC4 !important}
