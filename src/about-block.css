@@ -535,3 +535,8 @@
 
 /* inner pages: hero eyebrow hidden v2 */
 :root:root:root:root:root:root:root:root .direction-page > section.direction-hero:not(.zz1):not(.zz2):not(.zz3) .eyebrow:not(.zz4){display:none}
+
+/* inner pages: coffee text on blue hero */
+:root:root:root:root:root:root:root:root .direction-page .direction-hero:has(.direction-hero-video[src*="b4e18298"]) h1,:root:root:root:root:root:root:root:root .direction-page .direction-hero:has(.direction-hero-video[src*="b4e18298"]) .direction-quote{color:#2E120E}
+:root:root:root:root:root:root:root:root .direction-page .direction-hero:has(.direction-hero-video[src*="b4e18298"]) .direction-lead{color:#2E120E}
+:root:root:root:root:root:root:root:root .direction-page .direction-hero:has(.direction-hero-video[src*="b4e18298"]) .hero-facts li{background:#2E120E;border-color:#2E120E;color:#F7EDC4}
