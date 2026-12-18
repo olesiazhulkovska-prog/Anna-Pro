@@ -555,3 +555,9 @@
 
 /* inner pages: blue tint on doors video */
 :root:root:root:root:root:root:root:root .direction-page .direction-hero:has(.direction-hero-video[src*="b4e18298"]):not(.zz1) .direction-hero-veil:not(.zz2){display:block !important;background:rgba(187,197,218,.55) !important}
+
+/* inner pages: card hover lift */
+:root:root:root:root:root:root:root:root .direction-page .fit-card:not(.zz1),:root:root:root:root:root:root:root:root .direction-page .product-card:not(.zz1),:root:root:root:root:root:root:root:root .direction-page .selfstudy-card:not(.zz1){position:relative;transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s ease !important}
+:root:root:root:root:root:root:root:root .direction-page .fit-card:not(.zz1):hover,:root:root:root:root:root:root:root:root .direction-page .product-card:not(.zz1):hover,:root:root:root:root:root:root:root:root .direction-page .selfstudy-card:not(.zz1):hover{transform:translateY(-10px) scale(1.035) rotate(-.6deg) !important;z-index:6 !important;box-shadow:0 22px 40px rgba(45,18,13,.22) !important}
+:root:root:root:root:root:root:root:root .direction-page .fit-card:not(.zz1):nth-child(even):hover,:root:root:root:root:root:root:root:root .direction-page .product-card:not(.zz1):nth-child(even):hover,:root:root:root:root:root:root:root:root .direction-page .selfstudy-card:not(.zz1):nth-child(even):hover{transform:translateY(-10px) scale(1.035) rotate(.6deg) !important}
+@media (hover:none){:root:root:root:root:root:root:root:root .direction-page .fit-card:not(.zz1):hover,:root:root:root:root:root:root:root:root .direction-page .product-card:not(.zz1):hover,:root:root:root:root:root:root:root:root .direction-page .selfstudy-card:not(.zz1):hover{transform:none !important;box-shadow:none !important}}
