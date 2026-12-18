@@ -3,6 +3,7 @@ import { Link } from "@tanstack/react-router";
 import { ArrowRight, Check, Compass, Footprints, X } from "lucide-react";
 import type { Product, Step } from "@/lib/site-data";
 import { ProductCard } from "./ProductCard";
+import { OffersBlock, type OffersBlockProps } from "./OffersBlock";
 import { Eyebrow, NotFitText, RequestSection, StepsList, type NotFitItem } from "./blocks";
 
 export type DirectionPageProps = {
@@ -23,6 +24,7 @@ export type DirectionPageProps = {
   extra?: ReactNode;
   formInterest: string;
   heroVideo?: string;
+  offers?: OffersBlockProps;
 };
 
 export function DirectionPage({
@@ -43,6 +45,7 @@ export function DirectionPage({
   extra,
   formInterest,
   heroVideo,
+  offers,
 }: DirectionPageProps) {
   return (
     <main id="main-content" className={`direction-page tone-${tone}`}>
@@ -118,7 +121,10 @@ export function DirectionPage({
 
       {afterFit}
 
-      <section className="products-section" id="programs">
+      {offers ? (
+        <OffersBlock {...offers} outcome={outcome} />
+      ) : (
+        <section className="products-section" id="programs">
         <div className="products-grid">
           {products.map((p) => (
             <ProductCard product={p} key={p.title} />
@@ -130,6 +136,7 @@ export function DirectionPage({
           </p>
         ) : null}
       </section>
+      )}
 
       {steps ? (
         <section className="steps-section">
