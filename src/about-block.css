@@ -606,3 +606,34 @@
 :root:root:root:root:root:root:root:root .direction-page .offers-block .offer-foot{order:3}
 }
 @media (hover:none){:root:root:root:root:root:root:root:root .direction-page .offers-block .offer-card:hover{transform:none;box-shadow:none}}
+
+/* inner pages: offers block as mockup */
+:root:root:root:root:root:root:root:root .direction-page .offers-block{background:transparent;padding:clamp(40px,5vw,72px) 55px;overflow:visible}
+:root:root:root:root:root:root:root:root .direction-page .offers-block .offers-inner{background:#2D120D;border-radius:30px;padding:clamp(28px,3.6vw,56px);max-width:none;margin:0}
+:root:root:root:root:root:root:root:root .direction-page .offers-block .offers-head{position:relative;margin:0 0 clamp(26px,3vw,40px)}
+:root:root:root:root:root:root:root:root .direction-page .offers-block .offers-eyebrow{margin:0 0 18px}
+:root:root:root:root:root:root:root:root .direction-page .offers-block .offers-title{margin:0 0 16px !important;max-width:720px}
+:root:root:root:root:root:root:root:root .direction-page .offers-block .offers-sub{margin:0;max-width:640px}
+:root:root:root:root:root:root:root:root .direction-page .offers-block .offers-arc{position:absolute;left:66%;right:1.5%;top:64px;bottom:calc(-1 * clamp(26px,3vw,40px));width:auto;height:auto;color:#F7EDC4;opacity:.9;overflow:visible}
+:root:root:root:root:root:root:root:root .direction-page .offers-block .offers-arc-dot{position:absolute;right:1.5%;top:64px;width:16px;height:16px;border-radius:50%;background:#bbc5da;transform:translate(50%,-50%);pointer-events:none}
+:root:root:root:root:root:root:root:root .direction-page .offers-block .offers-grid{grid-template-columns:1.45fr 1fr;gap:16px}
+:root:root:root:root:root:root:root:root .direction-page .offers-block .offer-card{min-height:clamp(440px,36vw,520px);padding:clamp(24px,2.6vw,40px);border-radius:22px}
+:root:root:root:root:root:root:root:root .direction-page .offers-block .offer-main{max-width:56%}
+:root:root:root:root:root:root:root:root .direction-page .offers-block .offer-card.offer-blue .offer-main{max-width:100%}
+:root:root:root:root:root:root:root:root .direction-page .offers-block .offer-card.offer-blue .offer-lead{max-width:62%}
+:root:root:root:root:root:root:root:root .direction-page .offers-block .offer-card h3{font-size:clamp(24px,2.1vw,34px) !important;margin:0 0 12px !important}
+:root:root:root:root:root:root:root:root .direction-page .offers-block .offer-art{right:5%;top:clamp(20px,2vw,30px);bottom:clamp(112px,9vw,132px);width:38%;height:auto;max-height:none;object-fit:contain;object-position:right center}
+:root:root:root:root:root:root:root:root .direction-page .offers-block .offer-card.offer-blue .offer-art{right:4%;top:clamp(70px,6vw,92px);width:31%;max-height:none}
+:root:root:root:root:root:root:root:root .direction-page .offers-block .offer-card.offer-blue .offer-price{margin:26px 0 0}
+:root:root:root:root:root:root:root:root .direction-page .offers-block .offer-foot{margin-top:auto}
+:root:root:root:root:root:root:root:root .direction-page .offers-block .offer-card.offer-cream .offer-main,:root:root:root:root:root:root:root:root .direction-page .offers-block .offer-card.offer-blue .offer-main{flex:1 1 auto}
+@media (max-width:1023px){
+:root:root:root:root:root:root:root:root .direction-page .offers-block{padding:32px 20px}
+:root:root:root:root:root:root:root:root .direction-page .offers-block .offers-inner{padding:28px 20px;border-radius:24px}
+:root:root:root:root:root:root:root:root .direction-page .offers-block .offers-arc,:root:root:root:root:root:root:root:root .direction-page .offers-block .offers-arc-dot{display:none}
+:root:root:root:root:root:root:root:root .direction-page .offers-block .offers-grid{grid-template-columns:1fr}
+:root:root:root:root:root:root:root:root .direction-page .offers-block .offer-card{min-height:0}
+:root:root:root:root:root:root:root:root .direction-page .offers-block .offer-main,:root:root:root:root:root:root:root:root .direction-page .offers-block .offer-card.offer-blue .offer-main,:root:root:root:root:root:root:root:root .direction-page .offers-block .offer-card.offer-blue .offer-lead{max-width:100%}
+:root:root:root:root:root:root:root:root .direction-page .offers-block .offer-art,:root:root:root:root:root:root:root:root .direction-page .offers-block .offer-card.offer-blue .offer-art{position:static;display:block;width:min(60%,260px);height:auto;margin:20px auto 0;order:2}
+:root:root:root:root:root:root:root:root .direction-page .offers-block .offer-foot{margin-top:22px}
+}
