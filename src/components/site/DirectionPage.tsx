@@ -45,6 +45,17 @@ export function DirectionPage({
   return (
     <main id="main-content" className={`direction-page tone-${tone}`}>
       <section className="direction-hero">
+        <video
+          className="direction-hero-video"
+          src="https://res.cloudinary.com/dset5uqua/video/upload/v1797622233/gemini_generated_video_c0eda51f_wjybcr.mp4"
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="auto"
+          aria-hidden="true"
+        />
+        <span className="direction-hero-veil" aria-hidden="true" />
         <div className="direction-hero-inner">
           <Eyebrow>{label ?? `Стан ${number}`}</Eyebrow>
           <h1>{title}</h1>
