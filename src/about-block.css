@@ -526,3 +526,6 @@
 :root:root:root:root:root:root:root:root .direction-page .selfstudy-section .selfstudy-grid .selfstudy-card.selfstudy-card:not(.zz1):not(.zz2):last-child :is(h2,h3,p,span,li,small,strong,a){color:#2E120E}
 :root:root:root:root:root:root:root:root .direction-page .selfstudy-section .selfstudy-grid .selfstudy-card.selfstudy-card:not(.zz1):not(.zz2):last-child .button{background:#2E120E;color:#F7EDC4;border-color:#2E120E}
 :root:root:root:root:root:root:root:root .direction-page .selfstudy-section .selfstudy-grid .selfstudy-card.selfstudy-card:not(.zz1):not(.zz2):last-child .button svg{color:#F7EDC4}
+
+/* inner pages: hero pills filled */
+:root:root:root:root:root:root:root:root .direction-page .hero-facts li{background:#6F060D;border:1px solid #6F060D;color:#F7EDC4}
