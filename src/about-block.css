@@ -532,3 +532,6 @@
 
 /* inner pages: hero eyebrow hidden */
 :root:root:root:root:root:root:root:root .direction-page > .direction-hero .eyebrow{display:none}
+
+/* inner pages: hero eyebrow hidden v2 */
+:root:root:root:root:root:root:root:root .direction-page > section.direction-hero:not(.zz1):not(.zz2):not(.zz3) .eyebrow:not(.zz4){display:none}
