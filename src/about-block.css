@@ -479,3 +479,6 @@
 :root:root:root:root:root:root:root:root .direction-page .fit-card.fit-not .card-icon{background:#6F060D;color:#fff}
 :root:root:root:root:root:root:root:root .direction-page .products-grid .product-card:nth-child(even):not(.product-highlight),:root:root:root:root:root:root:root:root .direction-page .selfstudy-grid .selfstudy-card:nth-child(even):not(.product-highlight),:root:root:root:root:root:root:root:root .direction-page .steps-list > li:nth-child(even){background:#EBDFD5}
 :root:root:root:root:root:root:root:root .direction-page .bridge-row{background:#EBDFD5}
+
+/* inner pages: no hand underline */
+:root:root:root:root:root:root:root:root .direction-page .hand-underline{display:none}
