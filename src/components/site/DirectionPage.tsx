@@ -60,7 +60,7 @@ export function DirectionPage({
         <span className="direction-hero-veil" aria-hidden="true" />
         <div className="direction-hero-inner">
           <Eyebrow>{label ?? `Стан ${number}`}</Eyebrow>
-          <h1>{title}</h1>
+          <h1 style={{ whiteSpace: "pre-line" }}>{title.replace(/, /g, ",\n")}</h1>
           {quote ? <p className="direction-quote">{quote}</p> : null}
           <svg className="hand-underline" viewBox="0 0 220 14" aria-hidden="true">
             <path d="M2 9 C 40 2, 80 13, 120 6 S 190 3, 218 8" />
