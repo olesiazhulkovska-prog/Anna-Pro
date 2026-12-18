@@ -544,3 +544,7 @@
 /* inner pages: taller hero */
 :root:root:root:root:root:root:root:root .direction-page .direction-hero{min-height:clamp(540px,38vw,660px);display:flex;flex-direction:column;justify-content:center}
 @media (max-width:767px){:root:root:root:root:root:root:root:root .direction-page .direction-hero{min-height:0}}
+
+/* inner pages: native video colors */
+:root:root:root:root:root:root:root:root .direction-page .direction-hero:not(.zz1) .direction-hero-video:not(.zz2){filter:none !important}
+:root:root:root:root:root:root:root:root .direction-page .direction-hero:not(.zz1) .direction-hero-veil:not(.zz2){display:none !important}
