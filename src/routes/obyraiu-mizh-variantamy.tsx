@@ -13,6 +13,7 @@ export const Route = createFileRoute("/obyraiu-mizh-variantamy")({
   component: () => (
     <DirectionPage
       tone="decide"
+      heroVideo="https://res.cloudinary.com/dset5uqua/video/upload/v1797623349/gemini_generated_video_b4e18298_y8gpun.mp4"
       number="02"
       label="Треба вирішити зараз"
       title="Обираю між варіантами"
