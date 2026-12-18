@@ -1,0 +1,132 @@
+import { ArrowRight, Check, Clock } from "lucide-react";
+import { SET_INTEREST_EVENT, type Product } from "@/lib/site-data";
+
+export type OfferCard = {
+  product: Product;
+  tone: "cream" | "blue";
+  badge: string;
+  title: string;
+  lead: string;
+  bullets?: string[];
+  priceLead?: string;
+  price: string;
+  priceNote?: string;
+  image: string;
+  cta?: string;
+};
+
+export type OffersBlockProps = {
+  eyebrow: string;
+  heading: string;
+  subtitle: string;
+  cards: OfferCard[];
+};
+
+export function OffersBlock({
+  eyebrow,
+  heading,
+  subtitle,
+  cards,
+  outcome,
+}: OffersBlockProps & { outcome?: string }) {
+  return (
+    <section className="offers-block" id="programs">
+      <div className="offers-inner">
+        <span className="offers-eyebrow">{eyebrow}</span>
+        <h2 className="offers-title">{heading}</h2>
+        <p className="offers-sub">{subtitle}</p>
+        <svg className="offers-arc" viewBox="0 0 520 230" fill="none" aria-hidden="true">
+          <path
+            d="M14 226 C 110 96, 290 22, 502 20"
+            stroke="currentColor"
+            strokeWidth="2"
+            strokeDasharray="9 9"
+            strokeLinecap="round"
+          />
+          <circle cx="506" cy="20" r="8" fill="currentColor" />
+        </svg>
+        <div className="offers-grid">
+          {cards
+            .filter((c) => !c.product.hidden)
+            .map((c) => {
+              const p = c.product;
+              return (
+                <article key={c.title} className={"offer-card offer-" + c.tone}>
+                  <img
+                    className="offer-art"
+                    src={c.image}
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <div className="offer-main">
+                    <span className="offer-badge">{c.badge}</span>
+                    <h3>{c.title}</h3>
+                    <p className="offer-lead">{c.lead}</p>
+                    {c.bullets ? (
+                      <ul className="offer-list">
+                        {c.bullets.map((b) => (
+                          <li key={b}>
+                            <Check size={17} aria-hidden="true" />
+                            {b}
+                          </li>
+                        ))}
+                      </ul>
+                    ) : null}
+                  </div>
+                  <div className="offer-foot">
+                    <p className="offer-price">
+                      {c.priceLead ? (
+                        <>
+                          <Clock size={22} aria-hidden="true" />
+                          <span className="offer-price-lead">{c.priceLead}</span>
+                          <span className="offer-slash">/</span>
+                        </>
+                      ) : null}
+                      <strong>{c.price}</strong>
+                      {c.priceNote ? (
+                        <>
+                          <span className="offer-slash">/</span>
+                          <span className="offer-price-note">{c.priceNote}</span>
+                        </>
+                      ) : null}
+                    </p>
+                    {p.unavailable ? (
+                      <span className="button button-primary" aria-disabled="true">
+                        {c.cta ?? p.action}
+                        <ArrowRight size={17} aria-hidden="true" />
+                      </span>
+                    ) : (
+                      <a
+                        className="button button-primary"
+                        href={p.externalUrl ?? "#request"}
+                        target={p.externalUrl ? "_blank" : undefined}
+                        rel={p.externalUrl ? "noreferrer" : undefined}
+                        onClick={() => {
+                          if (!p.externalUrl) {
+                            window.dispatchEvent(
+                              new CustomEvent(SET_INTEREST_EVENT, {
+                                detail: { interest: p.interest, format: p.format },
+                              }),
+                            );
+                          }
+                        }}
+                      >
+                        {c.cta ?? p.action}
+                        <ArrowRight size={17} aria-hidden="true" />
+                      </a>
+                    )}
+                  </div>
+                </article>
+              );
+            })}
+        </div>
+        {outcome ? (
+          <p className="offers-outcome">
+            <strong>З чим виходиш:</strong> {outcome}
+          </p>
+        ) : null}
+      </div>
+    </section>
+  );
+}
