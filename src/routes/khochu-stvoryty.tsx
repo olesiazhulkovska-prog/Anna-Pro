@@ -14,6 +14,7 @@ export const Route = createFileRoute("/khochu-stvoryty")({
   component: () => (
     <DirectionPage
       tone="create"
+      heroVideo="https://res.cloudinary.com/dset5uqua/video/upload/v1797625837/gemini_generated_video_43957b79_obsq3b.mp4"
       number="04"
       label="Хочу більшого"
       title="Хочу створити своє"
