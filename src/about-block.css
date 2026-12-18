@@ -516,3 +516,13 @@
 :root:root:root:root:root:root:root:root .direction-page .direction-hero .direction-hero-video[src*="b4e18298"]{filter:none}
 :root:root:root:root:root:root:root:root .direction-page .direction-hero .direction-hero-video[src*="b4e18298"] ~ .direction-hero-veil{background:linear-gradient(90deg,rgba(187,197,218,.92) 0%,rgba(187,197,218,.6) 45%,rgba(187,197,218,0) 80%)}
 @media (max-width:767px){:root:root:root:root:root:root:root:root .direction-page .direction-hero .direction-hero-video[src*="b4e18298"] ~ .direction-hero-veil{background:rgba(187,197,218,.7)}}
+
+/* inner pages: selfstudy white cards */
+:root:root:root:root:root:root:root:root .direction-page .selfstudy-section .selfstudy-grid .selfstudy-card.selfstudy-card:not(.zz1):not(.zz2){background:#fff;border:1px solid #6F060D;box-shadow:none;color:#2E120E}
+:root:root:root:root:root:root:root:root .direction-page .selfstudy-section .selfstudy-grid .selfstudy-card.selfstudy-card:not(.zz1):not(.zz2) :is(h2,h3,p,span,li,small,strong,a){color:#2E120E}
+:root:root:root:root:root:root:root:root .direction-page .selfstudy-section .selfstudy-grid .selfstudy-card.selfstudy-card:not(.zz1):not(.zz2) .button{background:#6F060D;color:#fff;border-color:#6F060D}
+:root:root:root:root:root:root:root:root .direction-page .selfstudy-section .selfstudy-grid .selfstudy-card.selfstudy-card:not(.zz1):not(.zz2) .button svg{color:currentColor}
+:root:root:root:root:root:root:root:root .direction-page .selfstudy-section .selfstudy-grid .selfstudy-card.selfstudy-card:not(.zz1):not(.zz2):last-child{background:#bbc5da;border:0;color:#2E120E}
+:root:root:root:root:root:root:root:root .direction-page .selfstudy-section .selfstudy-grid .selfstudy-card.selfstudy-card:not(.zz1):not(.zz2):last-child :is(h2,h3,p,span,li,small,strong,a){color:#2E120E}
+:root:root:root:root:root:root:root:root .direction-page .selfstudy-section .selfstudy-grid .selfstudy-card.selfstudy-card:not(.zz1):not(.zz2):last-child .button{background:#2E120E;color:#F7EDC4;border-color:#2E120E}
+:root:root:root:root:root:root:root:root .direction-page .selfstudy-section .selfstudy-grid .selfstudy-card.selfstudy-card:not(.zz1):not(.zz2):last-child .button svg{color:#F7EDC4}
