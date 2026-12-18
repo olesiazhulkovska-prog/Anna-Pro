@@ -540,3 +540,7 @@
 :root:root:root:root:root:root:root:root .direction-page .direction-hero:has(.direction-hero-video[src*="b4e18298"]) h1,:root:root:root:root:root:root:root:root .direction-page .direction-hero:has(.direction-hero-video[src*="b4e18298"]) .direction-quote{color:#2E120E}
 :root:root:root:root:root:root:root:root .direction-page .direction-hero:has(.direction-hero-video[src*="b4e18298"]) .direction-lead{color:#2E120E}
 :root:root:root:root:root:root:root:root .direction-page .direction-hero:has(.direction-hero-video[src*="b4e18298"]) .hero-facts li{background:#2E120E;border-color:#2E120E;color:#F7EDC4}
+
+/* inner pages: taller hero */
+:root:root:root:root:root:root:root:root .direction-page .direction-hero{min-height:clamp(540px,38vw,660px);display:flex;flex-direction:column;justify-content:center}
+@media (max-width:767px){:root:root:root:root:root:root:root:root .direction-page .direction-hero{min-height:0}}
