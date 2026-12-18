@@ -410,3 +410,50 @@
 82%{--bo:0}100%{--bx:63.64%;--by:93.79%;--bo:0}}
 :root:root:root:root:root:root:root:root .editorial-home .states-section::before{background-image:radial-gradient(circle at var(--ax) var(--ay),rgb(125 144 187 / var(--ao)) 0 8.399999999999999px,transparent 9.2px),radial-gradient(circle at var(--bx) var(--by),rgb(125 144 187 / var(--bo)) 0 8.399999999999999px,transparent 9.2px),radial-gradient(circle at 59.60% 8.15%,#bbc5da 0 8.399999999999999px,transparent 9.2px),radial-gradient(circle at 11.75% 53.99%,#bbc5da 0 8.399999999999999px,transparent 9.2px),radial-gradient(circle at 65.94% 93.79%,#bbc5da 0 5px,transparent 5.8px),radial-gradient(circle at 69.05% 93.79%,#bbc5da 0 5px,transparent 5.8px),radial-gradient(circle at 72.16% 93.79%,#bbc5da 0 5px,transparent 5.8px),radial-gradient(circle at 83.59% 93.79%,#bbc5da 0 11.7px,transparent 12.5px),url("data:image/svg+xml,%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20viewBox%3D'311%200%201609%201754'%20preserveAspectRatio%3D'none'%3E%3Cpath%20d%3D'M1270%20143%20C1000%20200%20700%20300%20520%20520%20S470%20800%20500%20947%20S430%201250%20480%201450%20S800%201600%201335%201645'%20fill%3D'none'%20stroke%3D'%23bbc5da'%20stroke-width%3D'2'%20stroke-dasharray%3D'18%2014'%20stroke-linecap%3D'round'%20vector-effect%3D'non-scaling-stroke'%2F%3E%3Cpath%20d%3D'M1472%201645%20H1650'%20stroke%3D'%23bbc5da'%20stroke-width%3D'2'%20vector-effect%3D'non-scaling-stroke'%2F%3E%3C%2Fsvg%3E") !important;background-size:100% 100% !important;background-repeat:no-repeat !important;animation:arcDotA 11s linear infinite,arcDotB 11s linear infinite !important}
 @media (prefers-reduced-motion:reduce){:root:root:root:root:root:root:root:root .editorial-home .states-section::before{animation:none !important}}
+
+/* inner pages: home styles (fonts, cards, spacing, alternating bands) */
+:root:root:root:root:root:root:root:root .direction-page{background:#fbf7e5;color:#2D120D}
+:root:root:root:root:root:root:root:root .direction-page .direction-hero{background:#F7EDC4}
+:root:root:root:root:root:root:root:root .direction-page .direction-hero::after{border-color:rgba(111,6,13,.25);box-shadow:0 0 0 56px rgba(111,6,13,.035),0 0 0 112px rgba(111,6,13,.025)}
+:root:root:root:root:root:root:root:root .direction-page .direction-hero h1{font:800 clamp(32px,5.4vw,68px)/1.05 Montserrat,sans-serif;letter-spacing:-.03em;text-transform:uppercase;color:#6F060D;max-width:900px}
+:root:root:root:root:root:root:root:root .direction-page .direction-quote{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:600;color:#6F060D;font-size:clamp(22px,2.2vw,30px);line-height:1.15;-webkit-text-stroke:.35px currentColor}
+:root:root:root:root:root:root:root:root .direction-page .hand-underline path{stroke:#6F060D}
+:root:root:root:root:root:root:root:root .direction-page .direction-lead{font:500 clamp(15px,1.25vw,18px)/1.55 Montserrat,sans-serif;color:#2D120D;max-width:640px}
+:root:root:root:root:root:root:root:root .direction-page .hero-facts li{background:#bbc5da;border:0;border-radius:100px;color:#2D120D;font:600 13px/1 Montserrat,sans-serif;padding:11px 18px}
+:root:root:root:root:root:root:root:root .direction-page > section:not(.request-section) .eyebrow{display:inline-flex;align-items:center;width:fit-content;min-height:36px;padding:0 18px;border-radius:100px;background:#6F060D;border:1px solid #5b000c;color:#fff;font:600 12px/1 Montserrat,sans-serif;letter-spacing:.02em;text-transform:uppercase;margin:0 0 20px}
+:root:root:root:root:root:root:root:root .direction-page .section-intro h2{font:800 clamp(28px,4.4vw,56px)/1.08 Montserrat,sans-serif;letter-spacing:-.03em;text-transform:uppercase;color:#2e120e}
+:root:root:root:root:root:root:root:root .direction-page .section-intro > p{font:500 clamp(15px,1.2vw,17px)/1.55 Montserrat,sans-serif;color:#2D120D;max-width:640px}
+:root:root:root:root:root:root:root:root .direction-page .fit-section{background:#bbc5da;padding:clamp(40px,5vw,72px) max(18px,min(var(--site-content-inset),4vw));gap:clamp(16px,2vw,24px)}
+:root:root:root:root:root:root:root:root .direction-page .fit-card{background:#fbf7e5;border:0;border-radius:20px;box-shadow:none;padding:clamp(24px,3vw,40px)}
+:root:root:root:root:root:root:root:root .direction-page .fit-card.fit-not{background:#6F060D;color:#F7EDC4}
+:root:root:root:root:root:root:root:root .direction-page .fit-card h2{font:700 clamp(20px,2vw,26px)/1.2 Montserrat,sans-serif;letter-spacing:-.01em;color:#2D120D}
+:root:root:root:root:root:root:root:root .direction-page .fit-card.fit-not h2{color:#fff}
+:root:root:root:root:root:root:root:root .direction-page .fit-card .icon-list li{font:500 15px/1.5 Montserrat,sans-serif}
+:root:root:root:root:root:root:root:root .direction-page .fit-card.fit-not .icon-list li,:root:root:root:root:root:root:root:root .direction-page .fit-card.fit-not .icon-list li svg{color:#F7EDC4}
+:root:root:root:root:root:root:root:root .direction-page .fit-card.fit-not .inline-link{color:#F7EDC4;text-decoration:underline}
+:root:root:root:root:root:root:root:root .direction-page .card-icon{background:#6F060D;color:#fff;border-radius:50%}
+:root:root:root:root:root:root:root:root .direction-page .fit-card.fit-not .card-icon{background:#F7EDC4;color:#6F060D}
+:root:root:root:root:root:root:root:root .direction-page :is(.product-card,.selfstudy-card){border:0;border-radius:20px;background:#EBDFD5;box-shadow:none;padding:clamp(22px,2.4vw,32px);color:#2D120D}
+:root:root:root:root:root:root:root:root .direction-page :is(.product-card,.selfstudy-card)::before{display:none}
+:root:root:root:root:root:root:root:root .direction-page .products-grid .product-card:nth-child(even):not(.product-highlight),:root:root:root:root:root:root:root:root .direction-page .selfstudy-grid .selfstudy-card:nth-child(even):not(.product-highlight){background:#bbc5da}
+:root:root:root:root:root:root:root:root .direction-page .product-card h2{font:700 clamp(22px,2vw,28px)/1.15 Montserrat,sans-serif;letter-spacing:-.01em;color:#2D120D}
+:root:root:root:root:root:root:root:root .direction-page .product-card :is(p,li,summary){font-family:Montserrat,sans-serif}
+:root:root:root:root:root:root:root:root .direction-page .button{border-radius:100px}
+:root:root:root:root:root:root:root:root .direction-page .product-card.product-highlight{background:#6F060D}
+:root:root:root:root:root:root:root:root .direction-page .product-card.product-highlight :is(h2,h3,p,li,strong,span,summary,svg){color:#F7EDC4}
+:root:root:root:root:root:root:root:root .direction-page .product-card.product-highlight .button-primary{background:#F7EDC4;color:#6F060D}
+:root:root:root:root:root:root:root:root .direction-page .products-section:not(.selfstudy-section){background:#2D120D;padding:clamp(48px,6vw,88px) max(18px,min(var(--site-content-inset),4vw))}
+:root:root:root:root:root:root:root:root .direction-page .products-section:not(.selfstudy-section) .section-outcome{color:#F7EDC4}
+:root:root:root:root:root:root:root:root .direction-page .products-section:not(.selfstudy-section) .section-outcome strong{color:#fff}
+:root:root:root:root:root:root:root:root .direction-page .steps-section{background:#fbf7e5}
+:root:root:root:root:root:root:root:root .direction-page .steps-list{display:grid;gap:14px}
+:root:root:root:root:root:root:root:root .direction-page .steps-list > li{border:0;border-radius:18px;background:#EBDFD5;padding:clamp(18px,2vw,26px);gap:20px;align-items:center}
+:root:root:root:root:root:root:root:root .direction-page .steps-list > li:nth-child(even){background:#bbc5da}
+:root:root:root:root:root:root:root:root .direction-page .step-badge{flex:0 0 auto;display:grid;place-items:center;width:48px;height:48px;border:0;border-radius:50%;background:#6F060D;color:#fff;font:600 15px/1 Montserrat,sans-serif}
+:root:root:root:root:root:root:root:root .direction-page .steps-list h3{font:700 clamp(17px,1.5vw,20px)/1.25 Montserrat,sans-serif;color:#2D120D}
+:root:root:root:root:root:root:root:root .direction-page .steps-list p{font:500 15px/1.5 Montserrat,sans-serif;color:#2D120D}
+:root:root:root:root:root:root:root:root .direction-page .bridge-row{background:#bbc5da;padding:clamp(28px,3.5vw,44px) max(18px,min(var(--site-content-inset),4vw));text-align:center}
+:root:root:root:root:root:root:root:root .direction-page .bridge-row p{font:600 clamp(16px,1.4vw,20px)/1.4 Montserrat,sans-serif;color:#2D120D;margin:0}
+:root:root:root:root:root:root:root:root .direction-page .bridge-row .inline-link{color:#6F060D;text-decoration:underline;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+:root:root:root:root:root:root:root:root .simple-page h1{font:800 clamp(30px,4.6vw,56px)/1.08 Montserrat,sans-serif;letter-spacing:-.03em;text-transform:uppercase;color:#6F060D}
+:root:root:root:root:root:root:root:root .simple-page :is(p,li){font:500 15px/1.6 Montserrat,sans-serif;color:#2D120D}
