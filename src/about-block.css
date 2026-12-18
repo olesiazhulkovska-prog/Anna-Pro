@@ -457,3 +457,12 @@
 :root:root:root:root:root:root:root:root .direction-page .bridge-row .inline-link{color:#6F060D;text-decoration:underline;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
 :root:root:root:root:root:root:root:root .simple-page h1{font:800 clamp(30px,4.6vw,56px)/1.08 Montserrat,sans-serif;letter-spacing:-.03em;text-transform:uppercase;color:#6F060D}
 :root:root:root:root:root:root:root:root .simple-page :is(p,li){font:500 15px/1.6 Montserrat,sans-serif;color:#2D120D}
+
+/* inner pages: hero video background */
+:root:root:root:root:root:root:root:root .direction-page .direction-hero{position:relative;overflow:hidden;isolation:isolate}
+:root:root:root:root:root:root:root:root .direction-page .direction-hero::after{display:none}
+:root:root:root:root:root:root:root:root .direction-page .direction-hero .direction-hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;pointer-events:none}
+:root:root:root:root:root:root:root:root .direction-page .direction-hero .direction-hero-veil{position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(247,237,196,.9) 0%,rgba(247,237,196,.72) 45%,rgba(247,237,196,.25) 100%)}
+:root:root:root:root:root:root:root:root .direction-page .direction-hero .direction-hero-inner{position:relative;z-index:2}
+@media (max-width:767px){:root:root:root:root:root:root:root:root .direction-page .direction-hero .direction-hero-veil{background:rgba(247,237,196,.82)}}
+@media (prefers-reduced-motion:reduce){:root:root:root:root:root:root:root:root .direction-page .direction-hero .direction-hero-video{display:none}}
