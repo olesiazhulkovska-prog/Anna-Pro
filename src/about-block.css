@@ -466,3 +466,16 @@
 :root:root:root:root:root:root:root:root .direction-page .direction-hero .direction-hero-inner{position:relative;z-index:2}
 @media (max-width:767px){:root:root:root:root:root:root:root:root .direction-page .direction-hero .direction-hero-veil{background:rgba(247,237,196,.82)}}
 @media (prefers-reduced-motion:reduce){:root:root:root:root:root:root:root:root .direction-page .direction-hero .direction-hero-video{display:none}}
+
+/* inner pages: unified palette (cream, powder, burgundy) */
+:root:root:root:root:root:root:root:root .direction-page .direction-hero-veil{background:linear-gradient(90deg,rgba(251,247,229,.94) 0%,rgba(251,247,229,.82) 50%,rgba(251,247,229,.7) 100%)}
+:root:root:root:root:root:root:root:root .direction-page .direction-hero-video{filter:saturate(.55)}
+:root:root:root:root:root:root:root:root .direction-page .hero-facts li{background:transparent;border:1px solid #6F060D;color:#6F060D}
+:root:root:root:root:root:root:root:root .direction-page .fit-section{background:#fbf7e5}
+:root:root:root:root:root:root:root:root .direction-page .fit-card,:root:root:root:root:root:root:root:root .direction-page .fit-card.fit-not{background:#EBDFD5;color:#2D120D}
+:root:root:root:root:root:root:root:root .direction-page .fit-card.fit-not h2{color:#2D120D}
+:root:root:root:root:root:root:root:root .direction-page .fit-card.fit-not .icon-list li,:root:root:root:root:root:root:root:root .direction-page .fit-card.fit-not .icon-list li svg{color:#2D120D}
+:root:root:root:root:root:root:root:root .direction-page .fit-card.fit-not .inline-link{color:#6F060D}
+:root:root:root:root:root:root:root:root .direction-page .fit-card.fit-not .card-icon{background:#6F060D;color:#fff}
+:root:root:root:root:root:root:root:root .direction-page .products-grid .product-card:nth-child(even):not(.product-highlight),:root:root:root:root:root:root:root:root .direction-page .selfstudy-grid .selfstudy-card:nth-child(even):not(.product-highlight),:root:root:root:root:root:root:root:root .direction-page .steps-list > li:nth-child(even){background:#EBDFD5}
+:root:root:root:root:root:root:root:root .direction-page .bridge-row{background:#EBDFD5}
