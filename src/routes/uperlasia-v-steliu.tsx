@@ -15,6 +15,7 @@ export const Route = createFileRoute("/uperlasia-v-steliu")({
   component: () => (
     <DirectionPage
       tone="explore"
+      heroVideo="https://res.cloudinary.com/dset5uqua/video/upload/v1797625283/gemini_generated_video_702309b5_otrvz2.mp4"
       number="04"
       label="Для лідерок і топменеджерок"
       title="Уперлася в стелю"
