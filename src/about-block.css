@@ -548,3 +548,7 @@
 /* inner pages: native video colors */
 :root:root:root:root:root:root:root:root .direction-page .direction-hero:not(.zz1) .direction-hero-video:not(.zz2){filter:none !important}
 :root:root:root:root:root:root:root:root .direction-page .direction-hero:not(.zz1) .direction-hero-veil:not(.zz2){display:none !important}
+
+/* inner pages: hero left aligned */
+:root:root:root:root:root:root:root:root .direction-page .direction-hero:not(.zz1) .direction-hero-inner:not(.zz2){margin-left:0 !important;margin-right:auto !important;max-width:850px;text-align:left !important}
+:root:root:root:root:root:root:root:root .direction-page .direction-hero:not(.zz1) .hero-facts:not(.zz2){justify-content:flex-start !important}
