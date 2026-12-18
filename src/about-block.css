@@ -482,3 +482,7 @@
 
 /* inner pages: no hand underline */
 :root:root:root:root:root:root:root:root .direction-page .hand-underline{display:none}
+
+/* inner pages: hero video shifted right */
+:root:root:root:root:root:root:root:root .direction-page .direction-hero .direction-hero-video{transform:translateX(14%)}
+@media (max-width:767px){:root:root:root:root:root:root:root:root .direction-page .direction-hero .direction-hero-video{transform:none}}
