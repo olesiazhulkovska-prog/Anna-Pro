@@ -22,6 +22,7 @@ export type DirectionPageProps = {
   afterSteps?: ReactNode;
   extra?: ReactNode;
   formInterest: string;
+  heroVideo?: string;
 };
 
 export function DirectionPage({
@@ -41,13 +42,14 @@ export function DirectionPage({
   afterSteps,
   extra,
   formInterest,
+  heroVideo,
 }: DirectionPageProps) {
   return (
     <main id="main-content" className={`direction-page tone-${tone}`}>
       <section className="direction-hero">
         <video
           className="direction-hero-video"
-          src="https://res.cloudinary.com/dset5uqua/video/upload/v1797622233/gemini_generated_video_c0eda51f_wjybcr.mp4"
+          src={heroVideo ?? "https://res.cloudinary.com/dset5uqua/video/upload/v1797622233/gemini_generated_video_c0eda51f_wjybcr.mp4"}
           autoPlay
           muted
           loop
