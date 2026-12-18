@@ -500,3 +500,13 @@
 :root:root:root:root:root:root:root:root .direction-page .fit-card.fit-not h2,:root:root:root:root:root:root:root:root .direction-page .fit-card.fit-not .icon-list li,:root:root:root:root:root:root:root:root .direction-page .fit-card.fit-not .icon-list li svg{color:#2E120E}
 :root:root:root:root:root:root:root:root .direction-page .fit-card.fit-not .card-icon{background:#2E120E;color:#F7EDC4}
 :root:root:root:root:root:root:root:root .direction-page .fit-card.fit-not .inline-link{color:#2E120E;text-decoration:underline}
+
+/* inner pages: fit cards swapped */
+:root:root:root:root:root:root:root:root .direction-page .fit-card{background:#bbc5da;color:#2E120E}
+:root:root:root:root:root:root:root:root .direction-page .fit-card h2,:root:root:root:root:root:root:root:root .direction-page .fit-card .icon-list li,:root:root:root:root:root:root:root:root .direction-page .fit-card .icon-list li svg{color:#2E120E}
+:root:root:root:root:root:root:root:root .direction-page .fit-card .card-icon{background:#2E120E;color:#F7EDC4}
+:root:root:root:root:root:root:root:root .direction-page .fit-card .inline-link{color:#2E120E;text-decoration:underline}
+:root:root:root:root:root:root:root:root .direction-page .fit-card.fit-not{background:#EBDED5;color:#6F060D}
+:root:root:root:root:root:root:root:root .direction-page .fit-card.fit-not h2,:root:root:root:root:root:root:root:root .direction-page .fit-card.fit-not .icon-list li,:root:root:root:root:root:root:root:root .direction-page .fit-card.fit-not .icon-list li svg{color:#6F060D}
+:root:root:root:root:root:root:root:root .direction-page .fit-card.fit-not .card-icon{background:#6F060D;color:#fff}
+:root:root:root:root:root:root:root:root .direction-page .fit-card.fit-not .inline-link{color:#6F060D;text-decoration:underline}
