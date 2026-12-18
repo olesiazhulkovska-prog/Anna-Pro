@@ -32,24 +32,51 @@ export function OffersBlock({
   return (
     <section className="offers-block" id="programs">
       <div className="offers-inner">
-        <span className="offers-eyebrow">{eyebrow}</span>
-        <h2 className="offers-title">{heading}</h2>
-        <p className="offers-sub">{subtitle}</p>
-        <svg className="offers-arc" viewBox="0 0 520 230" fill="none" aria-hidden="true">
-          <path
-            d="M14 226 C 110 96, 290 22, 502 20"
-            stroke="currentColor"
-            strokeWidth="2"
-            strokeDasharray="9 9"
-            strokeLinecap="round"
-          />
-          <circle cx="506" cy="20" r="8" fill="currentColor" />
-        </svg>
+        <div className="offers-head">
+          <span className="offers-eyebrow">{eyebrow}</span>
+          <h2 className="offers-title">{heading}</h2>
+          <p className="offers-sub">{subtitle}</p>
+          <svg
+            className="offers-arc"
+            viewBox="0 0 100 100"
+            preserveAspectRatio="none"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M0 100 C 14 58, 50 8, 100 0"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeDasharray="9 9"
+              strokeLinecap="round"
+              vectorEffect="non-scaling-stroke"
+            />
+          </svg>
+          <span className="offers-arc-dot" aria-hidden="true" />
+        </div>
         <div className="offers-grid">
           {cards
             .filter((c) => !c.product.hidden)
             .map((c) => {
               const p = c.product;
+              const priceEl = (
+                <p className="offer-price">
+                  {c.priceLead ? (
+                    <>
+                      <Clock size={22} aria-hidden="true" />
+                      <span className="offer-price-lead">{c.priceLead}</span>
+                      <span className="offer-slash">/</span>
+                    </>
+                  ) : null}
+                  <strong>{c.price}</strong>
+                  {c.priceNote ? (
+                    <>
+                      <span className="offer-slash">/</span>
+                      <span className="offer-price-note">{c.priceNote}</span>
+                    </>
+                  ) : null}
+                </p>
+              );
               return (
                 <article key={c.title} className={"offer-card offer-" + c.tone}>
                   <img
@@ -73,24 +100,10 @@ export function OffersBlock({
                         ))}
                       </ul>
                     ) : null}
+                    {c.priceLead ? priceEl : null}
                   </div>
                   <div className="offer-foot">
-                    <p className="offer-price">
-                      {c.priceLead ? (
-                        <>
-                          <Clock size={22} aria-hidden="true" />
-                          <span className="offer-price-lead">{c.priceLead}</span>
-                          <span className="offer-slash">/</span>
-                        </>
-                      ) : null}
-                      <strong>{c.price}</strong>
-                      {c.priceNote ? (
-                        <>
-                          <span className="offer-slash">/</span>
-                          <span className="offer-price-note">{c.priceNote}</span>
-                        </>
-                      ) : null}
-                    </p>
+                    {c.priceLead ? null : priceEl}
                     {p.unavailable ? (
                       <span className="button button-primary" aria-disabled="true">
                         {c.cta ?? p.action}
