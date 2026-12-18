@@ -552,3 +552,6 @@
 /* inner pages: hero left aligned */
 :root:root:root:root:root:root:root:root .direction-page .direction-hero:not(.zz1) .direction-hero-inner:not(.zz2){margin-left:0 !important;margin-right:auto !important;max-width:850px;text-align:left !important}
 :root:root:root:root:root:root:root:root .direction-page .direction-hero:not(.zz1) .hero-facts:not(.zz2){justify-content:flex-start !important}
+
+/* inner pages: blue tint on doors video */
+:root:root:root:root:root:root:root:root .direction-page .direction-hero:has(.direction-hero-video[src*="b4e18298"]):not(.zz1) .direction-hero-veil:not(.zz2){display:block !important;background:rgba(187,197,218,.55) !important}
