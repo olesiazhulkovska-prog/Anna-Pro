@@ -661,3 +661,8 @@
 :root:root:root:root:root:root:root:root .direction-page .steps-section .steps-list .step-badge:not(.zz1){width:50px;height:50px;font-size:20px}
 }
 @media (hover:none){:root:root:root:root:root:root:root:root .direction-page .steps-section .steps-list > li:hover:not(.zz1){transform:none;box-shadow:none !important}}
+
+/* inner pages: steps rows tweak 2 */
+:root:root:root:root:root:root:root:root .direction-page .steps-section h2:not(.zz1):not(.zz2){padding-bottom:0 !important;background:none !important}
+:root:root:root:root:root:root:root:root .direction-page .steps-section .steps-list > li:not(.zz1):not(.zz2){min-height:clamp(120px,10vw,150px)}
+:root:root:root:root:root:root:root:root .direction-page .steps-section .steps-list .step-art:not(.zz1){width:clamp(150px,17vw,250px)}
