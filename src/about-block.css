@@ -486,3 +486,7 @@
 /* inner pages: hero video shifted right */
 :root:root:root:root:root:root:root:root .direction-page .direction-hero .direction-hero-video{transform:translateX(14%)}
 @media (max-width:767px){:root:root:root:root:root:root:root:root .direction-page .direction-hero .direction-hero-video{transform:none}}
+
+/* inner pages: hero video no seam */
+:root:root:root:root:root:root:root:root .direction-page .direction-hero .direction-hero-video{transform:none;left:0;width:128%;max-width:none;object-position:left center}
+@media (max-width:767px){:root:root:root:root:root:root:root:root .direction-page .direction-hero .direction-hero-video{width:100%;object-position:center}}
