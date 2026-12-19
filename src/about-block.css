@@ -666,3 +666,12 @@
 :root:root:root:root:root:root:root:root .direction-page .steps-section h2:not(.zz1):not(.zz2){padding-bottom:0 !important;background:none !important}
 :root:root:root:root:root:root:root:root .direction-page .steps-section .steps-list > li:not(.zz1):not(.zz2){min-height:clamp(120px,10vw,150px)}
 :root:root:root:root:root:root:root:root .direction-page .steps-section .steps-list .step-art:not(.zz1){width:clamp(150px,17vw,250px)}
+
+/* inner pages: mobile hero stacked */
+@media (max-width:760px){
+:root:root:root:root:root:root:root:root .direction-page .direction-hero:not(.zz1):not(.zz3):not(.zz4):not(.zz5){display:flex !important;flex-direction:column !important;min-height:0 !important;height:auto !important;background:#FBF7E5 !important;overflow:hidden}
+:root:root:root:root:root:root:root:root .direction-page .direction-hero:not(.zz1):not(.zz3):not(.zz4):not(.zz5) .direction-hero-video:not(.zz2){position:relative !important;inset:auto !important;left:auto !important;top:auto !important;width:100% !important;max-width:none !important;height:min(64vw,300px) !important;min-height:0 !important;object-fit:cover !important;object-position:center !important;transform:none !important;order:0 !important}
+:root:root:root:root:root:root:root:root .direction-page .direction-hero:not(.zz1):not(.zz3):not(.zz4):not(.zz5) .direction-hero-veil:not(.zz2):not(.zz6):not(.zz7):not(.zz8){display:none !important}
+:root:root:root:root:root:root:root:root .direction-page .direction-hero:not(.zz1):not(.zz3):not(.zz4):not(.zz5) .direction-hero-inner:not(.zz2){order:1 !important;position:relative !important;padding:26px 20px 34px !important;margin:0 !important;max-width:none !important;width:100% !important;background:#FBF7E5 !important}
+:root:root:root:root:root:root:root:root .direction-page .direction-hero .direction-hero-inner h1:not(.zz2){color:#6F060D !important}
+}
