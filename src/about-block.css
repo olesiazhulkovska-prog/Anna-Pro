@@ -675,3 +675,7 @@
 :root:root:root:root:root:root:root:root .direction-page .direction-hero:not(.zz1):not(.zz3):not(.zz4):not(.zz5) .direction-hero-inner:not(.zz2){order:1 !important;position:relative !important;padding:26px 20px 34px !important;margin:0 !important;max-width:none !important;width:100% !important;background:#FBF7E5 !important}
 :root:root:root:root:root:root:root:root .direction-page .direction-hero .direction-hero-inner h1:not(.zz2){color:#6F060D !important}
 }
+
+/* inner pages: hide step illustrations */
+:root:root:root:root:root:root:root:root .direction-page .steps-section .steps-list .step-art:not(.zz1):not(.zz2){display:none !important}
+:root:root:root:root:root:root:root:root .direction-page .steps-section .steps-list > li:not(.zz1):not(.zz2):not(.zz3){grid-template-columns:auto 1fr !important;min-height:0 !important;padding-top:22px !important;padding-bottom:22px !important}
