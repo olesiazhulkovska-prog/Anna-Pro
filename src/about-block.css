@@ -724,3 +724,10 @@
 /* inner pages: bridge row yellow plain */
 :root:root:root:root:root:root:root:root .direction-page .bridge-row:not(.zz1):not(.zz2){background:#FCF5E0 !important;border:0 !important;border-top:0 !important;border-bottom:0 !important;box-shadow:none !important;background-image:none !important}
 :root:root:root:root:root:root:root:root .direction-page .bridge-row:not(.zz1):not(.zz2)::before,:root:root:root:root:root:root:root:root .direction-page .bridge-row:not(.zz1):not(.zz2)::after{display:none !important}
+
+/* offers: extra fields + header menu closed */
+:root:root:root:root:root:root .site-header .nav-dropdown.is-closed .dropdown-panel{opacity:0 !important;visibility:hidden !important;pointer-events:none !important}
+:root:root:root:root:root:root .offers-block .offer-body{margin:10px 0 0 !important;font-size:15px;line-height:1.5;opacity:.85}
+:root:root:root:root:root:root .offers-block .offer-meta{margin:0 0 6px !important;font-size:14px;font-weight:700}
+:root:root:root:root:root:root .offers-block .offer-note{margin:10px 0 0 !important;font-size:14px;line-height:1.45;opacity:.75}
+:root:root:root:root:root:root .offers-block .offers-grid:has(> .offer-card:only-child){grid-template-columns:1fr !important}
