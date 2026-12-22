@@ -701,3 +701,22 @@
 :root:root:root:root:root:root .site-header .dropdown-mega .dropdown-aside{display:flex;flex-direction:column;gap:12px;align-items:flex-start;padding:0 !important;margin:0 !important;border:0 !important}
 :root:root:root:root:root:root .site-header .dropdown-mega .dropdown-aside img{width:100%;height:auto;aspect-ratio:4/4.4;object-fit:cover;border-radius:22px}
 :root:root:root:root:root:root .site-header .dropdown-mega .dropdown-aside p{margin:0 !important;color:#2D120D !important;font-size:18px !important;font-weight:700;line-height:1.25}
+
+/* site: menu button+mobile menu+hero gap */
+:root:root:root:root:root:root .site-header .dropdown-mega .dropdown-aside .button,:root:root:root:root:root:root .site-header .mobile-nav .button,:root:root:root:root:root:root .site-header .nav-cta{display:inline-flex !important;align-items:center;justify-content:center;background:#6F060D !important;color:#F7EDC4 !important;border:0 !important;border-radius:999px !important;padding:13px 26px !important;font-weight:700 !important;text-decoration:none;box-shadow:none !important;opacity:1 !important;visibility:visible !important}
+:root:root:root:root:root:root .site-header .dropdown-mega .dropdown-aside .button:hover,:root:root:root:root:root:root .site-header .mobile-nav .button:hover,:root:root:root:root:root:root .site-header .nav-cta:hover{background:#2D120D !important;color:#F7EDC4 !important}
+:root:root:root:root:root:root .site-header .mobile-nav{background:#FBF7E5 !important;padding:6px 20px 28px !important;max-height:calc(100dvh - 78px);overflow-y:auto}
+:root:root:root:root:root:root .site-header .mobile-nav > a:not(.button),:root:root:root:root:root:root .site-header .mobile-nav-section > summary{font-size:18px !important;font-weight:700 !important;color:#2D120D !important;padding:14px 0 !important}
+:root:root:root:root:root:root .site-header .mobile-nav-group{display:flex !important;flex-direction:column;gap:2px;margin:6px 0 10px !important;padding:14px !important;border-radius:20px;background:#EDDFD7}
+:root:root:root:root:root:root .site-header .mobile-nav-group:nth-of-type(1){background:#DCE1EC}
+:root:root:root:root:root:root .site-header .mobile-nav-group .dropdown-group-label{align-self:flex-start;margin:0 0 6px !important;padding:6px 12px;border-radius:999px;background:#6F060D;color:#F7EDC4 !important;font-size:11px !important;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+:root:root:root:root:root:root .site-header .mobile-nav-group a{display:block;padding:11px 12px !important;border-radius:12px;font-size:16px !important;font-weight:600 !important;color:#2D120D !important;text-decoration:none}
+:root:root:root:root:root:root .site-header .mobile-nav-group a:hover{background:rgba(255,255,255,.7)}
+:root:root:root:root:root:root .site-header .mobile-nav-section > a{display:block;margin:0 0 10px;padding:14px 18px !important;border-radius:20px;background:#FCF5E0;border:1.5px solid rgba(111,6,13,.22);font-size:16px !important;font-weight:700 !important;color:#2D120D !important}
+:root:root:root:root:root:root .site-header .mobile-nav > .button{margin-top:14px}
+:root:root:root:root:root:root .direction-hero + .fit-section:not(.zz1){padding-top:36px !important}
+@media (max-width:760px){
+:root:root:root:root:root:root .direction-hero:not(.zz1){padding-bottom:0 !important}
+:root:root:root:root:root:root .direction-hero + .fit-section:not(.zz1){padding-top:20px !important}
+:root:root:root:root:root:root .direction-hero .direction-hero-inner:not(.zz1){padding-bottom:22px !important}
+}
