@@ -720,3 +720,7 @@
 :root:root:root:root:root:root .direction-hero + .fit-section:not(.zz1){padding-top:20px !important}
 :root:root:root:root:root:root .direction-hero .direction-hero-inner:not(.zz1){padding-bottom:22px !important}
 }
+
+/* inner pages: bridge row yellow plain */
+:root:root:root:root:root:root:root:root .direction-page .bridge-row:not(.zz1):not(.zz2){background:#FCF5E0 !important;border:0 !important;border-top:0 !important;border-bottom:0 !important;box-shadow:none !important;background-image:none !important}
+:root:root:root:root:root:root:root:root .direction-page .bridge-row:not(.zz1):not(.zz2)::before,:root:root:root:root:root:root:root:root .direction-page .bridge-row:not(.zz1):not(.zz2)::after{display:none !important}
