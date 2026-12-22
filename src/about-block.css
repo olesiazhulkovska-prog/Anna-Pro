@@ -776,3 +776,6 @@
 :root:root:root:root:root:root:root:root .direction-page .personal-story h2:not(.zz1){font-family:"Cormorant Garamond",Georgia,serif !important;font-style:italic !important;font-weight:500 !important;font-size:clamp(36px,4.6vw,64px) !important;line-height:1.02 !important;color:#6F060D !important;margin:0 0 16px !important}
 :root:root:root:root:root:root:root:root .direction-page .personal-story p{font-size:clamp(16px,1.4vw,20px) !important;line-height:1.5 !important;color:#2D120D !important}
 :root:root:root:root:root:root:root:root .direction-page .personal-story img{border-radius:28px !important;box-shadow:0 20px 36px rgba(45,18,13,.22);transform:rotate(1.5deg)}
+
+/* diagnostic eyebrow contrast */
+:root:root:root:root:root:root:root:root .direction-page .diagnostic-section > p.eyebrow:not(.zz1):not(.zz2){color:#2D120D !important}
