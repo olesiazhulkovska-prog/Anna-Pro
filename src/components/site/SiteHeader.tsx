@@ -34,8 +34,8 @@ export function SiteHeader() {
           <img src={logoUrl} alt="Анна Саєнко" />
         </Link>
         <nav className="desktop-nav" aria-label="Головна навігація">
-          <div className={"nav-dropdown" + (menuOff ? " is-closed" : "")} onMouseLeave={() => setMenuOff(false)}>
-            <button type="button">
+          <div className={"nav-dropdown" + (menuOff ? " is-closed" : "")}>
+            <button type="button" onMouseEnter={() => setMenuOff(false)} onFocus={() => setMenuOff(false)}>
               Що з тобою зараз? <ChevronDown size={14} aria-hidden="true" />
             </button>
             <div
