@@ -3,7 +3,7 @@ import { Link } from "@tanstack/react-router";
 import { ArrowRight, Check, Compass, Footprints, X } from "lucide-react";
 import type { Product, Step } from "@/lib/site-data";
 import { ProductCard } from "./ProductCard";
-import { OffersBlock, type OffersBlockProps } from "./OffersBlock";
+import { OffersBlock, type OffersBlockProps, type OfferCard } from "./OffersBlock";
 import { Eyebrow, NotFitText, RequestSection, StepsList, type NotFitItem } from "./blocks";
 
 export type DirectionPageProps = {
@@ -47,6 +47,40 @@ export function DirectionPage({
   heroVideo,
   offers,
 }: DirectionPageProps) {
+  const autoOffers: OffersBlockProps | undefined =
+    offers ??
+    (products.length > 0 && products.length <= 3
+      ? {
+          eyebrow: "Формати співпраці",
+          heading: "Обери формат підтримки, який підходить тобі зараз",
+          subtitle: "",
+          cards: products.map((p, i) => {
+            const terms = p.terms ?? [];
+            let pi = terms.length - 1;
+            terms.forEach((x, k) => {
+              if (x.includes("$")) pi = k;
+            });
+            const rest = terms.slice(0, Math.max(pi, 0));
+            const lead = p.promise ?? p.subtitle ?? p.description;
+            const card: OfferCard = {
+              product: p,
+              tone: i === 0 ? "cream" : "blue",
+              badge: p.status ?? "",
+              title: p.title,
+              lead,
+              body: lead !== p.description ? p.description : undefined,
+              bullets: p.outcomes,
+              price: terms[pi] ?? "",
+              note: p.termsNote ?? p.afterOutcomes,
+              image: i === 0 ? "/route-flag.webp" : "/magnifier.webp",
+              cta: p.action,
+            };
+            if (rest.length === 1 && !p.promise) card.priceLead = rest[0];
+            else if (rest.length) card.meta = rest.join(" · ");
+            return card;
+          }),
+        }
+      : undefined);
   return (
     <main id="main-content" className={`direction-page tone-${tone}`}>
       <section className="direction-hero">
@@ -121,8 +155,8 @@ export function DirectionPage({
 
       {afterFit}
 
-      {offers ? (
-        <OffersBlock {...offers} outcome={outcome} />
+      {autoOffers ? (
+        <OffersBlock {...autoOffers} outcome={outcome} />
       ) : (
         <section className="products-section" id="programs">
         <div className="products-grid">
