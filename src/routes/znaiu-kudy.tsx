@@ -13,6 +13,7 @@ export const Route = createFileRoute("/znaiu-kudy")({
   component: () => (
     <DirectionPage
       tone="explore"
+      heroVideo="https://res.cloudinary.com/dset5uqua/video/upload/v1797624073/gemini_generated_video_ecb34fd8_ldg6ng.mp4"
       number="03"
       label="Нова роль, професія чи сфера"
       title="Знаю куди, не знаю як"

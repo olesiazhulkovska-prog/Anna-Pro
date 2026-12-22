@@ -3,6 +3,7 @@ import { Link } from "@tanstack/react-router";
 import { ArrowRight, Check, Compass, Footprints, X } from "lucide-react";
 import type { Product, Step } from "@/lib/site-data";
 import { ProductCard } from "./ProductCard";
+import { OffersBlock, type OffersBlockProps, type OfferCard } from "./OffersBlock";
 import { Eyebrow, NotFitText, RequestSection, StepsList, type NotFitItem } from "./blocks";
 
 export type DirectionPageProps = {
@@ -22,6 +23,8 @@ export type DirectionPageProps = {
   afterSteps?: ReactNode;
   extra?: ReactNode;
   formInterest: string;
+  heroVideo?: string;
+  offers?: OffersBlockProps;
 };
 
 export function DirectionPage({
@@ -41,13 +44,60 @@ export function DirectionPage({
   afterSteps,
   extra,
   formInterest,
+  heroVideo,
+  offers,
 }: DirectionPageProps) {
+  const autoOffers: OffersBlockProps | undefined =
+    offers ??
+    (products.length > 0 && products.length <= 3
+      ? {
+          eyebrow: "Формати співпраці",
+          heading: "Обери формат підтримки, який підходить тобі зараз",
+          subtitle: "",
+          cards: products.map((p, i) => {
+            const terms = p.terms ?? [];
+            let pi = terms.length - 1;
+            terms.forEach((x, k) => {
+              if (x.includes("$")) pi = k;
+            });
+            const rest = terms.slice(0, Math.max(pi, 0));
+            const lead = p.promise ?? p.subtitle ?? p.description;
+            const card: OfferCard = {
+              product: p,
+              tone: i === 0 ? "cream" : "blue",
+              badge: p.status ?? "",
+              title: p.title,
+              lead,
+              body: lead !== p.description ? p.description : undefined,
+              bullets: p.outcomes,
+              price: terms[pi] ?? "",
+              note: p.termsNote ?? p.afterOutcomes,
+              image: i === 0 ? "/route-flag.webp" : "/magnifier.webp",
+              cta: p.action,
+            };
+            if (rest.length === 1 && !p.promise) card.priceLead = rest[0];
+            else if (rest.length) card.meta = rest.join(" · ");
+            return card;
+          }),
+        }
+      : undefined);
   return (
     <main id="main-content" className={`direction-page tone-${tone}`}>
       <section className="direction-hero">
+        <video
+          className="direction-hero-video"
+          src={heroVideo ?? "https://res.cloudinary.com/dset5uqua/video/upload/v1797622233/gemini_generated_video_c0eda51f_wjybcr.mp4"}
+          autoPlay
+          muted
+          loop
+          playsInline
+          preload="auto"
+          aria-hidden="true"
+        />
+        <span className="direction-hero-veil" aria-hidden="true" />
         <div className="direction-hero-inner">
           <Eyebrow>{label ?? `Стан ${number}`}</Eyebrow>
-          <h1>{title}</h1>
+          <h1 style={{ whiteSpace: "pre-line" }}>{title.replace(/, /g, ",\n")}</h1>
           {quote ? <p className="direction-quote">{quote}</p> : null}
           <svg className="hand-underline" viewBox="0 0 220 14" aria-hidden="true">
             <path d="M2 9 C 40 2, 80 13, 120 6 S 190 3, 218 8" />
@@ -105,7 +155,10 @@ export function DirectionPage({
 
       {afterFit}
 
-      <section className="products-section" id="programs">
+      {autoOffers ? (
+        <OffersBlock {...autoOffers} outcome={outcome} />
+      ) : (
+        <section className="products-section" id="programs">
         <div className="products-grid">
           {products.map((p) => (
             <ProductCard product={p} key={p.title} />
@@ -117,6 +170,7 @@ export function DirectionPage({
           </p>
         ) : null}
       </section>
+      )}
 
       {steps ? (
         <section className="steps-section">

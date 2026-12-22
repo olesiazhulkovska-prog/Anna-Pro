@@ -40,6 +40,42 @@ export const Route = createFileRoute("/shukaiu-robotu")({
       ]}
       afterFit={<SelfStudySection />}
       products={[products.market, { ...products.consultation, interest: "Шукаю роботу" }]}
+      offers={{
+        eyebrow: "Формати співпраці",
+        heading: "Від пошуку до нового професійного етапу",
+        subtitle: "Обери формат підтримки, який підходить тобі зараз",
+        cards: [
+          {
+            product: products.market,
+            tone: "cream",
+            badge: "Комплексна програма",
+            title: "Вихід на ринок",
+            lead: "Розбір досвіду, резюме й LinkedIn під ціль — і план пошуку під те, як ринок працює зараз",
+            bullets: [
+              "3 індивідуальні зустрічі",
+              "Резюме та LinkedIn під твою ціль",
+              "Стратегія пошуку і нетворкінгу",
+              "Підтримка між зустрічами",
+              "Бонус: мої записані курси з резюме та LinkedIn",
+            ],
+            price: "$390",
+            priceNote: "4 зустрічі — $500",
+            image: "/route-flag.webp",
+            cta: "Обрати цей формат",
+          },
+          {
+            product: { ...products.consultation, interest: "Шукаю роботу" },
+            tone: "blue",
+            badge: "Точкова підтримка",
+            title: "Разова консультація",
+            lead: "Одне конкретне питання: резюме, пропозиція, співбесіда",
+            priceLead: "60 хвилин",
+            price: "$150",
+            image: "/magnifier.webp",
+            cta: "Записатися",
+          },
+        ],
+      }}
       outcome="Нове позиціонування, резюме й LinkedIn під твою ціль і план пошуку на 4–6 тижнів"
       steps={[
         { title: "Розбір досвіду", text: "Що ти насправді робила і з якими результатами" },

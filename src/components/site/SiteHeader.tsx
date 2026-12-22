@@ -4,8 +4,15 @@ import { ChevronDown, Menu, X } from "lucide-react";
 import { exploreState, SET_INTEREST_EVENT, siteLabels, stateGroups } from "@/lib/site-data";
 import { logoUrl, portraitUrl } from "@/lib/site-images";
 
+let menuClosedFlag = false;
+
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
+  const [menuOff, setMenuOffState] = useState(menuClosedFlag);
+  const setMenuOff = (value: boolean) => {
+    menuClosedFlag = value;
+    setMenuOffState(value);
+  };
   const close = () => setOpen(false);
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   const hasForm = pathname !== "/privacy";
@@ -27,11 +34,19 @@ export function SiteHeader() {
           <img src={logoUrl} alt="Анна Саєнко" />
         </Link>
         <nav className="desktop-nav" aria-label="Головна навігація">
-          <div className="nav-dropdown">
-            <button type="button">
+          <div className={"nav-dropdown" + (menuOff ? " is-closed" : "")}>
+            <button type="button" onMouseEnter={() => setMenuOff(false)} onFocus={() => setMenuOff(false)}>
               Що з тобою зараз? <ChevronDown size={14} aria-hidden="true" />
             </button>
-            <div className="dropdown-panel dropdown-mega">
+            <div
+              className="dropdown-panel dropdown-mega"
+              onClick={(e) => {
+                if ((e.target as HTMLElement).closest("a")) {
+                  setMenuOff(true);
+                  (document.activeElement as HTMLElement | null)?.blur();
+                }
+              }}
+            >
               <div className="dropdown-columns">
                 {stateGroups.map((group) => (
                   <div className="dropdown-group" key={group.title}>

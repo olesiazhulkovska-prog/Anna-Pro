@@ -31,6 +31,8 @@ export function NotFitText({ item }: { item: NotFitItem }) {
   );
 }
 
+import { StepArt } from "./StepArt";
+
 export function StepsList({ steps }: { steps: Step[] }) {
   return (
     <ol className="steps-list">
@@ -42,6 +44,7 @@ export function StepsList({ steps }: { steps: Step[] }) {
             <p>{step.text}</p>
             {step.diagram === "meetings" ? <MeetingDiagram /> : null}
           </div>
+          <StepArt index={i} />
         </li>
       ))}
     </ol>
