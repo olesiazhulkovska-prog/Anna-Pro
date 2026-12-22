@@ -679,3 +679,6 @@
 /* inner pages: hide step illustrations */
 :root:root:root:root:root:root:root:root .direction-page .steps-section .steps-list .step-art:not(.zz1):not(.zz2){display:none !important}
 :root:root:root:root:root:root:root:root .direction-page .steps-section .steps-list > li:not(.zz1):not(.zz2):not(.zz3){grid-template-columns:auto 1fr !important;min-height:0 !important;padding-top:22px !important;padding-bottom:22px !important}
+
+/* inner pages: not-fit card yellow */
+:root:root:root:root:root:root:root:root .direction-page .fit-card.fit-not:not(.zz1):not(.zz2):not(.zz3),:root:root:root:root:root:root:root:root .direction-page .fit-not:not(.zz1):not(.zz2):not(.zz3){background:#FCF5E0 !important;border:1.5px solid rgba(111,6,13,.22) !important}
