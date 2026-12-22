@@ -731,3 +731,6 @@
 :root:root:root:root:root:root .offers-block .offer-meta{margin:0 0 6px !important;font-size:14px;font-weight:700}
 :root:root:root:root:root:root .offers-block .offer-note{margin:10px 0 0 !important;font-size:14px;line-height:1.45;opacity:.75}
 :root:root:root:root:root:root .offers-block .offers-grid:has(> .offer-card:only-child){grid-template-columns:1fr !important}
+
+/* request heading italic */
+:root:root:root:root:root:root .request-section .request-copy h2{font-family:"Cormorant Garamond",Georgia,serif !important;font-style:italic !important;font-weight:500 !important;font-size:clamp(42px,6.4vw,76px) !important;line-height:1.02 !important;letter-spacing:-.01em !important;color:#2D120D !important}
