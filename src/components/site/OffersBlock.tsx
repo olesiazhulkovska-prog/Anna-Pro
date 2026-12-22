@@ -13,6 +13,9 @@ export type OfferCard = {
   priceNote?: string;
   image: string;
   cta?: string;
+  body?: string;
+  meta?: string;
+  note?: string;
 };
 
 export type OffersBlockProps = {
@@ -35,7 +38,7 @@ export function OffersBlock({
         <div className="offers-head">
           <span className="offers-eyebrow">{eyebrow}</span>
           <h2 className="offers-title">{heading}</h2>
-          <p className="offers-sub">{subtitle}</p>
+          {subtitle ? <p className="offers-sub">{subtitle}</p> : null}
           <svg
             className="offers-arc"
             viewBox="0 0 100 100"
@@ -87,9 +90,10 @@ export function OffersBlock({
                     decoding="async"
                   />
                   <div className="offer-main">
-                    <span className="offer-badge">{c.badge}</span>
+                    {c.badge ? <span className="offer-badge">{c.badge}</span> : null}
                     <h3>{c.title}</h3>
                     <p className="offer-lead">{c.lead}</p>
+                    {c.body ? <p className="offer-body">{c.body}</p> : null}
                     {c.bullets ? (
                       <ul className="offer-list">
                         {c.bullets.map((b) => (
@@ -103,7 +107,9 @@ export function OffersBlock({
                     {c.priceLead ? priceEl : null}
                   </div>
                   <div className="offer-foot">
+                    {c.meta ? <p className="offer-meta">{c.meta}</p> : null}
                     {c.priceLead ? null : priceEl}
+                    {c.note ? <p className="offer-note">{c.note}</p> : null}
                     {p.unavailable ? (
                       <span className="button button-primary" aria-disabled="true">
                         {c.cta ?? p.action}
