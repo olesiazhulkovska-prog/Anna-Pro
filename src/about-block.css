@@ -682,3 +682,22 @@
 
 /* inner pages: not-fit card yellow */
 :root:root:root:root:root:root:root:root .direction-page .fit-card.fit-not:not(.zz1):not(.zz2):not(.zz3),:root:root:root:root:root:root:root:root .direction-page .fit-not:not(.zz1):not(.zz2):not(.zz3){background:#FCF5E0 !important;border:1.5px solid rgba(111,6,13,.22) !important}
+
+/* site: better mega dropdown menu */
+:root:root:root:root:root:root .site-header .nav-shell{position:relative}
+:root:root:root:root:root:root .site-header .nav-dropdown{position:static !important}
+:root:root:root:root:root:root .site-header .dropdown-mega{position:absolute !important;top:calc(100% + 12px) !important;left:50% !important;right:auto !important;transform:translateX(-50%) !important;width:min(960px,calc(100vw - 48px)) !important;max-width:none !important;box-sizing:border-box;display:grid !important;grid-template-columns:minmax(0,1fr) 270px;gap:26px;padding:26px !important;background:#FBF7E5 !important;border:0 !important;border-radius:28px !important;box-shadow:0 34px 70px rgba(45,18,13,.26),0 0 0 1px rgba(111,6,13,.08) !important}
+:root:root:root:root:root:root .site-header .dropdown-mega::before{content:"";position:absolute;left:0;right:0;top:-16px;height:16px}
+:root:root:root:root:root:root .site-header .dropdown-mega .dropdown-columns{display:grid !important;grid-template-columns:1fr 1fr;gap:14px;align-content:start;border:0 !important;padding:0 !important;margin:0 !important}
+:root:root:root:root:root:root .site-header .dropdown-mega .dropdown-group{display:flex !important;flex-direction:column;gap:4px;padding:16px !important;border-radius:20px;border:0 !important;background:#EDDFD7 !important}
+:root:root:root:root:root:root .site-header .dropdown-mega .dropdown-group:first-child{background:#DCE1EC !important}
+:root:root:root:root:root:root .site-header .dropdown-mega .dropdown-group-label{align-self:flex-start;margin:0 0 8px !important;padding:6px 12px;border-radius:999px;background:#6F060D;color:#F7EDC4 !important;font-size:11px !important;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+:root:root:root:root:root:root .site-header .dropdown-mega .dropdown-state,:root:root:root:root:root:root .site-header .dropdown-mega .dropdown-explore{display:flex !important;flex-direction:column;gap:3px;padding:11px 14px !important;border-radius:14px;border:0 !important;background:transparent !important;text-decoration:none;transition:background .2s,transform .2s,box-shadow .2s}
+:root:root:root:root:root:root .site-header .dropdown-mega .dropdown-state:hover,:root:root:root:root:root:root .site-header .dropdown-mega .dropdown-explore:hover{background:rgba(255,255,255,.72) !important;transform:translateX(4px);box-shadow:0 8px 18px rgba(45,18,13,.1)}
+:root:root:root:root:root:root .site-header .dropdown-mega .dropdown-state.active{background:rgba(255,255,255,.55) !important;box-shadow:inset 3px 0 0 #6F060D}
+:root:root:root:root:root:root .site-header .dropdown-mega .dropdown-state-name{color:#2D120D !important;font-size:17px !important;font-weight:700 !important;line-height:1.2}
+:root:root:root:root:root:root .site-header .dropdown-mega .dropdown-state-quote{color:#6F060D !important;font-family:"Cormorant Garamond",Georgia,serif !important;font-style:italic;font-size:16px !important;line-height:1.25}
+:root:root:root:root:root:root .site-header .dropdown-mega .dropdown-explore{grid-column:1 / -1;background:#FCF5E0 !important;border:1.5px solid rgba(111,6,13,.22) !important;border-radius:20px;padding:16px 20px !important}
+:root:root:root:root:root:root .site-header .dropdown-mega .dropdown-aside{display:flex;flex-direction:column;gap:12px;align-items:flex-start;padding:0 !important;margin:0 !important;border:0 !important}
+:root:root:root:root:root:root .site-header .dropdown-mega .dropdown-aside img{width:100%;height:auto;aspect-ratio:4/4.4;object-fit:cover;border-radius:22px}
+:root:root:root:root:root:root .site-header .dropdown-mega .dropdown-aside p{margin:0 !important;color:#2D120D !important;font-size:18px !important;font-weight:700;line-height:1.25}
