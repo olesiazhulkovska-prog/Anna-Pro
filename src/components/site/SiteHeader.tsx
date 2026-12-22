@@ -6,6 +6,7 @@ import { logoUrl, portraitUrl } from "@/lib/site-images";
 
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
+  const [menuOff, setMenuOff] = useState(false);
   const close = () => setOpen(false);
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   const hasForm = pathname !== "/privacy";
@@ -27,11 +28,19 @@ export function SiteHeader() {
           <img src={logoUrl} alt="Анна Саєнко" />
         </Link>
         <nav className="desktop-nav" aria-label="Головна навігація">
-          <div className="nav-dropdown">
+          <div className={"nav-dropdown" + (menuOff ? " is-closed" : "")} onMouseLeave={() => setMenuOff(false)}>
             <button type="button">
               Що з тобою зараз? <ChevronDown size={14} aria-hidden="true" />
             </button>
-            <div className="dropdown-panel dropdown-mega">
+            <div
+              className="dropdown-panel dropdown-mega"
+              onClick={(e) => {
+                if ((e.target as HTMLElement).closest("a")) {
+                  setMenuOff(true);
+                  (document.activeElement as HTMLElement | null)?.blur();
+                }
+              }}
+            >
               <div className="dropdown-columns">
                 {stateGroups.map((group) => (
                   <div className="dropdown-group" key={group.title}>
