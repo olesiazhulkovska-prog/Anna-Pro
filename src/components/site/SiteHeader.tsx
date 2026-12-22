@@ -4,9 +4,15 @@ import { ChevronDown, Menu, X } from "lucide-react";
 import { exploreState, SET_INTEREST_EVENT, siteLabels, stateGroups } from "@/lib/site-data";
 import { logoUrl, portraitUrl } from "@/lib/site-images";
 
+let menuClosedFlag = false;
+
 export function SiteHeader() {
   const [open, setOpen] = useState(false);
-  const [menuOff, setMenuOff] = useState(false);
+  const [menuOff, setMenuOffState] = useState(menuClosedFlag);
+  const setMenuOff = (value: boolean) => {
+    menuClosedFlag = value;
+    setMenuOffState(value);
+  };
   const close = () => setOpen(false);
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   const hasForm = pathname !== "/privacy";
