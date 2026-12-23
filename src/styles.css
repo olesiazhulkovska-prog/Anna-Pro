@@ -2,6 +2,7 @@
 @source "../src";
 @import "tw-animate-css";
 @import "./about-block.css";
+@import "./zaryadka.css";
 
 @custom-variant dark (&:is(.dark *));
 
