@@ -241,7 +241,6 @@ function Pill({ n, logo }: { n: string; logo: string }) {
 }
 
 function Page() {
-  const [open, setOpen] = useState(0);
   const [js, setJs] = useState(false);
   useEffect(() => {
     const root = document.querySelector<HTMLElement>(".zr");
@@ -303,13 +302,25 @@ function Page() {
       if (moving) rafs.push(requestAnimationFrame(step));
       else ticking = false;
     };
-    calc();
-    window.addEventListener("scroll", calc, { passive: true });
-    window.addEventListener("resize", calc);
+    const ring = root.querySelector<HTMLElement>(".zr-ring");
+    const grow = () => {
+      if (!ring) return;
+      const r = ring.getBoundingClientRect();
+      const vh = window.innerHeight;
+      const g = reduce ? 1 : clamp((vh * 0.9 - r.top) / (vh * 0.9 - (vh * 0.5 - r.height / 2)));
+      ring.style.setProperty("--g", g.toFixed(3));
+    };
+    const onScroll = () => {
+      calc();
+      grow();
+    };
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", onScroll);
     return () => {
       io?.disconnect();
-      window.removeEventListener("scroll", calc);
-      window.removeEventListener("resize", calc);
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", onScroll);
       rafs.forEach(cancelAnimationFrame);
     };
   }, []);
@@ -500,27 +511,23 @@ function Page() {
 
         <section className="zr-b6" id="zr-how">
           <h2 className="zr-h2 zr-h2-white zr-center">Як усе працює?</h2>
-          <div className="zr-b6-row">
-            <div className="zr-acc">
-              {HOW.map((h, i) => (
-                <div className={`zr-acc-i${open === i ? " is-open" : ""}`} key={h.t}>
-                  <button type="button" aria-expanded={open === i} onClick={() => setOpen(open === i ? -1 : i)}>
-                    <img src={`${A}headphones.svg`} alt="" width={80} height={80} />
-                    <h3>{h.t}</h3>
-                  </button>
-                  <div className="zr-acc-p">
-                    <div>
-                      {h.p.map((x) => (
-                        <p key={x}>{x}</p>
-                      ))}
-                    </div>
-                  </div>
+          <div className="zr-stack">
+            {HOW.map((h, i) => (
+              <div className="zr-st-i" key={h.t} style={{ zIndex: i + 1 }}>
+                <div className={`zr-st-ic${i === 0 ? " is-full" : ""}`}>
+                  <img src={i === 0 ? `${A}headphones.svg` : `${A}how-ic-${i + 1}.webp`} alt="" width={80} height={80} />
                 </div>
-              ))}
-            </div>
-            <div className="zr-b6-img">
-              <img src={`${A}podcast.webp`} alt="" loading="lazy" />
-            </div>
+                <div className="zr-st-t">
+                  <h3>{h.t}</h3>
+                  {h.p.map((x) => (
+                    <p key={x}>{x}</p>
+                  ))}
+                </div>
+                <div className={`zr-b6-img${i === 0 ? " is-photo" : ""}`}>
+                  <img src={i === 0 ? `${A}podcast.webp` : `${A}how-${i + 1}.webp`} alt="" loading="lazy" />
+                </div>
+              </div>
+            ))}
           </div>
         </section>
 
