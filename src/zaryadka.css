@@ -1543,3 +1543,81 @@
     transform: none;
   }
 }
+
+/* плаваюча кнопка: з'являється після hero і їде за скролом донизу */
+.zr-float {
+  position: fixed;
+  right: clamp(16px, 5vw, 100px);
+  bottom: clamp(16px, 3vh, 40px);
+  z-index: 40;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(30px);
+  transition: opacity 0.5s, transform 0.5s, visibility 0.5s;
+}
+.zr-float.is-on {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+.zr-float .zr-circle-ring text {
+  fill: #fff;
+  mix-blend-mode: difference;
+}
+@media (max-width: 1100px) {
+  .zr-float .zr-circle {
+    width: 104px;
+  }
+  .zr-st-i {
+    grid-template-columns: 44px minmax(0, 1fr);
+    grid-template-areas: "ic h" "p p" "img img";
+    gap: 14px 16px;
+    top: 64px;
+    padding-bottom: 24px;
+  }
+  .zr-st-ic {
+    width: 44px;
+    height: 44px;
+  }
+  .zr-st-t {
+    display: contents;
+  }
+  .zr-st-t h3 {
+    grid-area: h;
+    margin: 0;
+    align-self: center;
+  }
+  .zr-st-p {
+    grid-area: p;
+  }
+  .zr-st-p p {
+    max-width: none;
+  }
+  .zr-faq {
+    gap: 28px;
+  }
+  .zr-faq-c {
+    position: sticky;
+    top: 76px;
+  }
+  .zr-faq-1 {
+    top: 88px;
+  }
+  .zr-faq-2 {
+    top: 100px;
+  }
+  .zr-faq-3 {
+    top: 112px;
+  }
+}
+@media (max-width: 760px) {
+  .zr-st-i {
+    position: sticky;
+    top: 64px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .zr-float {
+    transition: none;
+  }
+}
