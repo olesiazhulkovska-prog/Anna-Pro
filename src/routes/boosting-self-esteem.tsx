@@ -242,6 +242,7 @@ function Pill({ n, logo }: { n: string; logo: string }) {
 
 function Page() {
   const [js, setJs] = useState(false);
+  const [floatOn, setFloatOn] = useState(false);
   useEffect(() => {
     const root = document.querySelector<HTMLElement>(".zr");
     if (!root) return;
@@ -310,9 +311,18 @@ function Page() {
       const g = reduce ? 1 : clamp((vh * 0.9 - r.top) / (vh * 0.9 - (vh * 0.5 - r.height / 2)));
       ring.style.setProperty("--g", g.toFixed(3));
     };
+    const heroEl = root.querySelector<HTMLElement>(".zr-hero");
+    const footEl = root.querySelector<HTMLElement>(".zr-foot");
+    const float = () => {
+      if (!heroEl || !footEl) return;
+      const vh = window.innerHeight;
+      const on = heroEl.getBoundingClientRect().bottom < vh * 0.35 && footEl.getBoundingClientRect().top > vh * 0.6;
+      setFloatOn(on);
+    };
     const onScroll = () => {
       calc();
       grow();
+      float();
     };
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
@@ -402,9 +412,6 @@ function Page() {
                 почнемо?
               </a>
             </div>
-          </div>
-          <div className="zr-b2-cta">
-            <CircleBtn id="zr-p2" label="1199 грн" />
           </div>
         </section>
 
@@ -519,9 +526,11 @@ function Page() {
                 </div>
                 <div className="zr-st-t">
                   <h3>{h.t}</h3>
-                  {h.p.map((x) => (
-                    <p key={x}>{x}</p>
-                  ))}
+                  <div className="zr-st-p">
+                    {h.p.map((x) => (
+                      <p key={x}>{x}</p>
+                    ))}
+                  </div>
                 </div>
                 <div className={`zr-b6-img${i === 0 ? " is-photo" : ""}`}>
                   <img src={i === 0 ? `${A}podcast.webp` : `${A}how-${i + 1}.webp`} alt="" loading="lazy" />
@@ -549,13 +558,14 @@ function Page() {
               </article>
             ))}
           </div>
-          <div className="zr-b7-cta">
-            <CircleBtn id="zr-p3" dark />
-          </div>
           </div>
           <img className="zr-figure" src={`${A}figure.svg`} alt="" />
         </section>
       </main>
+
+      <div className={`zr-float${floatOn ? " is-on" : ""}`} aria-hidden={!floatOn}>
+        <CircleBtn id="zr-p2" label="1199 грн" />
+      </div>
 
       <footer className="zr-foot">
         <div className="zr-foot-top">
