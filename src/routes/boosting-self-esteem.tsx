@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 
 const PAY = "https://secure.wayforpay.com/button/b4ffd66d1f17c";
 const A = "/zaryadka/";
@@ -173,12 +173,11 @@ const FAQ = [
   },
 ];
 
-function Cross({ red = false }: { red?: boolean }) {
-  const c = red ? "#AD2C18" : "#fff";
+function Cross() {
   return (
     <svg className="zr-cross" viewBox="0 0 48 48" aria-hidden="true">
-      <ellipse cx="24" cy="24" rx="4.5" ry="23" fill={c} />
-      <ellipse cx="24" cy="24" rx="23" ry="4.5" fill={c} />
+      <ellipse cx="24" cy="24" rx="4.5" ry="23" />
+      <ellipse cx="24" cy="24" rx="23" ry="4.5" />
     </svg>
   );
 }
@@ -243,8 +242,79 @@ function Pill({ n, logo }: { n: string; logo: string }) {
 
 function Page() {
   const [open, setOpen] = useState(0);
+  const [js, setJs] = useState(false);
+  useEffect(() => {
+    const root = document.querySelector<HTMLElement>(".zr");
+    if (!root) return;
+    const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const els = Array.from(root.querySelectorAll<HTMLElement>("[data-rv]"));
+    els.forEach((el) => el.style.setProperty("--d", `${el.dataset["d"] || 0}ms`));
+    const rafs: number[] = [];
+    let io: IntersectionObserver | null = null;
+    if (reduce) {
+      els.forEach((el) => el.classList.add("is-in"));
+    } else {
+      io = new IntersectionObserver(
+        (entries) =>
+          entries.forEach((e) => {
+            if (e.isIntersecting) {
+              e.target.classList.add("is-in");
+              io?.unobserve(e.target);
+            }
+          }),
+        { threshold: 0, rootMargin: "0px 0px -4% 0px" },
+      );
+      els.forEach((el) => io!.observe(el));
+    }
+    setJs(true);
+
+    // таймлайн «21 день»: хрестики обертаються і червоніють, лінії «заповнюються» при скролі
+    const ol = root.querySelector<HTMLElement>(".zr-timeline");
+    const lis = ol ? Array.from(ol.children) as HTMLElement[] : [];
+    const WIN_D = [[0, 10], [25, 35], [45, 55], [65, 75], [85, 90]];
+    const WIN_M = [[4, 5], [10, 15], [20, 25], [30, 35], [40, 60]];
+    const cur = lis.map(() => 0);
+    let tgt = lis.map(() => 0);
+    let ticking = false;
+    const clamp = (v: number) => Math.max(0, Math.min(1, v));
+    const calc = () => {
+      if (!ol) return;
+      const r = ol.getBoundingClientRect();
+      const vh = window.innerHeight;
+      const mobile = window.innerWidth <= 1100;
+      const p = mobile ? ((vh * 0.92 - r.top) / r.height) * 100 : ((vh * 0.9 - r.top) / (r.height + vh * 0.1)) * 100;
+      const W: number[][] = mobile ? WIN_M : WIN_D;
+      tgt = lis.map((_, i) => (reduce ? 1 : clamp((p - W[i]![0]!) / (W[i]![1]! - W[i]![0]!))));
+      if (!ticking) {
+        ticking = true;
+        rafs.push(requestAnimationFrame(step));
+      }
+    };
+    const step = () => {
+      let moving = false;
+      lis.forEach((li, i) => {
+        const d = tgt[i]! - cur[i]!;
+        if (Math.abs(d) > 0.002) {
+          cur[i]! += d * 0.18;
+          moving = true;
+        } else cur[i] = tgt[i]!;
+        li.style.setProperty("--c", cur[i]!.toFixed(3));
+      });
+      if (moving) rafs.push(requestAnimationFrame(step));
+      else ticking = false;
+    };
+    calc();
+    window.addEventListener("scroll", calc, { passive: true });
+    window.addEventListener("resize", calc);
+    return () => {
+      io?.disconnect();
+      window.removeEventListener("scroll", calc);
+      window.removeEventListener("resize", calc);
+      rafs.forEach(cancelAnimationFrame);
+    };
+  }, []);
   return (
-    <div className="zr" id="zr-top">
+    <div className={`zr${js ? " zr-js" : ""}`} id="zr-top">
       <header className="zr-head">
         <nav className="zr-nav" aria-label="Навігація">
           {NAV.map(([t, h]) => (
@@ -265,13 +335,13 @@ function Page() {
         <section className="zr-hero" id="zr-days">
           <div className="zr-hero-in">
             <h1>
-              <span>Зарядка для</span>
-              <span>професійної</span>
-              <span>самооцінки:</span>
+              <span data-rv="l" data-d="100">Зарядка для</span>
+              <span data-rv="f" data-d="120">професійної</span>
+              <span data-rv="r" data-d="150">самооцінки:</span>
             </h1>
-            <p className="zr-days">[ 21 день ]</p>
+            <p className="zr-days" data-rv="g" data-d="300">[ 21 день ]</p>
             <CircleBtn id="zr-p1" />
-            <p className="zr-script zr-hero-tag">щоб прокачати мʼяз впевненості</p>
+            <p className="zr-script zr-hero-tag" data-rv="s" data-d="0">щоб прокачати мʼяз впевненості</p>
           </div>
         </section>
 
@@ -297,9 +367,9 @@ function Page() {
           <ol className="zr-timeline">
             {PROMISES.map((p, i) => (
               <li key={p} className={i === 0 ? "is-first" : ""}>
-                <p>{p}</p>
+                <p data-rv="l" data-d={(i + 1) * 200}>{p}</p>
                 <div className="zr-tl">
-                  <Cross red={i === 0} />
+                  <Cross />
                   {i < PROMISES.length - 1 && <span className="zr-tl-line" />}
                 </div>
               </li>
@@ -307,11 +377,11 @@ function Page() {
           </ol>
           <div className="zr-b2-row">
             <div className="zr-tilt">
-              <div className="zr-tcard">Жодної води</div>
-              <div className="zr-tcard is-red">Жодного «полюби себе» без дій</div>
-              <div className="zr-tcard">Жодних магічних пігулок</div>
+              <div className="zr-tcard" data-rv="l" data-d="200">Жодної води</div>
+              <div className="zr-tcard is-red" data-rv="l" data-d="400">Жодного «полюби себе» без дій</div>
+              <div className="zr-tcard" data-rv="l" data-d="600">Жодних магічних пігулок</div>
             </div>
-            <div className="zr-b2-text">
+            <div className="zr-b2-text" data-rv="r" data-d="0">
               <h3 className="zr-h3">Тільки глибокі вправи, що працюють</h3>
               <p>
                 Одразу підготуй блокнот чи нотатки в телефоні. Ми будемо багато нотувати, рефлексувати й діяти — щоби
@@ -460,7 +530,7 @@ function Page() {
           <img className="zr-stairs" src={`${A}stairs.svg`} alt="" />
           <div className="zr-faq">
             {FAQ.map((f, i) => (
-              <article className={`zr-faq-c zr-faq-${i}`} key={f.q}>
+              <article className={`zr-faq-c zr-faq-${i}`} key={f.q} data-rv="l" data-d={(i + 1) * 200}>
                 <h3>{f.q}</h3>
                 {f.pre.map((x) => (
                   <p key={x}>{x}</p>
