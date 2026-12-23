@@ -4,6 +4,7 @@ import {
   Link,
   createRootRouteWithContext,
   useRouter,
+  useRouterState,
   HeadContent,
   Scripts,
   type ErrorComponentProps,
@@ -15,6 +16,9 @@ import { reportLovableError } from "../lib/lovable-error-reporting";
 import { SiteHeader } from "@/components/site/SiteHeader";
 import { SiteFooter } from "@/components/site/SiteFooter";
 import { ScrollReveal } from "@/components/site/ScrollReveal";
+
+// Сторінки зі своїм власним дизайном (хедер і футер основного сайту не показуємо)
+const STANDALONE_PAGES = ["/boosting-self-esteem", "/open-the-code"];
 
 function NotFoundComponent() {
   return (
@@ -102,16 +106,18 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  const pathname = useRouterState({ select: (s) => s.location.pathname });
+  const standalone = STANDALONE_PAGES.includes(pathname.replace(/\/$/, ""));
 
   return (
     <QueryClientProvider client={queryClient}>
       <a className="skip-link" href="#main-content">
         Перейти до основного вмісту
       </a>
-      <SiteHeader />
+      {!standalone && <SiteHeader />}
       <Outlet />
       <ScrollReveal />
-      <SiteFooter />
+      {!standalone && <SiteFooter />}
     </QueryClientProvider>
   );
 }
