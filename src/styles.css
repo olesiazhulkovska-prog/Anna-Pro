@@ -4369,3 +4369,36 @@
 :root:root:root:root:root:root:root:root:root .editorial-home .states-section .explore-band .explore-band-label::before{content:"3" !important;display:flex !important;position:absolute !important;left:-52px !important;top:-1px !important;width:50px !important;height:52px !important;box-sizing:border-box !important;align-items:center;justify-content:center;border:1px solid #5b000c !important;border-radius:100px !important;background:none !important;color:#5b000c !important;font:400 20px/30px Montserrat,sans-serif !important}
 :root:root:root:root:root:root:root:root:root .editorial-home .states-section .states-fallback{font-size:clamp(22px,2.2vw,28px) !important}
 }
+
+
+/* Головна: відгуки + фінальна форма за макетом */
+.reviews-section{padding:clamp(56px,7vw,96px) clamp(20px,3.3vw,40px);background:#fbf6e3}
+.reviews-section h2{margin:0 0 40px;font:800 clamp(34px,4.2vw,60px)/1.05 Montserrat,sans-serif;letter-spacing:-.04em;text-transform:uppercase;color:#2e120e}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.review-card{display:flex;flex-direction:column;gap:22px;padding:32px;border-radius:20px;background:#ebded5;color:#2e120e;box-sizing:border-box}
+.review-card:nth-child(2){background:#b3bdd8}
+.review-card:nth-child(3){background:#f6e9bd}
+.review-tag{margin:0;font:700 15px/1.2 Montserrat,sans-serif;color:#6f060d}
+.review-card blockquote{margin:0;font:italic 700 clamp(22px,2vw,30px)/1.2 "Cormorant Garamond",serif;color:#2e120e}
+.review-author{display:flex;align-items:center;gap:14px;margin-top:auto}
+.review-photo{display:flex;align-items:center;justify-content:center;flex:0 0 58px;width:58px;height:58px;border-radius:50%;background:#fff;font:400 13px/1 Montserrat,sans-serif}
+.review-name{font:400 15px/1.3 Montserrat,sans-serif;text-transform:uppercase}
+@media (max-width:899px){.reviews-grid{grid-template-columns:1fr}}
+
+:root:root:root:root:root:root:root:root:root:root .request-section--home{background:#b1bcd7 !important}
+:root:root:root:root:root:root:root:root:root:root .request-section--home .request-copy h2{font:500 italic clamp(44px,5.6vw,76px)/1.05 "Cormorant Garamond",Georgia,serif !important;letter-spacing:-.01em !important;color:#2e120e !important;text-transform:none !important;max-width:9em}
+:root:root:root:root:root:root:root:root:root:root .request-section--home .request-copy h2::after,:root:root:root:root:root:root:root:root:root:root .request-section--home .request-copy h2::before{content:none !important;display:none !important}
+:root:root:root:root:root:root:root:root:root:root .request-section--home .request-sub{margin:18px 0 0;max-width:22em;font:400 16px/1.45 Montserrat,sans-serif;color:#2e120e}
+:root:root:root:root:root:root:root:root:root:root .request-section--home .contact-form{background:#fbf5e1 !important;border:0 !important;outline:0 !important;border-radius:24px !important;padding:36px !important;box-shadow:0 1px 0 rgba(0,0,0,.04) !important;display:flex !important;flex-direction:column !important;gap:14px !important;margin-top:0 !important;align-self:center !important}
+:root:root:root:root:root:root:root:root:root:root .request-section--home .contact-form label{display:flex;flex-direction:column;gap:8px;font:700 13px/1.3 Montserrat,sans-serif !important}
+:root:root:root:root:root:root:root:root:root:root .request-section--home .contact-form label span{font-weight:700}
+:root:root:root:root:root:root:root:root:root:root .request-section--home .contact-form label.form-wide{height:auto !important}
+:root:root:root:root:root:root:root:root:root:root .request-section--home .contact-form input:not([type=checkbox]){border-radius:16px !important;padding:14px 18px !important;border:1px solid rgba(111,6,13,.4) !important}
+:root:root:root:root:root:root:root:root:root:root .request-section--home .contact-form textarea{border-radius:16px !important;min-height:96px !important;border:1px solid rgba(111,6,13,.4) !important}
+:root:root:root:root:root:root:root:root:root:root .request-section--home .contact-form .button-primary{align-self:stretch !important;width:100% !important;justify-content:center !important;padding:18px 28px !important;font-size:16px !important}
+:root:root:root:root:root:root:root:root:root:root .request-section--home .contact-form .form-consent{margin:0;font:400 13px/1.5 Montserrat,sans-serif;color:#2e120e}
+:root:root:root:root:root:root:root:root:root:root .request-section--home .contact-form .form-consent a{color:#6f060d}
+@media (min-width:1024px){:root:root:root:root:root:root:root:root:root:root .request-section--home{grid-template-columns:minmax(0,1fr) minmax(0,1fr) !important;gap:clamp(40px,6vw,96px) !important}
+:root:root:root:root:root:root:root:root:root:root .request-section--home .request-copy h2{max-width:none !important;font-size:clamp(44px,5vw,72px) !important}}
+:root:root:root:root:root:root:root:root:root:root .request-section--home .contact-form label.form-wide{display:block !important}
+:root:root:root:root:root:root:root:root:root:root .request-section--home .contact-form label.form-wide textarea{display:block;margin-top:8px}
