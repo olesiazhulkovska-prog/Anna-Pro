@@ -388,21 +388,31 @@ function HomePage() {
         </section>
       </section>
 
-      <section className="final-cta">
-        <Eyebrow>Почати можна звідси</Eyebrow>
-        <h2>Не обов’язково вже знати, куди йти</h2>
-        <p>{siteLabels.finalIntro}</p>
-        <div className="cta-actions">
-          <a className="button button-primary" href="#request">
-            Розкажи, де ти зараз <ArrowDown size={17} aria-hidden="true" />
-          </a>
-          <a className="button button-secondary" href={contacts.telegram} target="_blank" rel="noreferrer">
-            Поставити запитання в Telegram <ArrowRight size={17} aria-hidden="true" />
-          </a>
+      <section className="reviews-section" id="reviews">
+        <h2>Що кажуть клієнтки</h2>
+        <div className="reviews-grid">
+          {[
+            "Шукала роботу",
+            "Обирала між варіантами",
+            "Вперлася в стелю",
+          ].map((tag) => (
+            <article className="review-card" key={tag}>
+              <p className="review-tag">{tag}</p>
+              <blockquote>[ВІДГУК: з чим прийшла, що змінилося, за який час]</blockquote>
+              <div className="review-author">
+                <span className="review-photo">Фото</span>
+                <span className="review-name">
+                  [ІМ’Я]
+                  <br />
+                  [РОЛЬ, КОМПАНІЯ]
+                </span>
+              </div>
+            </article>
+          ))}
         </div>
       </section>
 
-      <RequestSection interest="Не знаю, допоможи обрати" />
+      <RequestSection interest="Не знаю, допоможи обрати" home />
     </main>
   );
 }
