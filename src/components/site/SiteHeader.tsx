@@ -63,6 +63,10 @@ export function SiteHeader() {
                   <span className="dropdown-state-name">{exploreState.name}</span>
                   <span className="dropdown-state-quote">{exploreState.quote}</span>
                 </Link>
+                <Link to="/boosting-self-esteem" className="dropdown-explore">
+                  <span className="dropdown-state-name">21 день зарядки</span>
+                  <span className="dropdown-state-quote">Telegram-бот, щоб прокачати м'яз впевненості</span>
+                </Link>
               </div>
               <aside className="dropdown-aside">
                 <img src={portraitUrl} alt="Анна Саєнко" loading="lazy" />
@@ -120,6 +124,9 @@ export function SiteHeader() {
             ))}
             <Link to={exploreState.to} onClick={close}>
               {exploreState.name}
+            </Link>
+            <Link to="/boosting-self-esteem" onClick={close}>
+              21 день зарядки
             </Link>
           </details>
           <Link to="/" hash="methodology" onClick={close}>
