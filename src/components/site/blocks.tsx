@@ -51,15 +51,16 @@ export function StepsList({ steps }: { steps: Step[] }) {
   );
 }
 
-export function RequestSection({ interest }: { interest?: string }) {
+export function RequestSection({ interest, home = false }: { interest?: string; home?: boolean }) {
   return (
-    <section className="request-section" id="request">
+    <section className={"request-section" + (home ? " request-section--home" : "")} id="request">
       <div className="request-copy">
-        <Eyebrow>Запит</Eyebrow>
-        <h2>{siteLabels.requestTitle}</h2>
+        {home ? null : <Eyebrow>Запит</Eyebrow>}
+        <h2>{home ? "Не обов’язково вже знати, куди йти" : siteLabels.requestTitle}</h2>
+        {home ? <div className="request-sub">{siteLabels.finalIntro}</div> : null}
         <p>Кілька речень достатньо. Я відповім протягом 2 робочих днів</p>
       </div>
-      <ContactForm defaultInterest={interest} />
+      <ContactForm defaultInterest={interest} compact={home} />
     </section>
   );
 }

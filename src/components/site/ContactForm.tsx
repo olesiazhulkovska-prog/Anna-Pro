@@ -1,13 +1,15 @@
 import { useEffect, useState, type FormEvent } from "react";
 import { Link } from "@tanstack/react-router";
-import { formatOptions, interestOptions, SET_INTEREST_EVENT } from "@/lib/site-data";
+import { contacts, formatOptions, interestOptions, SET_INTEREST_EVENT } from "@/lib/site-data";
 
 export function ContactForm({
   defaultInterest = "",
   defaultFormat = "",
+  compact = false,
 }: {
   defaultInterest?: string | undefined;
   defaultFormat?: string | undefined;
+  compact?: boolean;
 }) {
   const [sent, setSent] = useState(false);
   const [interest, setInterest] = useState(defaultInterest);
@@ -52,6 +54,8 @@ export function ContactForm({
         Telegram або email
         <input name="contact" placeholder="@username або email" required />
       </label>
+      {compact ? null : (
+        <>
       <label>
         З чим приходиш
         <select name="interest" value={interest} onChange={(e) => setInterest(e.target.value)}>
@@ -74,6 +78,8 @@ export function ContactForm({
           ))}
         </select>
       </label>
+        </>
+      )}
       <label className="form-wide">
         Що зараз відбувається? <span>(необов’язково)</span>
         <textarea name="comment" rows={4} />
@@ -82,6 +88,15 @@ export function ContactForm({
         Надіслати запит
       </button>
       <p className="form-consent">
+        {compact ? (
+          <>
+            Або одразу{" "}
+            <a href={contacts.telegram} target="_blank" rel="noreferrer">
+              <strong>напиши в Telegram</strong>
+            </a>
+            .{" "}
+          </>
+        ) : null}
         Надсилаючи форму, ти погоджуєшся з <Link to="/privacy">політикою конфіденційності</Link>
       </p>
     </form>
