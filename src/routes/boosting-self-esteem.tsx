@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 const PAY = "https://secure.wayforpay.com/button/b4ffd66d1f17c";
 const A = "/zaryadka/";
@@ -243,6 +243,8 @@ function Pill({ n, logo }: { n: string; logo: string }) {
 function Page() {
   const [js, setJs] = useState(false);
   const [floatOn, setFloatOn] = useState(false);
+  const [floatDark, setFloatDark] = useState(false);
+  const floatRef = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const root = document.querySelector<HTMLElement>(".zr");
     if (!root) return;
@@ -318,6 +320,20 @@ function Page() {
       const vh = window.innerHeight;
       const on = heroEl.getBoundingClientRect().bottom < vh * 0.35 && footEl.getBoundingClientRect().top > vh * 0.6;
       setFloatOn(on);
+      const fl = floatRef.current;
+      if (fl && on) {
+        const r = fl.getBoundingClientRect();
+        const els = document.elementsFromPoint(r.left + r.width / 2, r.top + r.height / 2);
+        let dark = false;
+        for (const el of els) {
+          if (fl.contains(el)) continue;
+          const m = getComputedStyle(el).backgroundColor.match(/[\d.]+/g);
+          if (!m || (m[3] !== undefined && parseFloat(m[3]) < 0.5)) continue;
+          dark = 0.299 * +m[0]! + 0.587 * +m[1]! + 0.114 * +m[2]! < 140;
+          break;
+        }
+        setFloatDark(!dark);
+      }
     };
     const onScroll = () => {
       calc();
@@ -374,10 +390,10 @@ function Page() {
             <p className="zr-blob-plain">А отже — його можна тренувати</p>
             <svg className="zr-blob-curve" viewBox="0 0 1604 883" aria-hidden="true">
               <defs>
-                <path id="zr-wave" d="M290 700 C340 600 400 540 480 535 C560 530 650 520 740 590 C810 645 850 690 930 740 S1030 810 1090 845" />
+                <path id="zr-wave" d="M333 696 C336.3 695.3 342.8 695.2 353 692 C363.2 688.8 382.8 681.5 394 677 C405.2 672.5 410.3 670.2 420 665 C429.7 659.8 442.0 653.0 452 646 C462.0 639.0 468.8 631.3 480 623 C491.2 614.7 505.3 606.2 519 596 C532.7 585.8 549.0 569.8 562 562 C575.0 554.2 585.8 552.0 597 549 C608.2 546.0 618.8 544.5 629 544 C639.2 543.5 643.3 544.5 658 546 C672.7 547.5 701.7 547.8 717 553 C732.3 558.2 741.3 566.7 750 577 C758.7 587.3 763.3 602.5 769 615 C774.7 627.5 778.8 641.5 784 652 C789.2 662.5 792.5 667.2 800 678 C807.5 688.8 820.7 706.8 829 717 C837.3 727.2 843.0 731.8 850 739 C857.0 746.2 863.7 753.3 871 760 C878.3 766.7 886.3 773.7 894 779 C901.7 784.3 908.7 788.2 917 792 C925.3 795.8 935.2 799.0 944 802 C952.8 805.0 960.7 807.3 970 810 C979.3 812.7 990.3 815.7 1000 818 C1009.7 820.3 1020.0 822.2 1028 824 C1036.0 825.8 1044.7 828.2 1048 829" />
               </defs>
               <text>
-                <textPath href="#zr-wave">А отже — його можна тренувати</textPath>
+                <textPath href="#zr-wave" dy="15" textLength="890" lengthAdjust="spacing">А отже — його можна тренувати</textPath>
               </text>
             </svg>
           </div>
@@ -563,8 +579,8 @@ function Page() {
         </section>
       </main>
 
-      <div className={`zr-float${floatOn ? " is-on" : ""}`} aria-hidden={!floatOn}>
-        <CircleBtn id="zr-p2" label="1199 грн" />
+      <div ref={floatRef} className={`zr-float${floatOn ? " is-on" : ""}`} aria-hidden={!floatOn}>
+        <CircleBtn id="zr-p2" label="1199 грн" dark={floatDark} />
       </div>
 
       <footer className="zr-foot">
