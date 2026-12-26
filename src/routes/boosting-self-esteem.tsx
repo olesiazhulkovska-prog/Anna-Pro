@@ -314,10 +314,11 @@ function Page() {
       ring.style.setProperty("--g", g.toFixed(3));
     };
     const heroEl = root.querySelector<HTMLElement>(".zr-hero");
+    const endEl = root.querySelector<HTMLElement>(".zr-b7");
         const float = () => {
-      if (!heroEl) return;
+      if (!heroEl || !endEl) return;
       const vh = window.innerHeight;
-      const on = heroEl.getBoundingClientRect().bottom < vh * 0.35;
+      const on = heroEl.getBoundingClientRect().bottom < vh * 0.35 && endEl.getBoundingClientRect().bottom > vh;
       setFloatOn(on);
       const fl = floatRef.current;
       if (fl && on) {
