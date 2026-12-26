@@ -196,13 +196,13 @@ function HomePage() {
             </div>
           </div>
         </div>
-        <div className="hero-stats" aria-label="Коротко про досвід">
-          <p><strong>16</strong> років досвіду</p>
-          <p><strong>700+</strong> годин консультацій</p>
-          <p><strong>80 тис.</strong> читачів блогу</p>
-          <p className="hero-stats-note">Коуч за стандартами ICF · асесорка JobEQ</p>
-        </div>
       </section>
+      <div className="hero-stats" aria-label="Коротко про досвід">
+        <p><strong>16</strong> років досвіду</p>
+        <p><strong>700+</strong> годин консультацій</p>
+        <p><strong>80 тис.</strong> читачів блогу</p>
+        <p className="hero-stats-note">Коуч за стандартами ICF · асесорка JobEQ</p>
+      </div>
 
       <StatesSection />
 
