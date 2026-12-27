@@ -4590,3 +4590,5 @@
 :root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root .dropdown-panel.dropdown-mega::before{content:"";position:absolute;left:-260px;right:-20px;top:-70px;height:70px}
 :root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root .nav-dropdown::after{content:"";position:absolute;left:0;right:0;top:100%;height:30px}
 :root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root .dropdown-panel.dropdown-mega::after{content:"";position:absolute;left:-160px;width:160px;top:-70px;bottom:0}
+:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root .site-header .dropdown-mega .dropdown-aside a.button{align-self:stretch !important;display:flex !important;width:100% !important;box-sizing:border-box}
+:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root .site-header .dropdown-mega .dropdown-aside p{white-space:nowrap !important;font-size:clamp(13px,1.05vw,16px) !important;margin:10px 0 12px !important}
