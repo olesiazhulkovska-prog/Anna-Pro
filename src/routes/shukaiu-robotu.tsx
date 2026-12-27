@@ -60,7 +60,7 @@ export const Route = createFileRoute("/shukaiu-robotu")({
             ],
             price: "$390",
             priceNote: "4 зустрічі — $500",
-            image: "/route-flag.webp",
+            image: "/offer-yarn-arrow.webp",
             cta: "Обрати цей формат",
           },
           {
@@ -71,7 +71,7 @@ export const Route = createFileRoute("/shukaiu-robotu")({
             lead: "Одне конкретне питання: резюме, пропозиція, співбесіда",
             priceLead: "60 хвилин",
             price: "$150",
-            image: "/magnifier.webp",
+            image: "/offer-bubbles.webp",
             cta: "Записатися",
           },
         ],
