@@ -15,6 +15,7 @@ export function SiteHeader() {
   };
   const close = () => setOpen(false);
   const [hidden, setHidden] = useState(false);
+  const [stuck, setStuck] = useState(false);
   const openRef = useRef(open);
   openRef.current = open;
   useEffect(() => {
@@ -24,6 +25,7 @@ export function SiteHeader() {
       ticking = false;
       const y = window.scrollY;
       const delta = y - last;
+      setStuck(y >= 80);
       if (y < 80 || openRef.current) setHidden(false);
       else if (delta > 6) setHidden(true);
       else if (delta < -6) setHidden(false);
@@ -52,7 +54,7 @@ export function SiteHeader() {
   );
 
   return (
-    <header className={`site-header${pathname === "/" ? " site-header-editorial" : ""}${hidden ? " is-hidden" : ""}`}>
+    <header className={`site-header${pathname === "/" ? " site-header-editorial" : ""}${hidden ? " is-hidden" : ""}${stuck ? " is-stuck" : ""}`}>
       <div className="nav-shell">
         <Link to="/" className="brand" aria-label="Анна Саєнко — головна" onClick={close}>
           <img src={logoUrl} alt="Анна Саєнко" />
