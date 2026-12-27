@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { Link, useRouterState } from "@tanstack/react-router";
 import { ChevronDown, Menu, X } from "lucide-react";
 import { exploreState, SET_INTEREST_EVENT, siteLabels, stateGroups } from "@/lib/site-data";
@@ -14,6 +14,30 @@ export function SiteHeader() {
     setMenuOffState(value);
   };
   const close = () => setOpen(false);
+  const [hidden, setHidden] = useState(false);
+  const openRef = useRef(open);
+  openRef.current = open;
+  useEffect(() => {
+    let last = window.scrollY;
+    let ticking = false;
+    const update = () => {
+      ticking = false;
+      const y = window.scrollY;
+      const delta = y - last;
+      if (y < 80 || openRef.current) setHidden(false);
+      else if (delta > 6) setHidden(true);
+      else if (delta < -6) setHidden(false);
+      if (Math.abs(delta) > 6 || y < 80) last = y;
+    };
+    const onScroll = () => {
+      if (!ticking) {
+        ticking = true;
+        requestAnimationFrame(update);
+      }
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
   const pathname = useRouterState({ select: (s) => s.location.pathname });
   const hasForm = pathname !== "/privacy";
 
@@ -28,7 +52,7 @@ export function SiteHeader() {
   );
 
   return (
-    <header className={`site-header${pathname === "/" ? " site-header-editorial" : ""}`}>
+    <header className={`site-header${pathname === "/" ? " site-header-editorial" : ""}${hidden ? " is-hidden" : ""}`}>
       <div className="nav-shell">
         <Link to="/" className="brand" aria-label="Анна Саєнко — головна" onClick={close}>
           <img src={logoUrl} alt="Анна Саєнко" />
