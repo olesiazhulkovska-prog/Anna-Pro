@@ -1,0 +1,22 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="152" height="152" viewBox="0 0 152 152" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Button/Round/50px" filter="url(#filter0_d_0_4)">
+<path id="Background" d="M76 104C94.7777 104 110 88.7777 110 70C110 51.2223 94.7777 36 76 36C57.2223 36 42 51.2223 42 70C42 88.7777 57.2223 104 76 104Z" fill-rule="evenodd" clip-rule="evenodd" fill="#F5F9FC" stroke-width="2" stroke="#AD2C18"/>
+<g id="Icon/Man">
+<g id="Background 1">
+</g>
+<path id="Border" d="M72.3421 69.27C71.2457 68.2747 70.5572 66.8382 70.5572 65.2408C70.5572 62.2364 72.9928 59.8008 75.9972 59.8008C79.0016 59.8008 81.4372 62.2364 81.4372 65.2408C81.4372 66.8382 80.7487 68.2747 79.6523 69.27C83.8632 70.7716 86.8772 74.7942 86.8772 79.5208H84.8372C84.8372 74.6386 80.8794 70.6808 75.9972 70.6808C71.115 70.6808 67.1572 74.6386 67.1572 79.5208H65.1172C65.1172 74.7942 68.1312 70.7716 72.3421 69.27V69.27ZM75.9977 68.6408C77.8754 68.6408 79.3977 67.1186 79.3977 65.2408C79.3977 63.3631 77.8754 61.8408 75.9977 61.8408C74.1199 61.8408 72.5977 63.3631 72.5977 65.2408C72.5977 67.1186 74.1199 68.6408 75.9977 68.6408Z" fill-rule="evenodd" clip-rule="evenodd" fill="#9C9FA1"/>
+</g>
+</g>
+<defs>
+<filter id="filter0_d_0_4" x="0" y="0" width="152" height="152" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="1" operator="dilate" in="SourceAlpha" result="effect1_dropShadow_0_4"/>
+<feOffset dy="6"/>
+<feGaussianBlur stdDeviation="20"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_0_4"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_0_4" result="shape"/>
+</filter>
+</defs>
+</svg>
