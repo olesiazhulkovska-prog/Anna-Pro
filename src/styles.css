@@ -4429,3 +4429,6 @@
 @media (min-width:1024px){
   :root:root:root:root:root:root:root:root:root:root .direction-page .offers-block .offers-grid:has(> .offer-card:only-child) .offer-art{width:19%;max-height:300px;right:9%;top:clamp(70px,6vw,100px);bottom:auto;object-position:center}
 }
+
+/* Герой напрямків: головна кнопка */
+:root:root:root:root:root:root:root:root:root:root .direction-hero .hero-cta{margin-top:28px;display:inline-flex}
