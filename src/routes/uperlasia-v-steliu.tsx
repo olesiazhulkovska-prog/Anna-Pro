@@ -1,8 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { DirectionPage } from "@/components/site/DirectionPage";
 import { DiagnosticSection, PackagingSection } from "@/components/site/blocks";
-import { DECISION_PATH, pageDescriptions, pageMeta, pricing, products, programSteps, story } from "@/lib/site-data";
-import { portraitUrl } from "@/lib/site-images";
+import { DECISION_PATH, pageDescriptions, pageMeta, pricing, products, programSteps } from "@/lib/site-data";
 
 export const Route = createFileRoute("/uperlasia-v-steliu")({
   head: () => ({
@@ -30,7 +29,6 @@ export const Route = createFileRoute("/uperlasia-v-steliu")({
       fitFor={[
         "керуєш командою, напрямом чи бізнесом — і просто наступна сходинка вже не викликає азарту",
         "хочеш кратно більше грошей, впливу, впізнаваності та свободи",
-        "думаєш про своє поруч з основною роботою",
         "ти вже багато досягла, і тепер плато — хочеться ривка й іншого рівня",
       ]}
       notFit={[
@@ -48,19 +46,10 @@ export const Route = createFileRoute("/uperlasia-v-steliu")({
       products={[products.individualGrow]}
       outcome="Чітка ціль, маршрут до неї з проміжною точкою і перші перевірені кроки"
       steps={programSteps}
-      afterSteps={<PackagingSection variant="ceiling" interest="Уперлася в стелю" />}
-      extra={
-        <>
-          <section className="steps-section personal-story">
-            <div>
-              <h2>{story.title}</h2>
-              <p>{story.short}</p>
-            </div>
-            <img src={portraitUrl} alt="Анна Саєнко" loading="lazy" />
-          </section>
-          <DiagnosticSection interest="Уперлася в стелю" />
-        </>
-      }
+      afterSteps={<PackagingSection variant="ceiling" />}
+      extra={<DiagnosticSection interest="Уперлася в стелю" />}
+      showStory
+      heroCta="Записатися на діагностику"
       formInterest="Уперлася в стелю"
     />
   ),

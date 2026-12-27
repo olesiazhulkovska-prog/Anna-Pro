@@ -47,8 +47,10 @@ export const Route = createFileRoute("/khochu-stvoryty")({
       products={[products.individualCreate]}
       outcome={createProgramOutcome}
       steps={programSteps}
-      afterSteps={<PackagingSection variant="create" interest="Хочу створити своє" />}
+      afterSteps={<PackagingSection variant="create" />}
       extra={<DiagnosticSection interest="Хочу створити своє" />}
+      showStory
+      heroCta="Записатися на діагностику"
       formInterest="Хочу створити своє"
     />
   ),

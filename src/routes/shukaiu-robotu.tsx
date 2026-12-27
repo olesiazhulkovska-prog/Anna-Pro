@@ -38,7 +38,6 @@ export const Route = createFileRoute("/shukaiu-robotu")({
           to: DECISION_PATH,
         },
       ]}
-      afterFit={<SelfStudySection />}
       products={[products.market, { ...products.consultation, interest: "Шукаю роботу" }]}
       offers={{
         eyebrow: "Формати співпраці",
@@ -77,15 +76,7 @@ export const Route = createFileRoute("/shukaiu-robotu")({
         ],
       }}
       outcome="Нове позиціонування, резюме й LinkedIn під твою ціль і план пошуку на 4–6 тижнів"
-      steps={[
-        { title: "Розбір досвіду", text: "Що ти насправді робила і з якими результатами" },
-        { title: "Резюме і LinkedIn під ціль", text: "Перекладаємо твій досвід мовою ринку" },
-        {
-          title: "Аналіз вакансій і стратегія пошуку",
-          text: "Куди відгукуватися, як себе представити",
-        },
-        { title: "Нетворкінг і підготовка до співбесід", text: "За потреби — четверта зустріч" },
-      ]}
+      afterSteps={<SelfStudySection />}
       formInterest="Шукаю роботу"
     />
   ),
