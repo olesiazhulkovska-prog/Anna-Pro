@@ -4402,3 +4402,7 @@
 :root:root:root:root:root:root:root:root:root:root .request-section--home .request-copy h2{max-width:none !important;font-size:clamp(44px,5vw,72px) !important}}
 :root:root:root:root:root:root:root:root:root:root .request-section--home .contact-form label.form-wide{display:block !important}
 :root:root:root:root:root:root:root:root:root:root .request-section--home .contact-form label.form-wide textarea{display:block;margin-top:8px}
+
+/* Відгуки: заголовок за шрифтовою градацією секцій (як «Що з тобою зараз?») */
+:root:root:root:root:root:root:root:root:root:root .reviews-section h2{font:800 clamp(34px,3.6vw,52px)/1.05 Montserrat,sans-serif !important;letter-spacing:-.04em !important;text-transform:uppercase !important;color:#2e120e !important;margin:0 0 40px !important}
+:root:root:root:root:root:root:root:root:root:root .reviews-section h2::after{display:none !important;content:none !important}
