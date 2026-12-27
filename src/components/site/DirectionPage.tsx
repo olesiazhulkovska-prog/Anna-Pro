@@ -72,7 +72,7 @@ export function DirectionPage({
               bullets: p.outcomes,
               price: terms[pi] ?? "",
               note: p.termsNote ?? p.afterOutcomes,
-              image: i === 0 ? "/offer-yarn-arrow.webp" : "/offer-bubbles.webp",
+              image: p.title === "Точка рішення" ? "/offer-map.webp" : i === 0 ? "/offer-yarn-arrow.webp" : "/offer-bubbles.webp",
               cta: p.action,
             };
             if (rest.length === 1 && !p.promise) card.priceLead = rest[0];
