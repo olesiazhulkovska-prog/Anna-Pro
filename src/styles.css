@@ -3,6 +3,7 @@
 @import "tw-animate-css";
 @import "./about-block.css";
 @import "./zaryadka.css";
+@import "./jobeq.css";
 
 @custom-variant dark (&:is(.dark *));
 
