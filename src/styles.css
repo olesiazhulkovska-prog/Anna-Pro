@@ -4412,3 +4412,8 @@
   :root:root:root:root:root:root:root:root:root:root .direction-page .offers-block .offer-card.offer-cream .offer-art{width:42%;top:clamp(24px,2.4vw,40px);right:3%}
   :root:root:root:root:root:root:root:root:root:root .direction-page .offers-block .offer-card.offer-blue .offer-art{width:38%;right:4%;top:auto;bottom:clamp(104px,8.5vw,128px);object-position:right bottom}
 }
+
+/* Хедер: ховається при скролі вниз, з'являється при скролі вгору */
+:root:root:root:root:root:root:root:root:root:root body .site-header{transition:transform .3s ease !important;will-change:transform}
+:root:root:root:root:root:root:root:root:root:root body .site-header.is-hidden{transform:translateY(-101%) !important}
+:root:root:root:root:root:root:root:root:root:root body .site-header:focus-within{transform:none !important}
