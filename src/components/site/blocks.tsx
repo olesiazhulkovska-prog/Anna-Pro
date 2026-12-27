@@ -42,7 +42,7 @@ export function StepsList({ steps }: { steps: Step[] }) {
         <li key={step.title}>
           <span className="step-badge">{String(i + 1).padStart(2, "0")}</span>
           <div>
-            <h3>{step.title}</h3>
+            <h3>{step.title.includes("ЗМІСТ") ? <>{step.title.split("ЗМІСТ")[0]}<span className="title-accent">ЗМІСТ</span>{step.title.split("ЗМІСТ")[1]}</> : step.title}</h3>
             <p>{step.text}</p>
             {step.diagram === "meetings" ? <MeetingDiagram /> : null}
           </div>
