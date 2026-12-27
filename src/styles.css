@@ -4432,3 +4432,7 @@
 
 /* Герой напрямків: головна кнопка */
 :root:root:root:root:root:root:root:root:root:root .direction-hero .hero-cta{margin-top:28px;display:inline-flex}
+
+/* Бустерна сесія — продовження блоку «Як проходить», без окремого відступу */
+:root:root:root:root:root:root:root:root .direction-page .steps-section + .packaging-section{padding-top:0 !important;margin-top:-24px !important}
+:root:root:root:root:root:root:root:root .direction-page .packaging-section .section-intro{margin-bottom:20px !important}
