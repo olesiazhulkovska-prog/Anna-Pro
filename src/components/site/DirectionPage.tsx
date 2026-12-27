@@ -119,7 +119,7 @@ export function DirectionPage({
           {heroFacts ? (
             <ul className="hero-facts">
               {heroFacts.map((f) => (
-                <li key={f}>{f}</li>
+                <li key={f} className={/\$/.test(f) ? "is-price" : undefined}>{f}</li>
               ))}
             </ul>
           ) : null}
