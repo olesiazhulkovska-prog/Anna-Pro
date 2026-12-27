@@ -69,7 +69,6 @@ export function RequestSection({ interest, compact = false }: { interest?: strin
 export function DiagnosticSection({ interest }: { interest: string }) {
   return (
     <section className="extra-section diagnostic-section">
-      <Eyebrow>Безкоштовна діагностика</Eyebrow>
       <h2>Діагностика: зрозуміємо, чи можу я тобі допомогти</h2>
       <p>
         Це не консультація і не пробна сесія. Це 40 хвилин, щоб разом подивитися на твою ситуацію і
@@ -159,7 +158,6 @@ export function SelfStudySection() {
   return (
     <section className="products-section selfstudy-section" id="self-study">
       <div className="section-intro">
-        <Eyebrow>{selfStudy.eyebrow}</Eyebrow>
         <h2>{selfStudy.title}</h2>
         <p>{selfStudy.subtitle}</p>
       </div>
@@ -196,7 +194,6 @@ export function PackagingSection({
   return (
     <section className="steps-section packaging-section">
       <div className="section-intro">
-        <Eyebrow>{packagingSession.eyebrow}</Eyebrow>
         <h2>{packagingSession.title}</h2>
       </div>
       <article className="product-card product-featured">

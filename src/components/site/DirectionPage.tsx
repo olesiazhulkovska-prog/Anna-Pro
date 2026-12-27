@@ -198,7 +198,6 @@ export function DirectionPage({
       {steps ? (
         <section className="steps-section">
           <div className="section-intro">
-            <Eyebrow>Процес</Eyebrow>
             <h2>Як проходить</h2>
           </div>
           <StepsList steps={steps} />
