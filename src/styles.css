@@ -4424,3 +4424,8 @@
 :root:root:root:root:root:root:root:root:root:root body .site-header-editorial.is-stuck .desktop-nav a,
 :root:root:root:root:root:root:root:root:root:root body .site-header-editorial.is-stuck .desktop-nav button,
 :root:root:root:root:root:root:root:root:root:root body .site-header-editorial.is-stuck .menu-toggle{color:#2e120e !important}
+
+/* Одна велика картка (ЗМІСТ індивідуально): ілюстрація компактна */
+@media (min-width:1024px){
+  :root:root:root:root:root:root:root:root:root:root .direction-page .offers-block .offers-grid:has(> .offer-card:only-child) .offer-art{width:19%;max-height:300px;right:9%;top:clamp(70px,6vw,100px);bottom:auto;object-position:center}
+}
