@@ -4540,3 +4540,28 @@
 :root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root .direction-page .selfstudy-section .selfstudy-card .button:hover,
 :root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root .direction-page .button-unavailable:hover,
 :root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root .direction-page .selfstudy-section .selfstudy-grid .selfstudy-card.selfstudy-card:not(.zz1):not(.zz2):last-child .button:hover{transform:translateY(-2px);filter:brightness(1.08)}
+
+/* ===== Головна: голуба фетрова кнопка героя ===== */
+:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root .editorial-home .home-hero .hero-copy>a{background-color:#bbc5da !important;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='f' x='0' y='0' width='100%25' height='100%25'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' seed='4' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .18  0 0 0 0 .22  0 0 0 0 .4  0 0 0 .3 -.1'/></filter><rect width='100%25' height='100%25' filter='url(%23f)'/></svg>"),radial-gradient(120% 140% at 30% 10%,rgba(255,255,255,.14),transparent 55%) !important;color:#5B000C !important;text-shadow:0 1px 0 rgba(255,255,255,.35) !important;box-shadow:0 9px 16px rgba(0,0,0,.4),0 2px 3px rgba(0,0,0,.3),inset 0 2px 4px rgba(255,255,255,.45),inset 0 -4px 7px rgba(40,55,95,.35) !important}
+:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root .editorial-home .home-hero .hero-copy>a::after{border:1.5px dashed rgba(91,0,12,.55) !important}
+
+/* ===== Мобілка: «Детальніше» у картках станів — фетрова кнопка ===== */
+@media (max-width:899px){
+:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root .editorial-home .state-card-link,:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root .editorial-home .state-group-cards .state-card:nth-child(2) .state-card-link{position:relative;isolation:isolate;border:0 !important;background-color:#6F060D !important;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='f' x='0' y='0' width='100%25' height='100%25'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' seed='4' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 .78  0 0 0 0 .7  0 0 0 .32 -.1'/></filter><rect width='100%25' height='100%25' filter='url(%23f)'/></svg>"),radial-gradient(120% 140% at 30% 10%,rgba(255,255,255,.16),transparent 55%) !important;color:#F7EDC4 !important;text-transform:none;font-weight:600;box-shadow:0 9px 16px rgba(45,18,13,.32),0 2px 3px rgba(45,18,13,.3),inset 0 2px 4px rgba(255,235,220,.22),inset 0 -4px 7px rgba(30,0,3,.4) !important;text-shadow:0 1px 1px rgba(30,0,3,.45);padding:16px !important}
+:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root .editorial-home .state-card-link::after{content:"";position:absolute;inset:5px;border:1.5px dashed rgba(247,237,196,.55);border-radius:inherit;pointer-events:none;z-index:-1}
+}
+
+/* ===== Більше повітря між блоками карток станів ===== */
+@media (min-width:900px){
+:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root .editorial-home .states-section .state-groups{gap:96px !important}
+:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root .editorial-home .states-section .state-group-head{margin:0 0 28px !important}
+:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root .editorial-home .states-section .state-group-cards{gap:28px !important}
+}
+@media (max-width:899px){
+:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root .editorial-home .states-section .state-groups{gap:56px !important}
+:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root .editorial-home .states-section .state-group-cards{gap:22px !important}
+}
+
+@media (max-width:899px){
+:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root:root .editorial-home .state-card-link::after{display:block !important;content:"" !important;position:absolute !important;inset:5px !important;border:1.5px dashed rgba(247,237,196,.55) !important;border-radius:inherit !important;width:auto !important;height:auto !important;background:none !important;z-index:-1}
+}
