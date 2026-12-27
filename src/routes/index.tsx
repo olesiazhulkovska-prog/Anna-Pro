@@ -412,7 +412,7 @@ function HomePage() {
         </div>
       </section>
 
-      <RequestSection interest="Не знаю, допоможи обрати" home />
+      <RequestSection interest="Не знаю, допоможи обрати" compact />
     </main>
   );
 }
