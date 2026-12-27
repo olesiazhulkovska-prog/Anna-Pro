@@ -214,7 +214,9 @@ function HomePage() {
         <ol className="methodology-timeline">
           {methodology.map((step) => (
             <li className="methodology-step" key={step.title}>
-              <span className="methodology-letter">{step.letter}</span>
+              <span className="methodology-letter" aria-label={step.letter}>
+                <img src={{ "З": "/ball-z.webp", "М": "/ball-m.webp", "І": "/ball-i.webp", "С": "/ball-s.webp", "Т": "/ball-t.webp" }[step.letter]} alt="" loading="lazy" />
+              </span>
               <h3>{step.title}</h3>
               <p>{step.text}</p>
             </li>
