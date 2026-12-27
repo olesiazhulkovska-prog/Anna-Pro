@@ -1,10 +1,9 @@
 import type { ReactNode } from "react";
-import { Link } from "@tanstack/react-router";
 import { ArrowRight, Check, Compass, Footprints, X } from "lucide-react";
-import type { Product, Step } from "@/lib/site-data";
+import { SET_INTEREST_EVENT, type Product, type Step } from "@/lib/site-data";
 import { ProductCard } from "./ProductCard";
 import { OffersBlock, type OffersBlockProps, type OfferCard } from "./OffersBlock";
-import { Eyebrow, NotFitText, RequestSection, StepsList, type NotFitItem } from "./blocks";
+import { Eyebrow, NotFitText, RequestSection, StepsList, StoryBlock, type NotFitItem } from "./blocks";
 
 export type DirectionPageProps = {
   tone: "explore" | "decide" | "create";
@@ -25,6 +24,8 @@ export type DirectionPageProps = {
   formInterest: string;
   heroVideo?: string;
   offers?: OffersBlockProps;
+  showStory?: boolean;
+  heroCta?: string;
 };
 
 export function DirectionPage({
@@ -46,13 +47,18 @@ export function DirectionPage({
   formInterest,
   heroVideo,
   offers,
+  showStory = false,
+  heroCta = "Записатися",
 }: DirectionPageProps) {
   const autoOffers: OffersBlockProps | undefined =
     offers ??
     (products.length > 0 && products.length <= 3
       ? {
           eyebrow: "Формати співпраці",
-          heading: "Обери формат підтримки, який підходить тобі зараз",
+          heading:
+            products.length === 1
+              ? "Що входить у програму"
+              : "Обери формат підтримки, який підходить тобі зараз",
           subtitle: "",
           cards: products.map((p, i) => {
             const terms = p.terms ?? [];
@@ -117,6 +123,18 @@ export function DirectionPage({
               ))}
             </ul>
           ) : null}
+          <a
+            className="button button-primary hero-cta"
+            href="#request"
+            onClick={() =>
+              window.dispatchEvent(
+                new CustomEvent(SET_INTEREST_EVENT, { detail: { interest: formInterest } }),
+              )
+            }
+          >
+            {heroCta}
+            <ArrowRight size={17} aria-hidden="true" />
+          </a>
         </div>
       </section>
 
@@ -155,8 +173,13 @@ export function DirectionPage({
 
       {afterFit}
 
+      {showStory ? <StoryBlock /> : null}
+
       {autoOffers ? (
-        <OffersBlock {...autoOffers} outcome={outcome} />
+        <OffersBlock
+          {...autoOffers}
+          outcome={autoOffers.cards.some((c) => c.bullets?.length) ? undefined : outcome}
+        />
       ) : (
         <section className="products-section" id="programs">
         <div className="products-grid">
@@ -185,15 +208,6 @@ export function DirectionPage({
       {afterSteps}
 
       {extra}
-
-      <section className="bridge-row">
-        <p>
-          Не твій стан?{" "}
-          <Link to="/" hash="states" className="inline-link">
-            Подивись інші <ArrowRight size={15} aria-hidden="true" />
-          </Link>
-        </p>
-      </section>
 
       <RequestSection interest={formInterest} />
     </main>

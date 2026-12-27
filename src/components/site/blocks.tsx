@@ -1,10 +1,11 @@
-import type { ReactNode } from "react";
+import { useState, type ReactNode } from "react";
 import { Link } from "@tanstack/react-router";
 import { ArrowRight } from "lucide-react";
 import {
   packagingSession,
   selfStudy,
   siteLabels,
+  story,
   SET_INTEREST_EVENT,
   type SelfStudyItem,
   type StatePath,
@@ -13,6 +14,7 @@ import {
 import { ContactForm } from "./ContactForm";
 import { BoosterRequestForm } from "./BoosterRequestForm";
 import { MeetingDiagram } from "./MeetingDiagram";
+import { portraitUrl } from "@/lib/site-images";
 
 export function Eyebrow({ children }: { children: ReactNode }) {
   return <p className="eyebrow">{children}</p>;
@@ -172,13 +174,25 @@ export function SelfStudySection() {
   );
 }
 
+export function StoryBlock() {
+  return (
+    <section className="steps-section personal-story">
+      <div>
+        <h2>{story.title}</h2>
+        <p>{story.short}</p>
+      </div>
+      <img src={portraitUrl} alt="Анна Саєнко" loading="lazy" />
+    </section>
+  );
+}
+
 export function PackagingSection({
   variant,
-  interest,
 }: {
   variant: keyof typeof packagingSession.text;
-  interest: string;
+  interest?: string;
 }) {
+  const [open, setOpen] = useState(false);
   return (
     <section className="steps-section packaging-section">
       <div className="section-intro">
@@ -186,18 +200,22 @@ export function PackagingSection({
         <h2>{packagingSession.title}</h2>
       </div>
       <article className="product-card product-featured">
-        <p className="product-description">{packagingSession.description}</p>
-        <p className="product-description">{packagingSession.text[variant]}</p>
+        <p className="product-description">
+          {packagingSession.description}. {packagingSession.text[variant]}
+        </p>
         <p className="product-terms">{packagingSession.terms}</p>
-        <a
+        <button
+          type="button"
           className="button button-primary"
-          href="#booster-request"
+          aria-expanded={open}
+          aria-controls="booster-request"
+          onClick={() => setOpen((v) => !v)}
         >
           {packagingSession.action}
           <ArrowRight size={17} aria-hidden="true" />
-        </a>
+        </button>
       </article>
-      <BoosterRequestForm program={variant} />
+      {open ? <BoosterRequestForm program={variant} /> : null}
     </section>
   );
 }
