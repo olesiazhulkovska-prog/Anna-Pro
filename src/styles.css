@@ -4417,3 +4417,10 @@
 :root:root:root:root:root:root:root:root:root:root body .site-header{transition:transform .3s ease !important;will-change:transform}
 :root:root:root:root:root:root:root:root:root:root body .site-header.is-hidden{transform:translateY(-101%) !important}
 :root:root:root:root:root:root:root:root:root:root body .site-header:focus-within{transform:none !important}
+
+/* Головна: після прокрутки хедер стає суцільним і закріпленим */
+:root:root:root:root:root:root:root:root:root:root body .site-header-editorial.is-stuck{position:fixed !important;top:0 !important;left:0 !important;right:0 !important;background:#fbf6e3 !important;border-bottom:1px solid #bbc5da !important;box-shadow:0 6px 24px rgba(46,18,14,.08)}
+:root:root:root:root:root:root:root:root:root:root body .site-header-editorial.is-stuck .brand img{filter:none !important}
+:root:root:root:root:root:root:root:root:root:root body .site-header-editorial.is-stuck .desktop-nav a,
+:root:root:root:root:root:root:root:root:root:root body .site-header-editorial.is-stuck .desktop-nav button,
+:root:root:root:root:root:root:root:root:root:root body .site-header-editorial.is-stuck .menu-toggle{color:#2e120e !important}
